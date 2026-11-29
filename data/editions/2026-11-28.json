@@ -1,0 +1,802 @@
+{
+  "date": "2026-11-28",
+  "window": {
+    "start": "2026-11-27T12:00:00-07:00",
+    "end": "2026-11-28T12:00:00-07:00",
+    "label": {
+      "en": "News from Friday 12:00 PM to Saturday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-11-28T18:24:13-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "House Republicans Press Nvidia's Jensen Huang for Testimony"
+          },
+          "summary": {
+            "en": "This explains how the congressional investigation into Huang's affair and the export-control questions first came together, before the Shanghai chip discovery broke. It gives the origin of the subpoena threat that now hangs over his testimony."
+          },
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/house-republicans-nvidia-jensen-huang-testimony/"
+        },
+        {
+          "title": {
+            "en": "Export-Banned Nvidia Chips Are Behind China's Most Powerful AI Models"
+          },
+          "summary": {
+            "en": "Reporting from before the Shanghai find already showed restricted Nvidia chips powering major Chinese AI systems, establishing that smuggling patterns predate this specific scandal. It helps explain why Congress was already alarmed about chip leakage into China."
+          },
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Jensen Huang Heads to Congress Over Nvidia-China Chip Exports"
+          },
+          "summary": {
+            "en": "Looks ahead to what Huang's testimony will need to address now that Bloomberg has tied specific hardware to the Shanghai site, raising the stakes for the hearings. It outlines what lawmakers are expected to press him on next."
+          },
+          "publisher": "Fortune",
+          "url": "https://fortune.com/2026/11/28/jensen-huang-congress-nvidia-china-chip-exports"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Scandal, a Shanghai Warehouse, and Nvidia's Most Powerful Chips"
+          },
+          "hook": {
+            "en": "Nvidia builds some of the most powerful computer chips in the world, the kind that make artificial intelligence work. The US government says some of those chips are too powerful to sell to China, in case they help China's military or spies. News reporters found some of those very chips running inside a computer warehouse in Shanghai, China — and the warehouse is connected to a woman who had a relationship with Nvidia's own boss. Now the US Congress wants answers."
+          },
+          "story": {
+            "en": [
+              "Nvidia makes computer chips called semiconductors. Think of a chip as a tiny brain inside a computer. Nvidia's newest chips, called Blackwell chips, are so powerful that the US government will not let Nvidia sell the very best ones to China.",
+              "But a news investigation found some of these banned chips already running inside a data center in Shanghai, a huge city in China. A data center is like a giant warehouse full of computers working day and night, often to power artificial intelligence.",
+              "The data center is linked to a woman named Alice Huang, who used to work at a chip-buying company in Singapore. She had a relationship with Jensen Huang, the man who has run Nvidia for over 30 years. When this became public, Jensen Huang resigned as CEO. Just 11 days later, Nvidia's board brought him right back.",
+              "Now the US Congress, the lawmakers who make America's rules, want Jensen Huang to answer questions in hearings. They worry the banned chips reached China because of this relationship, and some lawmakers think the woman may be connected to Chinese intelligence agents. Nvidia says it has no proof anything dangerous happened. Nobody yet knows for certain how the chips got to Shanghai."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips in this story power the AI tools you might already see in games, phones, and school computers. Countries make rules about selling powerful technology because they worry about who might use it and how. This story is about whether those rules were followed, and whether a personal relationship got in the way of keeping them."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Rules a government makes about which products — like powerful computer chips — companies are allowed to sell to other countries."
+              }
+            },
+            {
+              "term": {
+                "en": "Data center"
+              },
+              "def": {
+                "en": "A huge building full of computers working together all day and night, often used to power things like artificial intelligence."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Jensen Huang was removed as Nvidia's boss, then brought back just 11 days later. Was that the right call?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Bring him back"
+                  },
+                  "points": {
+                    "en": [
+                      "He had led Nvidia successfully for more than 30 years, and losing him suddenly could hurt the company and its workers.",
+                      "Nothing has been proven yet, and it isn't fair to punish someone permanently before all the facts are known.",
+                      "The board, who know him best, decided the relationship didn't actually put secrets or safety at risk."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait before bringing him back"
+                  },
+                  "points": {
+                    "en": [
+                      "Serious questions about national security were still completely unanswered when he returned.",
+                      "Bringing him back so fast made it look like the company cared more about keeping its boss than finding the truth.",
+                      "Once trust is broken over something this serious, it takes more than 11 days to earn it back."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the most powerful new technology be sold to every country, or should some countries get a weaker version?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Sell it everywhere"
+                  },
+                  "points": {
+                    "en": [
+                      "Powerful chips help doctors, scientists, and businesses everywhere invent new things faster.",
+                      "Blocking sales to one country often just pushes that country to build its own, equally powerful version anyway.",
+                      "Treating some countries differently can feel unfair when the technology itself isn't a weapon."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Keep the most powerful tech restricted"
+                  },
+                  "points": {
+                    "en": [
+                      "The most advanced chips can be used to build weapons or spy systems, so limiting who gets them can protect people.",
+                      "A country that keeps its strongest technology at home keeps an advantage that took years of work to earn.",
+                      "Rules only work if everyone follows them, so enforcing them matters even when it's inconvenient for business."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Nvidia's CEO Was Back in 11 Days — Now Congress Wants to Know About Chips in China"
+          },
+          "hook": {
+            "en": "In mid-November, Nvidia chief executive Jensen Huang resigned after reports surfaced of an affair with a woman some US lawmakers believe may have ties to Chinese intelligence. Eleven days later, Nvidia's board brought him back. Now a Bloomberg investigation has found some of Nvidia's most powerful, export-restricted chips running inside a Shanghai data center connected to that same woman, and Huang has agreed to answer questions from Congress under threat of a legal order compelling him to testify."
+          },
+          "story": {
+            "en": [
+              "Bloomberg's investigation traced a specific piece of hardware — a GB300 NVL72 rack, one of Nvidia's newest and most powerful AI computing systems — to a data center in Shanghai. The facility is linked to Alice Huang, a former executive at a Singapore-based company that buys chips on Nvidia's behalf. This matters because that exact kind of chip is banned from export to China under US rules designed to keep America's most advanced computing power out of Chinese hands. If genuine, banned hardware sitting in a Chinese data center is exactly the scenario those rules exist to prevent.",
+              "To understand why this is a big deal, you need to understand what these chips actually do. Modern AI systems — the kind that power chatbots, image generators, and increasingly military targeting and surveillance tools — run on enormous clusters of specialized chips performing trillions of calculations per second. Nvidia makes the chips most of the world's AI industry depends on, and its newest generation, called Blackwell, is the most powerful yet. The US government restricts selling the top tier of these chips to China because it worries about accelerating Chinese military and intelligence capabilities, not because of ordinary trade concerns.",
+              "The story became personal, not just technical, because of who Alice Huang is. She was a former executive at the Singapore-based firm that has reportedly served as a middleman for Nvidia chip purchases, and she had an affair with Jensen Huang — no relation, despite sharing a surname — while he was still Nvidia's chief executive. When reports of the affair broke, US lawmakers raised concerns that the woman might have connections to Chinese intelligence services, and Huang resigned as CEO on November 12th. Then, just eleven days later, Nvidia's board reinstated him, saying it had no reason to believe the company's national security obligations had been compromised.",
+              "That reinstatement is now under scrutiny itself. Congress is investigating whether Nvidia's export-controlled chips are reaching China through indirect routes despite the ban, and Huang has agreed to answer questions in both public hearings and closed-door sessions before the House and Senate, doing so under the threat of a subpoena — a legal order that would have forced his testimony anyway, backed by real legal consequences if ignored. His voluntary agreement avoids that confrontation, but it also means lawmakers get to ask him directly how chips bound for a restricted market ended up linked to someone he had a personal relationship with.",
+              "What Bloomberg's reporting does not establish is exactly how the chips got to Shanghai, or whether any law was actually broken in the process. Export restrictions can be evaded through complex supply chains — a chip sold legally to a buyer in one country can sometimes be resold, relabeled, or rerouted before reaching its final, restricted destination. Nvidia's board maintains there's no evidence of a security breach on the company's part. The chain of custody, in other words, is still disputed, and that gap is precisely what the congressional hearings are meant to fill in."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This isn't just a corporate scandal — it sits at the center of the US-China technology rivalry, where the question of whether America's most advanced computing hardware can be kept out of Chinese hands shapes both countries' military and economic futures. If a company as central to AI as Nvidia can't fully account for where its restricted chips end up, it raises doubts about whether export control policy — the main tool the US has for slowing a rival's access to cutting-edge tech — actually works."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "US government rules that restrict selling certain advanced technologies, including powerful AI chips, to specific countries such as China."
+              }
+            },
+            {
+              "term": {
+                "en": "GB300 NVL72"
+              },
+              "def": {
+                "en": "A very powerful cluster of Nvidia computer chips, built to handle the massive calculations that run modern artificial intelligence systems."
+              }
+            },
+            {
+              "term": {
+                "en": "subpoena"
+              },
+              "def": {
+                "en": "A legal order requiring someone to testify or hand over documents, with real legal penalties if they refuse."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Was it right for Nvidia's board to reinstate Jensen Huang as CEO just eleven days after he resigned, before the questions about chips reaching China were resolved?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Reinstatement was defensible"
+                  },
+                  "points": {
+                    "en": [
+                      "An affair, however embarrassing, hadn't itself been proven to involve any actual security breach, so removing him permanently before an investigation finished would have been premature punishment.",
+                      "Nvidia is one of the most valuable and strategically important companies in the world, and a prolonged leadership vacuum could have caused real harm to employees, shareholders, and the broader AI supply chain that depends on it.",
+                      "The board knows Huang's record and operational role better than outside observers do, and may have had good reason to judge that his personal relationship didn't compromise company decisions."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Reinstatement was premature"
+                  },
+                  "points": {
+                    "en": [
+                      "Lawmakers had flagged a possible connection to Chinese intelligence; bringing the CEO back before that was cleared up looks like prioritizing business continuity over national security concerns.",
+                      "Acting this fast undermines public confidence that the company most central to the US-China chip rivalry takes export-control risks seriously.",
+                      "It sets a precedent that executives facing unresolved conflict-of-interest questions can be restored to power quickly as long as shareholders are satisfied, regardless of lingering security doubts."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the US keep tightening export controls on advanced AI chips to China, given how hard they seem to be to enforce?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Keep and tighten the controls"
+                  },
+                  "points": {
+                    "en": [
+                      "Even imperfect controls slow China's access to the newest AI hardware, preserving a US advantage in a technology with serious military and economic weight.",
+                      "Advanced AI chips have applications in surveillance and weapons systems, so every delay in equipping a rival government reduces risk, even if some chips eventually slip through.",
+                      "Loosening the rules because enforcement is difficult would reward evasion and signal that export restrictions are symbolic rather than something companies must actually comply with."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Rethink or loosen the controls"
+                  },
+                  "points": {
+                    "en": [
+                      "If restricted chips are already reaching Chinese data centers through middlemen and complex resale chains, the policy may just be pushing the trade underground rather than stopping it.",
+                      "Export bans cost US companies revenue and push China to invest even harder in building its own domestic chip industry, which could erode America's long-term technological lead instead of protecting it.",
+                      "Resources spent chasing smuggling cases and holding hearings might do more good elsewhere if the policy's real-world effect turns out to be mostly symbolic."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "business",
+      "region": "CN",
+      "source": {
+        "title": "China's Cabinet Stresses Market Support in Midday Release",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-cabinet-stresses-market-support-in-midday-release"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "China's State Council Says It Is Considering More Measures to Bolster Flagging Stocks"
+          },
+          "summary": {
+            "en": "A Hong Kong-based, Alibaba-owned outlet's account of the same State Council statement adds detail on what additional measures officials are weighing. Because of its ownership, it is included here only alongside independent outlets, not as a standalone account.\n"
+          },
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/business/china-business/article/3376011/chinas-state-council-says-it-considering-more-measures-bolster-flagging-stocks"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "China Chip Stocks Surge After Beijing Pledges Market Support"
+          },
+          "summary": {
+            "en": "Breaks down why semiconductor shares specifically outperformed the broader rally, with sector-level detail on CXMT, Cambricon and SMIC. Useful for readers wanting to know which companies benefited most and why."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html"
+        },
+        {
+          "title": {
+            "en": "China Stocks Surge Most in Two Years on State Support Pledge"
+          },
+          "summary": {
+            "en": "Adds additional market-wide figures and trader reaction to the rally, helping confirm the scale of the single-day move across outlets. Gives a non-Bloomberg, non-Chinese-owned confirmation of the numbers."
+          },
+          "publisher": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/china-stocks-surge-most-two-081045333.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "China's Government Promises to Help the Stock Market—And Prices Jump Overnight"
+          },
+          "hook": {
+            "en": "On November 27, China's government made a surprise lunchtime announcement promising to support the country's falling stock market. Stock prices jumped by their biggest amount in over two years, all in a single day."
+          },
+          "story": {
+            "en": [
+              "Imagine a giant marketplace where instead of buying toys, people buy tiny pieces of companies. That's a stock market. In China, the prices of these tiny pieces had been sliding for weeks, falling to their lowest point in more than a year.",
+              "On November 27, China's leaders held a meeting led by Premier Li Qiang, one of the country's top officials. Right in the middle of the day, they announced something unusual: the government would use huge piles of money, sometimes called the 'national team,' to buy up stocks and stop the slide.",
+              "It worked almost instantly. Stock prices across China jumped about 4% that same day, the best single day in over two years. Companies that make computer chips jumped even more. A group of 40 chip-making companies shot up 17.6%, the biggest one-day jump ever recorded for that group.",
+              "Nobody knows yet if the good news will stick around. A government can stop a fall for a while, but once it stops buying, prices might start sliding again on their own."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Many families around the world have money saved for the future in things tied to stock markets, even if they don't realize it. When a government can make prices jump this fast with one announcement, it shows how much power a single decision can have over millions of people's savings, all in one afternoon."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "stock market"
+              },
+              "def": {
+                "en": "A place, often online, where people buy and sell tiny pieces of companies called shares."
+              }
+            },
+            {
+              "term": {
+                "en": "state-backed funds"
+              },
+              "def": {
+                "en": "Large amounts of money controlled by a government and used to buy shares, especially to stop prices from falling too fast."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a government step in to stop a stock market from falling, or should it be left alone to rise and fall on its own?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Step in and help"
+                  },
+                  "points": {
+                    "en": [
+                      "Quick action can stop panic from making a small drop turn into a huge crash.",
+                      "It protects the savings of regular families who may not even realize their money is affected.",
+                      "It shows the government is paying attention and willing to act fast when people need it."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Let it fall naturally"
+                  },
+                  "points": {
+                    "en": [
+                      "Prices are supposed to show what a company is really worth, not be pushed around by one big player.",
+                      "Money used to prop up the market could be spent on schools, hospitals, or other things people need.",
+                      "Stepping in might only delay a drop instead of truly fixing the problem underneath."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it good that one government can move stock prices this much with a single announcement, or is that too much power for one group to have?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "That's good power to have"
+                  },
+                  "points": {
+                    "en": [
+                      "It lets leaders react quickly to protect millions of people at once, instead of waiting around.",
+                      "It can stop small worries from snowballing into a crisis that hurts everyone.",
+                      "Fast, confident action can make people feel safer about their money."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "That's too much power"
+                  },
+                  "points": {
+                    "en": [
+                      "Markets are supposed to reflect what millions of separate people decide, not one government's word.",
+                      "If prices can jump just because of an announcement, people might stop trusting that prices mean anything real.",
+                      "A small group of officials ends up controlling something that affects an entire country's money."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "China's Government Steps In — and the Stock Market Jumps 14% in a Day"
+          },
+          "hook": {
+            "en": "On November 27, China's top government body made a surprise lunchtime announcement promising to prop up the country's falling stock market. Within hours, share prices shot up by the most in over two years, with chip-making companies leading a historic rally. It was one of the clearest examples yet of a government directly stepping in to stop a market slide — and it raises the question of what happens when the rally-makers pull back."
+          },
+          "story": {
+            "en": [
+              "Chinese stocks had been sliding for weeks, with the main indexes hitting their lowest point in 16 months. Then, in the middle of a Wednesday, China's State Council — the country's top government body, roughly equivalent to a cabinet, chaired by the premier — issued a statement most investors did not see coming. It pledged to support the stock market, specifically by boosting the role of what's nicknamed the 'national team': large, state-controlled investment funds that buy shares when the government wants to stop or reverse a market fall.",
+              "The reaction was immediate and dramatic. China's broad share indexes jumped roughly 4% that day — a huge one-day move for any major market. The STAR Market, a Shanghai exchange built to list fast-growing tech companies (similar in spirit to America's Nasdaq), surged 14%. The biggest winners were computer chip manufacturers: CXMT, Cambricon and SMIC, three companies central to China's push to build its own advanced semiconductor industry rather than rely on foreign chipmakers. A broader index tracking 40 Chinese chip stocks rose 17.6% — its largest single-day gain on record. Even the yuan, China's currency, strengthened on the news.",
+              "Governments stepping into markets isn't new — the US Federal Reserve and central banks elsewhere have pumped money into financial systems during crises like 2008 and the start of the pandemic. What makes this different is how direct and explicit it was. Rather than adjusting interest rates or quietly encouraging banks to lend, Beijing's top leadership publicly announced, in the middle of a trading day, that it was turning on the taps for state-backed buying — an unusually blunt signal that said, in effect, we will not let this fall further.",
+              "That bluntness is also what worries some observers. A government-driven rally works as long as the 'national team' keeps buying, or as long as investors believe it will. The real test comes later, once that buying slows or stops: if the underlying reasons the market was falling — concerns about economic growth, property-sector troubles, trade tensions with the US — haven't actually changed, prices could slide right back down. A rally built on a promise isn't the same as one built on companies actually making more money.",
+              "The episode says something about how China's economy is structured compared to, say, the United States'. American markets are mostly left to find their own level, with the government stepping in only in genuine emergencies and usually indirectly. China's government is far more willing to intervene directly and say so out loud, treating the stock market partly as something to be managed rather than purely as a mechanism that sets its own prices. Whether that's a strength — stability, confidence, fewer painful crashes — or a weakness — propping up prices that would otherwise reflect real problems — is exactly the kind of thing economists argue about."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you've ever checked a parent's retirement account or seen news about 'the markets,' this is a reminder that those numbers aren't purely about how well companies are doing — they're also shaped by what governments decide to do. China is the world's second-largest economy, and chip companies like the ones that surged here make the components inside phones, laptops and cars used globally, so a swing this size has ripple effects well beyond China's borders."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "State Council"
+              },
+              "def": {
+                "en": "China's top government body, similar to a national cabinet, which is chaired by the premier and can issue major economic policy decisions."
+              }
+            },
+            {
+              "term": {
+                "en": "National team"
+              },
+              "def": {
+                "en": "A nickname for large, state-controlled investment funds that China's government directs to buy shares and support stock prices during a market downturn."
+              }
+            },
+            {
+              "term": {
+                "en": "Semiconductor"
+              },
+              "def": {
+                "en": "Another word for a computer chip, the tiny electronic component found inside phones, computers and cars that China is investing heavily to produce domestically."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should governments step in directly to stop a stock market from falling?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, intervention is justified"
+                  },
+                  "points": {
+                    "en": [
+                      "A sudden market crash can wipe out the retirement savings of ordinary people who had no part in causing it.",
+                      "Panic selling can spiral out of control, making a problem far worse than the facts on the ground actually justify.",
+                      "A government has the resources and reach to calm a market in a way no individual investor can, preventing wider economic damage."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, markets should be left alone"
+                  },
+                  "points": {
+                    "en": [
+                      "Propping up prices hides the real problems in an economy instead of forcing them to be fixed.",
+                      "It teaches investors and companies that the government will always bail them out, encouraging riskier behavior in the future.",
+                      "Prices set by genuine buying and selling give everyone more honest information than prices shaped by government promises."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Does this kind of rescue show that China's economy is strong or that it's struggling?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It shows strength"
+                  },
+                  "points": {
+                    "en": [
+                      "Few governments have the financial firepower or coordination to move markets 4% in a single day — that takes real capacity.",
+                      "Acting decisively and publicly can itself restore investor confidence, which is a genuine economic result, not just an illusion.",
+                      "A government willing to protect its market from a 16-month low is treating a market slide as unacceptable rather than inevitable, which is a form of control, not weakness."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It shows struggling"
+                  },
+                  "points": {
+                    "en": [
+                      "A market doesn't need rescuing unless something is already wrong — stocks don't fall to 16-month lows for no reason.",
+                      "Needing this level of direct, emergency-style support suggests the market on its own didn't have confidence that things would be fine.",
+                      "A rally driven by government buying rather than better business results could just be delaying a drop rather than solving anything."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "Trump Effectively Ended Asylum. The Supreme Court May Decide if He Can.",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Trump Administration Has Escalated Denials of the 'Einstein Visa'"
+          },
+          "summary": {
+            "en": "Shows a parallel pattern in a different, employment-based visa program — once used by Melania Trump — where denials have soared, illustrating the same administration's broader approach of tightening legal immigration pathways through administrative action rather than new law. It gives useful context for how sweeping this administration's use of executive discretion over immigration has been."
+          },
+          "publisher": "Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/11/27/trump-administration-has-escalated-denials-einstein-visa/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Judge Strikes Down Trump's Latest Restrictions on US Birthright Citizenship"
+          },
+          "summary": {
+            "en": "A federal judge's ruling against a related unilateral immigration action — restricting birthright citizenship — shows how courts have already pushed back on this administration's attempts to rewrite immigration law without Congress. It signals the kind of judicial resistance the asylum case may also face before reaching the Supreme Court."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/26/judge-strikes-down-trumps-latest-restrictions-on-us-birthright-citizenship"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Can One Person Decide Who Gets to Ask for Safety?"
+          },
+          "hook": {
+            "en": "For almost two years, the United States government has made it very hard for people running from danger to ask for protection at the border with Mexico. Thousands of their requests were canceled. Now the country's highest judges, called the Supreme Court, must decide if the President was allowed to do this by himself, without asking Congress."
+          },
+          "story": {
+            "en": [
+              "Imagine running from your home because it is too dangerous to stay. In the United States, there has long been a rule called asylum. It lets people who are in real danger ask the government for safety.",
+              "For almost two years, President Trump's government has blocked most of these requests at the border with Mexico. It canceled thousands of pending asylum applications. It also fired many of the judges who were supposed to decide these cases fairly.",
+              "The people in charge say they did this to protect the country and control the border. But many lawyers and lawmakers say only Congress, the group that writes the country's laws, is allowed to change a rule like asylum. They say the President cannot just decide to turn it off on his own.",
+              "Now the Supreme Court, the highest court in the country, will decide who is right. Their answer will matter long after this President is gone. It will decide whether any future president can shut down a law like this alone, without asking Congress first."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Think about the rules in your house or your school. Usually one person cannot just change them by themselves. This case is about whether the President of a whole country can do that with a law that protects people in danger. The decision will shape how much power any future president has, no matter which party they belong to."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Asylum"
+              },
+              "def": {
+                "en": "A kind of protection a country can give to someone who had to flee their home because staying there was too dangerous."
+              }
+            },
+            {
+              "term": {
+                "en": "Supreme Court"
+              },
+              "def": {
+                "en": "The most powerful court in the United States, where judges make final decisions about what the country's laws really mean."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a President be allowed to change a big rule like asylum by himself if he believes it keeps the country safer and faster?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, let him act quickly"
+                  },
+                  "points": {
+                    "en": [
+                      "Dangerous situations at a border can change fast, and waiting for Congress to agree can take a very long time.",
+                      "The President is in charge of protecting the country every day, so he needs some power to respond right away.",
+                      "If something is urgent, having one clear decision-maker can be simpler than waiting for hundreds of lawmakers to vote."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, only Congress should decide"
+                  },
+                  "points": {
+                    "en": [
+                      "Asylum is a law that Congress wrote, so only Congress should be allowed to change it.",
+                      "If one leader can cancel a law alone, future leaders might cancel other important laws too.",
+                      "Big decisions that affect many people's safety deserve a careful vote, not just one person's choice."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair to make it much harder for people fleeing danger to ask for help at the border?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it can be fair"
+                  },
+                  "points": {
+                    "en": [
+                      "A country has to make sure it can take care of the people who arrive, and too many requests at once can be hard to manage.",
+                      "Stricter rules might stop people from making false claims who are not really in danger.",
+                      "A government has a duty to keep its own citizens and systems safe first."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it is not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "People who are truly running from danger may have nowhere else to turn and no time to wait.",
+                      "Closing the door to everyone punishes people with real, honest claims along with everyone else.",
+                      "A rule meant to protect people from harm should not disappear just because it is inconvenient."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Supreme Court to Decide If a President Can Shut Down Asylum Without Congress"
+          },
+          "hook": {
+            "en": "For almost two years, the Trump administration has blocked most people from applying for asylum at the US-Mexico border, cancelled thousands of applications already in progress, and fired large numbers of immigration judges. Now the Supreme Court will decide whether a president can do all of that on his own, without a new law from Congress."
+          },
+          "story": {
+            "en": [
+              "Asylum is a legal protection, written into federal law, that lets someone standing on US soil ask to stay because they fear persecution at home — for their religion, politics, ethnicity, or other reasons. It has existed for decades as part of the immigration system Congress built, meaning only Congress, through new legislation, was generally understood to have the power to rewrite it.",
+              "Since taking office, the Trump administration has treated asylum very differently. It has declared, through executive orders citing national security and border control, that most people arriving at the border can simply be turned away without the hearing the law normally guarantees them. Thousands of pending applications — cases already filed, sometimes years in the making — have been cancelled outright. The administration has also fired large numbers of immigration judges and restructured the courts that hear these cases, which critics say has gutted the system's ability to process claims at all, even for the people still technically allowed to make them.",
+              "The case now before the Supreme Court asks a narrower but enormous question: did the president have the legal authority to do this by himself? The administration's position is that the executive branch — the president and the agencies under him — already has enough authority under existing law to restrict entry and asylum when national security is at stake, and that courts should not second-guess those judgments. Opponents, including immigration lawyers and several lower courts, argue that asylum is a right Congress wrote into statute, and that only Congress can take it away or narrow it; a president acting alone, they say, is rewriting law rather than enforcing it.",
+              "This is not simply a dispute about border policy. It is a dispute about where the line sits between the executive branch and the legislature — between the person who enforces the law and the body that writes it. The Supreme Court's answer will not just settle the asylum question; it will set a precedent for how much power any future president, of either party, has to suspend or rewrite a federal protection through executive action alone, without ever going back to Congress for a vote.",
+              "Lower courts have split on the question, which is part of why the Supreme Court is taking it up. Some judges have sided with the administration, accepting its national-security reasoning; others have ruled that the law is clear and that bypassing Congress this way is not permitted no matter the justification offered. The justices' ruling, expected after they hear arguments, will be binding on every court in the country."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This case is really about how much power one person — the president — can hold when Congress disagrees or simply doesn't act, and that question outlasts any single policy on asylum. Whatever rule the Court sets here will apply just as much to a future president your family might support as to one you might not, which is why legal experts on very different sides of the immigration debate are watching this ruling closely."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Asylum"
+              },
+              "def": {
+                "en": "Legal protection that lets someone already in the US ask to stay because they fear persecution if sent back to their home country."
+              }
+            },
+            {
+              "term": {
+                "en": "Executive authority"
+              },
+              "def": {
+                "en": "The powers a president and the agencies under him can use on their own, without needing a new vote from Congress."
+              }
+            },
+            {
+              "term": {
+                "en": "Statute"
+              },
+              "def": {
+                "en": "A law passed by Congress, as opposed to a rule or order issued by the president or an agency."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a president be allowed to restrict asylum on his own, citing national security, without a new law from Congress?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, the executive needs this power"
+                  },
+                  "points": {
+                    "en": [
+                      "Border and security situations can change fast, and waiting months or years for Congress to pass a law can leave the country unable to respond in time.",
+                      "The president is elected by the whole country and is held accountable at the next election for how border policy turns out, which is itself a democratic check.",
+                      "Congress has been gridlocked on immigration for decades, so if the executive can't act alone, in practice almost nothing changes no matter how urgent the problem becomes."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, only Congress can change this law"
+                  },
+                  "points": {
+                    "en": [
+                      "Asylum is a protection Congress deliberately wrote into statute, specifically so it couldn't be switched off by whoever happens to hold the presidency.",
+                      "Allowing one branch to override a law it doesn't like, just by calling it a security matter, weakens the whole system of checks that keeps any single leader from having too much power.",
+                      "People fleeing real danger are the ones who pay the price for this shortcut, and the law was written to make sure their claims get heard, not decided by executive order."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should courts generally defer to a president's judgment on national security, even when it means letting him bypass the normal lawmaking process?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, courts should defer on security matters"
+                  },
+                  "points": {
+                    "en": [
+                      "Judges are not security or foreign policy experts, and second-guessing the executive's judgment on these matters risks getting it wrong in ways that cost lives.",
+                      "The executive branch has access to intelligence and information courts simply don't have, which makes deference a practical necessity, not just a courtesy.",
+                      "If courts block every security-related action until Congress passes a law, the country may be left unable to respond quickly to real threats."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, courts should enforce the separation of powers regardless"
+                  },
+                  "points": {
+                    "en": [
+                      "\"National security\" is an easy label to attach to almost any policy, and if courts accept it automatically, it becomes a blank check for executive power on virtually anything.",
+                      "The whole point of having three separate branches of government is that each checks the others, even — especially — when the stakes feel urgent.",
+                      "History shows that emergency powers granted without real limits are rarely given back once the emergency passes, regardless of who holds office next."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
