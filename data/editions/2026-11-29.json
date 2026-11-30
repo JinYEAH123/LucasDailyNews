@@ -1,0 +1,812 @@
+{
+  "date": "2026-11-29",
+  "window": {
+    "start": "2026-11-28T12:00:00-07:00",
+    "end": "2026-11-29T12:00:00-07:00",
+    "label": {
+      "en": "News from Saturday 12:00 PM to Sunday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-11-29T17:08:09-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "Huang's Nvidia Comeback Tour Takes Him to a Hostile Congress",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Jensen Huang China 'Honey Trap' Allegations Explained"
+          },
+          "summary": {
+            "en": "NPR lays out the unconfirmed claim that Huang had a relationship with a woman suspected of ties to Chinese intelligence, describing where the allegation came from and why it remains disputed. Useful for understanding how a personal-conduct rumor became entangled with a national-security investigation."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/11/12/nx-s1-6039266/jensen-huang-china-honey-trap-nvidia-spies-sex-alice-huang"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Ro Khanna Says He'll Press Nvidia CEO on How China Acquired AI Chips"
+          },
+          "summary": {
+            "en": "NBC News reports what the congressman plans to ask Huang directly during the hearing, giving a preview of the toughest lines of questioning to expect. It adds the political framing from one of the lawmakers driving the scrutiny."
+          },
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress/ro-khanna-nvidia-ceo-china-acquired-ai-chips-hearings-jensen-huang-rcna611759"
+        },
+        {
+          "title": {
+            "en": "Chips, China, Espionage: Nvidia Boss to Face Scrutiny From US Congress"
+          },
+          "summary": {
+            "en": "France 24 situates the hearing within the wider US-China chip-export fight and summarizes the espionage allegations swirling around the company. It offers a non-US-outlet vantage on how the story is being read internationally."
+          },
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/live-news/20261129-chips-china-espionage-nvidia-boss-to-face-scrutiny-from-us-congress"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Why the Boss of a $3 Trillion Chip Company Has to Answer Tough Questions"
+          },
+          "hook": {
+            "en": "Jensen Huang runs Nvidia, a company that makes some of the most powerful computer chips in the world. This week, he has to sit in front of US lawmakers and answer hard questions. They want to know if his super-advanced chips secretly ended up in China, where the US government says they are not allowed to go."
+          },
+          "story": {
+            "en": [
+              "Jensen Huang leads a company called Nvidia. Nvidia makes special chips that help computers think fast. These chips power things like video games, phone assistants, and artificial intelligence, which is computer software that can learn and answer questions almost like a person.",
+              "The US government does not want its newest, most powerful chips going to China. It worries China could use them for things that threaten US safety. Lawmakers now think some chips reached China anyway, through a company in Singapore called Megaspeed.",
+              "This week, Jensen Huang must appear before Congress, the group of elected lawmakers who make US rules. One lawmaker, Ro Khanna, says he will ask Huang directly how the chips got to China.",
+              "Nvidia is worth about three trillion dollars. That is roughly the value of every house in a large US state combined. Because the company is so huge, and because AI chips matter so much for the future, the US government is also thinking about new rules to control who can buy them."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips this story is about help run things you might use every day, like video games, phone apps, and AI chatbots. If governments make stricter rules about who can buy these chips, it could change how fast new technology reaches stores and how the US and China compete to build the smartest computers."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "AI chip"
+              },
+              "def": {
+                "en": "A small computer part built to run artificial intelligence programs very fast."
+              }
+            },
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Government rules that limit which products, like powerful chips, can be sold to other countries."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a company be allowed to sell its best technology to anyone who wants to buy it, or should the government get to say no?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Let companies sell freely"
+                  },
+                  "points": {
+                    "en": [
+                      "A company worked hard to invent its product, so it should get to choose its customers.",
+                      "Selling to more countries can mean more jobs and more money for workers at the company.",
+                      "If one country refuses to sell, people might just buy similar chips from somewhere else anyway."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Governments should control sales"
+                  },
+                  "points": {
+                    "en": [
+                      "Some technology could be used to hurt people, so leaders need a say in where it goes.",
+                      "Countries sometimes compete with each other, and powerful tools can make that competition more dangerous.",
+                      "Rules can protect everyone, even if one company loses some money from a lost sale."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If chips were secretly resold to a country where they weren't allowed to go, who should be most responsible: the company that made them or the people who broke the rules to move them?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "The company should be responsible"
+                  },
+                  "points": {
+                    "en": [
+                      "A company should know and control where its powerful products end up.",
+                      "Bigger companies have more resources to check carefully who their customers really are.",
+                      "If the company didn't ask enough questions, it let the problem happen."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "The rule-breakers should be responsible"
+                  },
+                  "points": {
+                    "en": [
+                      "The company didn't choose to break the law; someone else lied or tricked the system.",
+                      "It's unfair to blame someone for a secret plan they didn't know about.",
+                      "Punishing the company too harshly could scare away honest businesses from inventing new things."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Nvidia's CEO Faces a Grilling in Congress Over Chips That Allegedly Reached China"
+          },
+          "hook": {
+            "en": "Jensen Huang, the head of Nvidia, is being summoned to testify before Congress this week over claims that advanced AI chips his company makes ended up in China despite rules meant to stop exactly that. The chips allegedly moved through a Singapore-based cloud computing firm called Megaspeed. The hearing has also become tangled up with unconfirmed reports about Huang's personal life that multiple outlets, including NPR, say remain unproven."
+          },
+          "story": {
+            "en": [
+              "Jensen Huang runs Nvidia, a company that makes the specialized computer chips that power most of today's advanced artificial intelligence systems — the kind used to train chatbots, recognize images, and run military simulations. Because these chips are so central to AI, the US government restricts selling the most powerful versions to China, worried they could speed up China's military or surveillance capabilities. This week, Huang is set to testify before a Congress that is openly hostile, over allegations that some of those restricted chips reached China anyway.",
+              "The alleged route runs through Megaspeed, a cloud computing company based in Singapore. Cloud companies rent out computing power rather than selling physical chips, which can make it harder to track exactly where the underlying hardware ends up or who is really using it. Investigators and lawmakers want to know whether Megaspeed served as a middleman that let Chinese buyers access Nvidia chips without the company's knowledge, or whether the chips reached China some other way entirely — and if so, whether anyone at Nvidia should have caught it.",
+              "Representative Ro Khanna, a Democrat from California, said on NBC's 'Meet the Press' that he intends to press Huang specifically on how China got hold of the chips. That is the hearing's core question: not just whether a violation happened, but whether it reveals a gap in the export control system — the rules and checks meant to stop sensitive technology from reaching countries the US restricts — that other companies could exploit too.",
+              "The hearing has also absorbed a separate and murkier storyline. Reports, which NPR and other outlets have explicitly flagged as unconfirmed, allege Huang had a relationship with a woman identified as 'Alice Huang,' who is suspected of ties to Chinese intelligence. Nothing here has been established as fact, and it's genuinely unclear whether this storyline connects to the chip allegations at all or is a separate matter altogether. Still, its presence changes the shape of the hearing: lawmakers now have a reason, fair or not, to ask personal questions alongside corporate ones, and Huang's answers to both will be read as connected whether or not they actually are.",
+              "Behind all of this sits a much bigger decision. Bloomberg reports the Trump administration is weighing tighter export controls on AI chips, which would restrict sales to China further, ahead of this very hearing. Nvidia is valued at close to $3 trillion, making it one of the most valuable companies on Earth, and a large share of that value depends on selling chips globally, including, until now, a controlled flow to China. Tighter rules would protect US national security interests more strictly but could also cost Nvidia and the broader US tech industry enormous revenue, handing that market to competitors or accelerating China's push to build its own chip industry instead.",
+              "What Huang personally knew about any chip diversion, and whether the unconfirmed personal allegations have anything to do with the smuggling claims, are both still disputed. The hearing this week won't necessarily resolve either question, but it will put one of the most powerful people in the AI industry on record, under oath, in front of lawmakers who clearly don't believe the official story yet."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips at the center of this fight are the same kind that train the AI tools increasingly built into phones, search engines, and school software, so decisions about who can buy them shape how fast AI spreads worldwide and who controls it. It's also a case study in how much power one CEO and one company hold over national security policy — and how that power gets scrutinized, fairly or not, the moment something looks like it slipped through the rules."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict selling certain technology, like advanced computer chips, to specific countries for national security reasons."
+              }
+            },
+            {
+              "term": {
+                "en": "AI chips"
+              },
+              "def": {
+                "en": "Specialized computer hardware designed to run artificial intelligence systems far faster than ordinary computer chips can."
+              }
+            },
+            {
+              "term": {
+                "en": "Congressional hearing"
+              },
+              "def": {
+                "en": "A formal session where lawmakers question witnesses, under oath, to investigate a problem or decide whether new laws are needed."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should lawmakers question Huang about an unproven personal relationship as part of a national security hearing?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, ask about it"
+                  },
+                  "points": {
+                    "en": [
+                      "If a foreign intelligence connection is even plausible, lawmakers have a duty to ask rather than wait for certainty that may never come.",
+                      "Personal relationships have historically been real vectors for espionage, so ruling the question out in advance would be naive.",
+                      "Huang can simply deny it under oath if it's false, and that denial becomes part of the public record either way."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep it separate"
+                  },
+                  "points": {
+                    "en": [
+                      "Introducing an unconfirmed personal allegation turns a policy hearing into something closer to a public smear, regardless of guilt.",
+                      "If the claim is false, Huang's reputation is damaged by mere association, which is unfair and hard to undo.",
+                      "Mixing an unproven personal story with a serious chip-smuggling investigation risks distracting from the actual facts that need establishing."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the US tighten AI chip export controls further, even if it costs American companies billions in sales to China?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, tighten further"
+                  },
+                  "points": {
+                    "en": [
+                      "If chips are already leaking through middlemen like cloud companies, current rules clearly aren't working and need to close that gap.",
+                      "National security risks from AI, including military uses, are long-term and hard to reverse once a country has the technology.",
+                      "Short-term revenue losses for one company are a small price compared to the risk of accelerating a rival power's military AI capability."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't tighten further"
+                  },
+                  "points": {
+                    "en": [
+                      "Stricter controls could simply push China to build its own chip industry faster, achieving independence the US doesn't want it to have.",
+                      "Losing Chinese customers handicaps the very companies, like Nvidia, that the US needs to stay ahead in the global AI race.",
+                      "If chips are leaking through loopholes anyway, the problem may be enforcement, not the strictness of the rules themselves, making new restrictions largely symbolic."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "politics",
+      "region": "CN",
+      "source": {
+        "title": "Taiwan Goes to Polls in Tight Local Elections as China Watches",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-goes-to-polls-in-tight-local-elections-as-china-watches"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Taiwan Opposition Party Wins Re-Election in Taipei Mayoral Race"
+          },
+          "summary": {
+            "en": "Al Jazeera details the KMT's hold on Taipei even as the DPP surged elsewhere, explaining the split result city by city. It gives the on-the-ground vote breakdown behind the national headline numbers."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/28/taiwan-opposition-party-wins-re-election-in-taipei-mayoral-race"
+        },
+        {
+          "title": {
+            "en": "Taiwan Elections: KMT Holds Taipei, New Taipei, Loses Taichung, Challenges Rise"
+          },
+          "summary": {
+            "en": "The South China Morning Post offers an analysis of what the mixed results mean for the KMT's internal challenges and strategy going forward. It adds context on the party dynamics behind the headline vote totals."
+          },
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/politics/article/3376154/taiwan-elections-kmt-holds-taipei-new-taipei-loses-taichung-challenges-rise"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "China Insists on 'Reunification' After Taiwan Governing Party's Poll Gains"
+          },
+          "summary": {
+            "en": "Al Jazeera reports Beijing's official reaction to the DPP's strong showing, which is the clearest sign yet of how China is reading the vote. It extends the story from domestic politics into the cross-strait diplomatic consequence."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"
+        },
+        {
+          "title": {
+            "en": "Taiwan Votes to End 'Nuclear-Free Homeland' Policy, Reopen Nuclear Power"
+          },
+          "summary": {
+            "en": "ABC News covers the referendum result separately from the council races, explaining what the policy reversal on nuclear energy will mean going forward. It's a concrete follow-on effect of the same election day."
+          },
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/taiwan-votes-end-nuclear-free-homeland-policy-reopen-138508857"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Taiwan Voters Hand Big Win to the Party That Wants to Keep Running Its Own Island"
+          },
+          "hook": {
+            "en": "Taiwan is a small island near China. People there just voted for local leaders, and the party that wants Taiwan to keep governing itself did very well. Voters also said yes to building nuclear power plants again. China's government responded by saying it still believes Taiwan should one day be part of China."
+          },
+          "story": {
+            "en": [
+              "Taiwan is an island with its own government, its own money, and its own president. China says Taiwan belongs to it. Many people in Taiwan disagree and want to keep deciding things for themselves.",
+              "Last weekend, Taiwan held local elections. People voted for mayors and city councils, kind of like voting for the leaders of towns and cities. One party, called the DPP, wants Taiwan to keep running itself without China's control. The DPP won twice as many council seats as before, and for the first time since 2014, it also got more total votes across the whole island than any other party.",
+              "The other big party, called the KMT, prefers friendlier, closer ties with China. Even though it lost ground overall, the KMT still held on to leadership of Taiwan's two biggest cities, Taipei and New Taipei. That is a bit like losing most games in a season but still keeping the two biggest trophies.",
+              "Voters also answered a special yes-or-no question, called a referendum. They voted to end an old rule that banned new nuclear power plants. This means Taiwan could build nuclear plants again in future years. After the election, China's government repeated its long-held view: that Taiwan must someday join China, whether Taiwan agrees or not."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Elections like this are how grown-ups decide who leads their town, city, or country, a bit like when your class votes for who leads a group project. This particular vote also matters far beyond Taiwan, because it touches a tense disagreement between Taiwan and China that countries all over the world, including the United States, watch very closely."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "referendum"
+              },
+              "def": {
+                "en": "A referendum is a special vote where everyone answers one yes-or-no question, instead of choosing between people running for office."
+              }
+            },
+            {
+              "term": {
+                "en": "reunification"
+              },
+              "def": {
+                "en": "Reunification means joining two separate places back together as one country; China uses this word for its wish to make Taiwan part of China again."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should Taiwan build nuclear power plants again?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, build them"
+                  },
+                  "points": {
+                    "en": [
+                      "Nuclear plants can make huge amounts of electricity without burning coal or gas that pollutes the air.",
+                      "Taiwan is a small island without much oil or coal of its own, so nuclear power could make it less dependent on buying fuel from elsewhere.",
+                      "The voters decided this fairly in a vote, so their choice should be respected."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't build them"
+                  },
+                  "points": {
+                    "en": [
+                      "Even rare nuclear accidents can be very dangerous and affect people for a long time.",
+                      "Nuclear plants create waste that stays dangerous for thousands of years and is hard to store safely.",
+                      "The same money could instead build wind or solar power, which some people think is safer."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If people on an island want to run their own country, should a much bigger neighboring country be able to say they can't?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Taiwan should decide for itself"
+                  },
+                  "points": {
+                    "en": [
+                      "The people who live somewhere usually know best what rules and leaders suit them.",
+                      "Taiwan already has its own government, money, and elections, so in many ways it already runs itself.",
+                      "Forcing people to join another country against their wishes can feel unfair, even if that country is much bigger."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "China should have a say"
+                  },
+                  "points": {
+                    "en": [
+                      "China says Taiwan and China share a long shared history and were once governed together, so China feels it has a real claim.",
+                      "Big disagreements between close neighbors can affect peace and safety for everyone nearby, not just the two sides.",
+                      "Many other countries around the world recognize China's position on this, which makes it not simply Taiwan's decision alone."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Taiwan's Ruling Party Just Won Its Best Local Election Result in Nearly a Decade — and Voters Said Yes to Nuclear Power"
+          },
+          "hook": {
+            "en": "Taiwan held local elections for mayors, county chiefs, and city councils, and the results surprised a lot of people. The ruling Democratic Progressive Party (DPP) doubled its council seats and won the national popular vote for the first time since 2014, flipping the major city of Taichung from the opposition. On the same ballot, voters approved a referendum ending Taiwan's decades-old ban on nuclear power."
+          },
+          "story": {
+            "en": [
+              "Taiwan is a democratic island of about 23 million people that China's government claims as its own territory, even though it has never governed it. That claim sits behind almost everything in Taiwanese politics, because the island's two biggest parties disagree sharply on how to handle it. The DPP, which currently holds the presidency, tends to emphasize Taiwan's separate identity and resist pressure from Beijing. The Kuomintang (KMT), the main opposition, favors warmer, more cooperative ties with mainland China and has historically been friendlier toward eventual unification talks.",
+              "In this round of local elections — which choose mayors, county leaders, and city councils, not the president — the DPP had its strongest showing in years. It doubled the number of council seats it holds nationwide and won the overall popular vote for the first time since 2014, a signal that its support has grown beyond its traditional strongholds. The clearest symbol of that shift was Taichung, Taiwan's second-largest city, which the DPP took away from the KMT. Still, the KMT didn't collapse: it held onto the mayor's offices in Taipei and New Taipei, the island's two largest and most influential cities, meaning the balance of power is genuinely split rather than a clean sweep for either side.",
+              "Voters also decided a separate question that had nothing to do with either party directly: whether to end Taiwan's 'nuclear-free homeland' policy, a commitment adopted years ago to phase out nuclear power entirely, partly in response to safety fears after the 2011 Fukushima nuclear disaster in Japan. The referendum passed, reopening the legal door to nuclear energy. It doesn't instantly restart reactors — that would require further government decisions and investment — but it removes a major policy barrier that had been in place for years, at a moment when Taiwan is worried about energy security and keeping up with the enormous electricity demands of its semiconductor industry, which the whole world depends on for computer chips.",
+              "China's government responded to the election results the way it usually does to Taiwanese political news: by restating that it considers 'reunification' — bringing Taiwan under mainland Chinese rule — inevitable. Beijing does not recognize Taiwan's elections as legitimate expressions of self-governance, since it doesn't accept that Taiwan is a separate country to begin with. This rhetoric is routine, but it underlines why every Taiwanese election gets watched closely well beyond the island itself: the relationship between Taiwan, China, and the United States (which supplies Taiwan with weapons and has deliberately vague policies about defending it) is one of the most closely watched flashpoints in the world.",
+              "Analysts reading the results see them as an early marker for Taiwan's 2028 presidential election, since local races often hint at which party has momentum heading into the bigger national contest. A DPP that's gaining ground nationally, even while losing the two largest cities, suggests a more competitive and closely fought race ahead rather than a clear advantage for either side."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Taiwan's elections matter well beyond its borders because the island is both a flashpoint between the United States and China and the source of most of the world's advanced computer chips. How Taiwan governs itself, and how its voters feel about relations with Beijing, shapes decisions in Washington, Beijing, and in the global economy — including, indirectly, the electronics most people use every day."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Cross-strait relations"
+              },
+              "def": {
+                "en": "The political and economic relationship between Taiwan and mainland China, named for the strait of water separating them."
+              }
+            },
+            {
+              "term": {
+                "en": "Referendum"
+              },
+              "def": {
+                "en": "A direct vote in which citizens decide on a single policy question, separate from voting for a candidate."
+              }
+            },
+            {
+              "term": {
+                "en": "Reunification"
+              },
+              "def": {
+                "en": "China's term for bringing Taiwan under mainland Chinese government rule, a goal Taiwan's government and most of its citizens reject."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should local elections about mayors and city councils be read as signals about Taiwan's stance toward China?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, they reveal the national mood"
+                  },
+                  "points": {
+                    "en": [
+                      "Parties campaign on cross-strait themes even in local races, so voters are responding to those messages too.",
+                      "Shifts in the popular vote, like the DPP winning it nationally for the first time since 2014, have historically preceded changes in presidential races.",
+                      "Outside observers, including Beijing and Washington, already treat these results as meaningful signals, so ignoring that dynamic misses how the election actually functions."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, local races are about local issues"
+                  },
+                  "points": {
+                    "en": [
+                      "Voters often choose mayors based on roads, housing, and local governance, not grand geopolitical questions.",
+                      "Treating every local vote as a referendum on war and peace exaggerates the stakes of ordinary civic elections.",
+                      "Split results, like the DPP gaining seats while losing Taipei and New Taipei, show voters aren't voting as one geopolitical bloc at all."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should Taiwan reopen the door to nuclear power?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, Taiwan needs the energy security"
+                  },
+                  "points": {
+                    "en": [
+                      "Taiwan relies heavily on imported fossil fuels, which could be cut off in a crisis or blockade, making nuclear power a hedge against that risk.",
+                      "Its chip industry needs enormous and reliable electricity supplies that intermittent renewables alone may struggle to guarantee.",
+                      "Nuclear power produces far less carbon pollution than the coal and gas plants it would otherwise rely on."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, the risks and costs outweigh the benefits"
+                  },
+                  "points": {
+                    "en": [
+                      "Taiwan sits on active earthquake fault lines, raising safety concerns similar to those behind the Fukushima disaster that prompted the original ban.",
+                      "Nuclear waste has no permanent storage solution on the island, leaving a problem for future generations.",
+                      "Restarting or building reactors takes years and enormous investment, money that could instead expand renewable energy faster."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "United Fidelity Is Shut in Biggest US Bank Collapse in Two Years",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-11-28/united-fidelity-is-shut-in-biggest-us-bank-collapse-in-two-years"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Bank Failure: United Fidelity Bank, FDIC, OCC"
+          },
+          "summary": {
+            "en": "UPI lays out the regulatory process behind the closure, including the roles of the FDIC and the Office of the Comptroller of the Currency. It's useful for understanding exactly how and why regulators moved to seize the bank."
+          },
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Voices/2026/11/29/bank-failure-united-fidelity-bank-fdic-occ/9651795995467"
+        },
+        {
+          "title": {
+            "en": "United Fidelity Bank's $5.9B Collapse"
+          },
+          "summary": {
+            "en": "Yahoo Finance breaks down the bank's balance sheet and what led to its $5.9 billion in assets becoming a liability for regulators. It adds financial detail beyond the headline failure announcement."
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/united-fidelity-banks-5-9b-173000820.html"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Big Bank in Indiana Closed Its Doors — Here's What Happened to the Money"
+          },
+          "hook": {
+            "en": "On November 28, the US government shut down a bank called United Fidelity Bank in Indiana. The bank held about $5.9 billion, and it is the biggest American bank to collapse in two years. Regulators say it is just one bank's problem, not a sign that other banks are about to fail too."
+          },
+          "story": {
+            "en": [
+              "On November 28, government bank-watchers walked into United Fidelity Bank, in the US state of Indiana, and closed it for good. The bank held about $5.9 billion. That number is so big that if you counted one dollar every single second without stopping, it would take you almost 200 years to reach it.",
+              "This is the seventh US bank to fail this year, and the biggest one since 2024. When a bank 'fails,' it means the bank no longer has enough money to give back to everyone who trusted it with their savings.",
+              "A special government safety net called the FDIC protects people's bank savings. This time, it will have to pay out about $1.83 billion to cover the gap — like refilling a piggy bank that got smashed.",
+              "Regulators say this looks like one bank's own bad luck, not a warning sign for banks everywhere. But they haven't yet fully explained why it happened — whether the bank gave out too many loans that didn't get paid back, too many people rushed to pull their money out at once, or something else entirely."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If your family keeps money in a bank, you're trusting that the bank will keep it safe and hand it back whenever it's needed. This story shows what happens when that trust breaks down — and how a government safety net steps in so ordinary people don't lose their savings even when a bank itself fails."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "FDIC"
+              },
+              "def": {
+                "en": "A US government group that promises to give people their bank savings back, up to a certain amount, even if their bank closes down."
+              }
+            },
+            {
+              "term": {
+                "en": "Bank failure"
+              },
+              "def": {
+                "en": "When a bank runs out of enough money to pay back everyone who put their savings there, so the government has to step in and shut it down."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the government always promise to protect people's bank savings, even when it costs money to do so?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, protect the savers"
+                  },
+                  "points": {
+                    "en": [
+                      "People trust banks with money they worked hard for, and shouldn't lose it because of decisions they never made.",
+                      "If people worry their money isn't safe, they might rush to pull cash out of many banks at once, which could cause even more banks to collapse.",
+                      "Knowing savings are protected helps everyone feel safe using banks for everyday things like paychecks and school fees."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Let banks carry more of the risk"
+                  },
+                  "points": {
+                    "en": [
+                      "If banks know they'll always be rescued, they might take bigger risks with people's money than they should.",
+                      "The safety fund is paid for by fees on all banks, and those costs can get passed on to everyday customers.",
+                      "If people have to think harder about which bank they trust, banks might work harder to stay careful and honest."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should regulators have to tell the public exactly why a bank failed right away, even before they're fully sure?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, share it quickly"
+                  },
+                  "points": {
+                    "en": [
+                      "People who had money in the bank deserve to know what went wrong as soon as possible.",
+                      "Other banks could learn from the mistake faster if the reason is made public right away.",
+                      "Being open quickly can build more trust than staying quiet for a long time."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, wait until they're certain"
+                  },
+                  "points": {
+                    "en": [
+                      "Sharing guesses before everything is checked could scare people into needlessly pulling money from other, perfectly healthy banks.",
+                      "Investigations take time to get the facts right, and rushing could mean blaming the wrong thing.",
+                      "A careful, accurate explanation later protects people's trust better than a fast but shaky one."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "An Indiana Bank Just Became the Biggest US Banking Failure in Two Years"
+          },
+          "hook": {
+            "en": "On November 28, federal regulators shut down United Fidelity Bank, a mid-sized Indiana lender holding close to $6 billion in assets. It is the seventh US bank failure this year, and the largest collapse since 2024. The government agency that insures deposits expects the cleanup to cost it about $1.83 billion."
+          },
+          "story": {
+            "en": [
+              "On the morning of November 28, officials from the Federal Deposit Insurance Corporation, the US government agency that guarantees bank deposits, took control of United Fidelity Bank. The bank, based in Evansville, Indiana, held roughly $5.9 billion in assets — comparable to the total deposits of a mid-sized city's worth of households and small businesses. By the end of the day it no longer existed as an independent institution.",
+              "This is what regulators call a bank \"failure,\" and it happens when a bank can no longer meet its obligations to depositors and creditors. When that happens, the FDIC steps in, usually arranging for a healthier bank to take over the failed one's deposits and branches so that ordinary customers barely notice the switch. The money people had in their accounts, up to legal limits, is protected regardless of what caused the collapse. What is not protected is the FDIC itself, which absorbs the loss — in this case, an estimated $1.83 billion will be drawn from its deposit insurance fund, a pool of money built from fees that all US banks pay in, precisely so it exists for moments like this.",
+              "United Fidelity is the seventh bank to fail in the US this year and the biggest single collapse since 2024, which makes it a notable data point rather than an isolated footnote. A handful of failures a year is not unusual — banks do occasionally make bad loans or lose too many deposits at once — but the size of this one, and the fact that it is part of a short run of failures, is enough to make regulators and reporters pay closer attention.",
+              "What exactly went wrong is still being worked out. Early reporting points to some mix of loan losses, meaning borrowers failing to repay money the bank lent out, and deposit flight, meaning customers pulling their money out faster than the bank could handle, perhaps after losing confidence in its finances. Both are common ways banks get into trouble, but regulators have not yet said which mattered more, or whether mismanagement played a role.",
+              "Regulators have been careful to describe this as an isolated institutional failure — a problem specific to this one bank — rather than a sign of trouble spreading through the wider banking system. That distinction matters enormously, because banking runs on confidence: if depositors start worrying that failures are contagious, they may pull money from banks that are otherwise perfectly healthy, which can turn a single failure into a much bigger problem. Whether the official reassurance reflects a confident reading of the data, or is itself a tool to prevent panic before all the facts are known, is something reasonable people read differently."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you or your family have money in a US bank, this is the system working as designed — insured deposits are protected no matter what happens to the bank holding them. But seven failures in a year, and the biggest one since 2024, is also a signal worth watching, because it shows the industry is under more strain than usual, even if no one is yet calling it a crisis."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "FDIC"
+              },
+              "def": {
+                "en": "The Federal Deposit Insurance Corporation is the US government agency that insures bank deposits and takes charge when a bank fails."
+              }
+            },
+            {
+              "term": {
+                "en": "Deposit insurance fund"
+              },
+              "def": {
+                "en": "A pool of money, built from fees that banks pay in, which the FDIC uses to cover losses and protect depositors when a bank collapses."
+              }
+            },
+            {
+              "term": {
+                "en": "Systemic risk"
+              },
+              "def": {
+                "en": "The danger that one bank's failure could spread fear or financial damage through the whole banking system, rather than staying contained to that one bank."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it responsible for regulators to quickly call a bank failure \"isolated,\" or does that risk misleading the public before the facts are in?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Early reassurance is responsible"
+                  },
+                  "points": {
+                    "en": [
+                      "Panic itself can cause runs on healthy banks, so calming public fear is a practical duty, not just spin.",
+                      "Regulators have access to system-wide data the public doesn't, so their early judgment is informed rather than guesswork.",
+                      "Most single-bank failures genuinely do stay contained, so stating that plainly reflects the usual pattern, not false comfort."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Early reassurance risks misleading people"
+                  },
+                  "points": {
+                    "en": [
+                      "The actual causes of the failure haven't been confirmed yet, so confidence is being expressed before it has been earned.",
+                      "If more failures follow, an early \"isolated\" label damages the credibility regulators most need in a real crisis.",
+                      "The public arguably has a right to cautious uncertainty rather than a managed, reassuring narrative."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a bank this size fails, should the cost be spread across the whole banking system through deposit insurance, or should the failing bank's own investors bear more of the loss?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Spreading the cost system-wide is right"
+                  },
+                  "points": {
+                    "en": [
+                      "Ordinary depositors did nothing wrong and shouldn't suffer for a bank's mismanagement, so broad insurance protects the people with the least power in the situation.",
+                      "Spreading losses prevents a single failure from spiraling into wider panic, which protects everyone's banking, not just this bank's customers.",
+                      "The insurance fund is a known, pre-agreed system that all banks pay into specifically so costs are shared on purpose, not by surprise."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Investors and owners should bear more of the loss"
+                  },
+                  "points": {
+                    "en": [
+                      "If depositors and the system always absorb the damage, banks and their owners have less reason to be careful, a problem economists call moral hazard.",
+                      "Spreading costs across all banks quietly raises fees and costs for customers of banks that had no part in the failure.",
+                      "Visible consequences for the people who actually ran the failed bank make the system fairer than consequences falling mainly on an impersonal fund."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
