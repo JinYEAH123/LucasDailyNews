@@ -17,9 +17,15 @@ name: Daily edition
 #
 # So ask for six times instead, all of them after a noon cutoff and spread
 # across the afternoon and evening. Whichever few GitHub actually serves, each
-# one is a run that can publish. The times are UTC; at UTC-8 they are 12:10,
-# 14:10, 16:10, 18:10, 20:10 and 22:10 local, and an hour later under daylight
-# saving — all still past noon either way.
+# one is a run that can publish.
+#
+# The times are UTC, and they are chosen to stay after a noon cutoff whatever
+# the zone does. At UTC-7 — which is where America/Vancouver now sits all year,
+# tzdata having relabelled it MST from November 2026 when British Columbia
+# stopped falling back — they are 13:10, 15:10, 17:10, 19:10, 21:10 and 23:10
+# local. An hour earlier if a zone ever returns to UTC-8, which is still past
+# noon. Nothing here reads the offset: the job asks appconfig, which asks the
+# zone database, so a rule change costs nothing but a different label.
 on:
   schedule:
     - cron: '10 20 * * *'
@@ -52,6 +58,10 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    # The wait below can hold a run for up to 4.5 hours; generation takes about
+    # 25 minutes after it. Stopping short of GitHub's own six-hour kill means a
+    # job that somehow overruns fails on its own terms instead of vanishing.
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
 
@@ -68,18 +78,62 @@ jobs:
           date_str, _, _ = appconfig.resolve_window(cfg)
           already = pathlib.Path(f"data/editions/{date_str}.json").exists()
 
-          # Due once the cutoff has passed and today's edition is still missing.
-          # Stating it that way makes the job self-healing: if the run at the
-          # cutoff hour is delayed or dropped — GitHub's scheduler makes no
-          # promises — the next hourly run picks the day up instead of losing it.
+          # Due once the cutoff has passed and today's edition is still
+          # missing. Stating it that way makes the job self-healing: a run that
+          # is delayed or dropped does not lose the day, because a later one
+          # picks it up.
           due = now.hour >= cfg.hour and not already
+
+          # And if the cutoff is still ahead, wait for it rather than leaving.
+          #
+          # GitHub fires this job five or six times a day at times of its own
+          # choosing, and measured over four days not one of those twenty runs
+          # landed between 10:00 and 18:00 local. So the first run after a noon
+          # cutoff is always an evening one, and the paper arrived at 18:25,
+          # 19:51 and 20:01 — at dinner or after it, never before. On 2026-11-30
+          # the last morning run came at 11:59 and left one minute early.
+          #
+          # A run that arrives before the cutoff knows the edition is missing
+          # and is already paid for as a runner. Holding it until the cutoff
+          # turns the useless half of GitHub's schedule into the useful half,
+          # and costs nothing editorially: the window still ends at noon, so
+          # the news is exactly as fresh as before — it is just ready by 12:30
+          # instead of after dinner.
+          #
+          # Capped so the job cannot outlive the six-hour limit GitHub puts on
+          # it. A run at 01:00 local still simply leaves; one from 07:30 waits.
+          MAX_WAIT = 4.5 * 3600
+          wait = 0
+          if not already and now.hour < cfg.hour:
+              cutoff = now.replace(hour=cfg.hour, minute=1, second=0, microsecond=0)
+              ahead = (cutoff - now).total_seconds()
+              if 0 < ahead <= MAX_WAIT:
+                  wait = int(ahead)
+                  due = True
+                  # The commit message names the edition, and resolve_window
+                  # answers for the moment it is asked — before the cutoff that
+                  # is yesterday. Ask again for the moment the work will start.
+                  date_str, _, _ = appconfig.resolve_window(
+                      cfg, (now + datetime.timedelta(seconds=wait)).strftime("%Y-%m-%d"))
 
           print(f"go={'true' if due else 'false'}")
           print(f"date={date_str}")
+          print(f"wait={wait}")
           print(f"local={now:%Y-%m-%d %H:%M} {cfg.timezone}", file=sys.stderr)
           print(f"cutoff={cfg.hour:02d}:00  already_published={already}  due={due}",
                 file=sys.stderr)
+          if wait:
+              print(f"the cutoff is {wait // 60} minutes away and today's edition is "
+                    f"missing — holding this run until then rather than leaving and "
+                    f"hoping GitHub comes back", file=sys.stderr)
           PY
+
+      - name: Wait for the cutoff
+        if: steps.due.outputs.wait != '0' && steps.due.outputs.wait != ''
+        run: |
+          echo "Holding ${{ steps.due.outputs.wait }}s until the cutoff, then building"
+          echo "the edition for ${{ steps.due.outputs.date }}."
+          sleep ${{ steps.due.outputs.wait }}
 
       - name: Install dependencies
         if: steps.due.outputs.go == 'true' || github.event_name == 'workflow_dispatch'
