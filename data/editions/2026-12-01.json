@@ -1,0 +1,802 @@
+{
+  "date": "2026-12-01",
+  "window": {
+    "start": "2026-11-30T12:00:00-07:00",
+    "end": "2026-12-01T12:00:00-07:00",
+    "label": {
+      "en": "News from Monday 12:00 PM to Tuesday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-01T12:14:57-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "GLOBAL",
+      "source": {
+        "title": "North Korea's Kim Jong Un meets Xi Jinping in Beijing",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "China, North Korea mark a historic state visit"
+          },
+          "summary": {
+            "en": "NPR traces how the Kim-Xi meeting fits into decades of cautious China-North Korea relations and why this visit breaks a 44-year pattern. Useful for understanding how rare this kind of trip actually is."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit"
+        },
+        {
+          "title": {
+            "en": "Xi Jinping invites North Korea's Kim Jong Un to visit"
+          },
+          "summary": {
+            "en": "CNN's report from the days before the trip lays out how the invitation came together and what each side might want from it. It gives useful lead-up context to the summit itself."
+          },
+          "publisher": "CNN",
+          "url": "https://edition.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "North Korean leader travels to China for first state visit"
+          },
+          "summary": {
+            "en": "Al Jazeera, a Qatari state-funded broadcaster, offers an additional angle on regional reaction to the visit — useful as one more perspective but not a stand-alone account given its state ownership."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/1/north-korean-leader-kim-travels-to-china-for-first-state-visit"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "North Korea's Leader Makes a Rare Trip to China"
+          },
+          "hook": {
+            "en": "Kim Jong Un is the leader of North Korea, a country that almost never lets its leader travel. This week he flew to Beijing, the capital of China, to meet Chinese leader Xi Jinping. It was the first time a North Korean leader had visited China in person since Kim's grandfather did it in 1982 — more than 40 years ago."
+          },
+          "story": {
+            "en": [
+              "Kim Jong Un runs North Korea, a small, closed-off country that keeps most visitors out and tells its own people very little about the world. His grandfather, Kim Il Sung, started the country and was the last North Korean leader to visit China, way back in 1982.",
+              "Just two weeks before this trip, Xi Jinping had hosted a big meeting with US President Donald Trump and Russian President Vladimir Putin, all three leaders together. Trump has also said he would like to meet Kim Jong Un again in person, something he has done before.",
+              "Nobody outside the meeting room knows exactly what Kim and Xi talked about. It could be about easing the tough money rules other countries have placed on North Korea, called sanctions. It could be about North Korean soldiers who have been helping Russia fight in its war in Ukraine. Grown-up experts are guessing, because China and North Korea have not said.",
+              "People who study these countries think Kim is trying to make sure North Korea still matters as the United States, China, and Russia all talk to each other. It is a bit like making sure you still get invited to the group chat when your friends start making new plans without you."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When the leaders of powerful countries meet, it can change whether there is more peace or more tension in the world, even for countries far away. North Korea has nuclear weapons, so what it decides with its closest ally, China, matters for how safe or risky the world feels for everyone, including kids reading the news in other countries."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "state visit"
+              },
+              "def": {
+                "en": "A formal, official trip one country's leader makes to meet another country's leader, usually planned carefully in advance."
+              }
+            },
+            {
+              "term": {
+                "en": "sanctions"
+              },
+              "def": {
+                "en": "Rules other countries use to limit money, trade, or travel with a country they are unhappy with, to pressure it to change."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it a good idea for country leaders to keep meeting and talking, even when they don't trust or like each other much?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, keep talking"
+                  },
+                  "points": {
+                    "en": [
+                      "Talking lowers the chance of a misunderstanding turning into a fight.",
+                      "Leaders can solve small problems before they become big ones.",
+                      "Even rivals need to agree on simple things, like trade routes or safety rules."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, talking isn't enough"
+                  },
+                  "points": {
+                    "en": [
+                      "Meetings can be used just to look friendly on camera without changing anything real.",
+                      "Talking to a leader who treats his own people badly can make him seem more accepted than he should be.",
+                      "Secret meetings let leaders avoid answering to anyone about what they actually promised."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should leaders be allowed to keep what they discussed in private, or should the public always be told?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Privacy is fine"
+                  },
+                  "points": {
+                    "en": [
+                      "Leaders sometimes need to speak freely without worrying every word becomes a headline.",
+                      "Announcing unfinished plans too early can ruin a deal before it's even made.",
+                      "Some details are genuinely safer kept quiet, like plans that affect security."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "The public deserves to know"
+                  },
+                  "points": {
+                    "en": [
+                      "Decisions made by these leaders can affect millions of ordinary people's lives.",
+                      "Without information, citizens can't judge whether their leaders are acting wisely.",
+                      "Secrecy makes it easier for leaders to make promises they never intend to keep."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Kim Jong Un Visits Beijing for the First Time in Over 40 Years"
+          },
+          "hook": {
+            "en": "North Korea's leader, Kim Jong Un, flew to Beijing on December 1 to meet Chinese President Xi Jinping — his first official state visit to China, and the first by any North Korean leader since his grandfather went in 1982. The trip came just two weeks after Xi hosted a three-way summit with the leaders of the United States and Russia, and after President Trump had publicly said he wanted to meet Kim again in person. No one has said what, exactly, Kim and Xi agreed to."
+          },
+          "story": {
+            "en": [
+              "A state visit is the most formal kind of trip a leader can make to another country — full honors, official talks, the works. North Korea hasn't sent its top leader on one to China in 43 years, which tells you this wasn't a routine check-in. Kim Jong Un's father, Kim Jong Il, visited China many times but never as a formal state visit; Kim Jong Un himself has crossed the border before, but always more quietly. This time, Pyongyang wanted the visit noticed.",
+              "To understand why now, you need the backdrop. Two weeks earlier, Xi Jinping had hosted a trilateral summit — a three-way meeting — bringing together the leaders of China, the United States, and Russia. North Korea was not in the room. For a country that depends heavily on both China and Russia for trade, oil, and diplomatic cover at the United Nations, being left out of a meeting between its two biggest friends and its biggest rival is uncomfortable. Around the same time, Trump said publicly that he'd like to restart face-to-face talks with Kim, something the two leaders did several times during Trump's first term without ever reaching a lasting deal.",
+              "Put those two things together and you get a plausible explanation for the timing: Kim may be making sure Beijing doesn't forget who its oldest ally is, just as Washington starts making friendly noises again. North Korea's foreign policy has long depended on playing larger powers off each other — leaning on China and Russia for support while keeping the door open to occasional talks with the U.S., never fully committing to any one relationship. A four-way balancing act between Washington, Beijing, Moscow, and Pyongyang is now visibly in motion, and this visit looks like North Korea repositioning itself inside it.",
+              "What makes the story hard to pin down is that almost nothing about the actual meeting has been confirmed. Analysts are speculating about three main possibilities. One is sanctions relief — China could quietly ease enforcement of the economic penalties, called sanctions, that the UN has placed on North Korea over its nuclear weapons program, something China has sometimes done in the past when it wanted to reward or support Pyongyang. Another is military cooperation, since North Korea has sent thousands of troops to fight alongside Russia in its war in Ukraine, and Kim may want Chinese acknowledgment or support for that arrangement. A third is straightforward economic aid, given North Korea's struggling economy. No joint statement or official summary has been released, so all three remain guesses rather than facts.",
+              "That absence of detail is itself telling. Both governments control their state media tightly, and neither has chosen to publicize specifics — which suggests either the talks didn't produce anything concrete enough to announce, or whatever was agreed is sensitive enough that both sides prefer silence for now."
+            ]
+          },
+          "why_it_matters": {
+            "en": "How North Korea, China, Russia, and the United States line up against or alongside each other shapes decisions about nuclear weapons, war in Ukraine, and trade that eventually touch everyone — through oil prices, the stability of U.S. alliances in Asia, and the risk of larger conflicts. A visit like this is one of the few visible signals of which way that alignment is shifting, even when the details stay hidden."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "State visit"
+              },
+              "def": {
+                "en": "The most formal, official kind of trip a head of state makes to another country, involving ceremony and high-level talks."
+              }
+            },
+            {
+              "term": {
+                "en": "Sanctions"
+              },
+              "def": {
+                "en": "Economic penalties — like bans on trade — that countries or the United Nations impose on a government to pressure it to change its behavior."
+              }
+            },
+            {
+              "term": {
+                "en": "Trilateral summit"
+              },
+              "def": {
+                "en": "A formal meeting between the leaders of exactly three countries, usually to discuss shared interests or disputes."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the U.S. pursue direct talks with Kim Jong Un even without a promise to give up nuclear weapons first?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, talk anyway"
+                  },
+                  "points": {
+                    "en": [
+                      "Decades of refusing to talk unless North Korea disarms first have produced zero disarmament and an ever-larger arsenal.",
+                      "Face-to-face diplomacy can reduce the risk of miscalculation and open channels even if it doesn't solve everything at once.",
+                      "Smaller, step-by-step agreements — on testing, inspections, or trade — are more realistic than an all-or-nothing deal."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, hold the line"
+                  },
+                  "points": {
+                    "en": [
+                      "Meeting with Kim without preconditions grants him legitimacy and photo opportunities he can use for domestic propaganda.",
+                      "Past summits under Trump produced handshakes and headlines but no verified reduction in North Korea's weapons programs.",
+                      "Negotiating without sanctions or pressure as leverage risks rewarding bad behavior, including troop support for Russia's war."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is North Korea's closeness to China and Russia a sign that it's gaining power, or that it has no other choice?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "A sign of strength"
+                  },
+                  "points": {
+                    "en": [
+                      "North Korea has leverage now that it didn't have before, since Russia badly needs troops and ammunition for its war.",
+                      "Being courted by two major powers simultaneously gives Pyongyang room to negotiate better terms from each.",
+                      "Decades of enduring sanctions without collapsing suggests the regime is more resilient and strategically patient than outsiders assume."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "A sign of dependency"
+                  },
+                  "points": {
+                    "en": [
+                      "North Korea's economy is small and struggling, and it relies on China and Russia for fuel, food, and diplomatic protection it cannot do without.",
+                      "Sending troops to fight in someone else's war suggests North Korea needs favors from Russia more than Russia needs North Korea.",
+                      "A country confident in its own standing wouldn't need a rare, highly symbolic state visit just to reassure its only major ally."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "China rejects US business risk warning, says curbs hurt firms",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-rejects-us-business-risk-warning-says-curbs-hurt-firms"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Trump administration warns firms of China business risks"
+          },
+          "summary": {
+            "en": "CNBC's report on the original advisory lays out exactly which U.S. agencies signed it and what specific risks — regulatory, legal, operational — they flagged for companies. It's useful for understanding what Beijing is objecting to."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "China pushes back on US business risk warning"
+          },
+          "summary": {
+            "en": "This wire account (also carried by ABC News, so treat as one source rather than independent confirmation) adds detail on the specific language Beijing used in its rejection. It helps readers see the exact diplomatic wording each side chose."
+          },
+          "publisher": "Yahoo Finance (AP)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/china-pushes-back-us-warns-161543692.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The US Tells Its Companies: Be Careful in China. China Says: That's Not Fair."
+          },
+          "hook": {
+            "en": "The United States government sent out an official warning telling American companies to be careful doing business in China. One day later, China's government said the warning was unfair and wrong, and demanded it be taken back. No new punishments were given out by either side, but the argument itself was a big deal."
+          },
+          "story": {
+            "en": [
+              "Imagine your school sent home a note telling parents, 'Be careful sending your kids to that other school's camp, new rules there make it risky.' Now imagine the other school wrote back saying, 'That note is a lie, and you're just trying to make us look bad.'",
+              "That's close to what just happened between the United States and China. Three U.S. government departments teamed up and told American companies that doing business in China had become riskier, because of new Chinese rules about information and regulations.",
+              "China's government fired back fast. It said the American warning was untrue and was really just an attempt to make China look bad on purpose, and to meddle in China's own affairs.",
+              "Both sides think the other one started it. The U.S. says it's just protecting its own companies from new Chinese rules. China says the U.S. is upset about something else entirely: America has been blocking China from buying advanced computer chips used for artificial intelligence."
+            ]
+          },
+          "why_it_matters": {
+            "en": "A huge number of things you use, like phones, toys, and clothes, are made by companies that do business between America and China. When the two governments argue like this, it can make it harder or scarier for companies to keep working together, which can eventually affect what things cost or how easy they are to get."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "advisory"
+              },
+              "def": {
+                "en": "An official warning a government sends out to tell people or companies about a risk they should know about."
+              }
+            },
+            {
+              "term": {
+                "en": "regulations"
+              },
+              "def": {
+                "en": "Rules a government makes that companies have to follow, like how they handle information or run their business."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Was it fair for the United States to warn its own companies about doing business in China?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it was fair"
+                  },
+                  "points": {
+                    "en": [
+                      "A government's job is to protect its own people and companies from risks they might not see.",
+                      "If China really did change its rules in ways that make business riskier, companies deserve to know.",
+                      "Giving a warning isn't the same as punishing anyone, it just shares information."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it wasn't fair"
+                  },
+                  "points": {
+                    "en": [
+                      "The warning could be more about punishing China for other reasons, like the computer chip dispute, than about real new risks.",
+                      "Making a public accusation can damage trust between two countries and make things worse, not safer.",
+                      "If the real goal was about chips and technology, it would be more honest to say that directly."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should two countries keep doing business together even when their governments don't trust each other?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, keep trading"
+                  },
+                  "points": {
+                    "en": [
+                      "Trading keeps both countries' factories and workers busy, which helps regular people on both sides.",
+                      "Stopping trade over an argument can hurt companies and families who had nothing to do with the disagreement.",
+                      "Countries can disagree with each other's governments while still doing business, the same way two neighbors can still share tools even if they sometimes argue."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, trust should come first"
+                  },
+                  "points": {
+                    "en": [
+                      "If you don't trust someone to play fair, doing business with them can leave you open to being tricked or treated unfairly.",
+                      "Depending on a country you don't trust for important things, like computer chips or medicine, can be risky if the relationship suddenly breaks down.",
+                      "Sometimes standing firm and saying 'we won't do business until this is fixed' sends a stronger message than quietly continuing anyway."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Washington Tells U.S. Companies: China Is Getting Riskier. Beijing Says: You're Smearing Us."
+          },
+          "hook": {
+            "en": "On December 1, China's commerce ministry formally rejected a warning that three U.S. government departments had issued the day before, telling American companies that doing business in China now carries serious legal and regulatory risks. Beijing called the warning an insult and an interference in its internal affairs. No new tariffs or penalties came with either statement — just two governments publicly disagreeing, in writing, about whether it's safe to do business with each other."
+          },
+          "story": {
+            "en": [
+              "On November 30, three U.S. government departments — State, Commerce, and Treasury — put their names on a joint advisory, a formal written warning aimed at American companies. Its message: China's business environment has 'significantly deteriorated,' and firms operating there now face real legal, regulatory, and operational risks. The advisory pointed to a wave of new Chinese rules — on data handling, on exports, on what information companies can share — as reasons for American businesses to think carefully before investing or expanding in China.",
+              "China's Ministry of Commerce didn't wait long to respond. Within a day, it issued its own statement rejecting the advisory outright, accusing Washington of trying to smear China's business climate and meddle in matters that are none of its concern. Beijing's position is that its regulations are ordinary sovereign lawmaking — every country sets rules for companies operating within its borders — and that the U.S. advisory is really a political move dressed up as consumer protection.",
+              "That disagreement doesn't exist in a vacuum. For the past few years, the U.S. has steadily tightened export controls — restrictions on selling certain technology abroad — specifically targeting China's access to advanced computer chips used in artificial intelligence. Washington says this is about national security: those chips can be used to build weapons systems and surveillance tools, so letting a strategic rival buy them freely is too risky. Beijing sees it differently — as an attempt to keep China permanently behind technologically, using 'security' as a convenient excuse.",
+              "This is the lens through which each side reads the other's latest move. Washington frames its advisory as simply protecting its own companies from genuinely new risks: China has passed data security laws that make it harder for foreign firms to move information in and out of the country, and regulators have shown more willingness to investigate and penalize foreign businesses. Beijing frames the advisory as retaliation — a way to discourage investment in China and tighten the economic squeeze that started with the chip restrictions.",
+              "What makes this exchange notable isn't its size — no money changed hands, no company was fined, no tariff was raised. It's the format. Governments usually signal displeasure through tariffs, sanctions, or diplomatic back-channels. Here, both sides chose to put their disagreement into formal documents, issued one day apart, each accusing the other of bad faith. That's a more direct and public kind of confrontation than the usual pattern, and it suggests neither government currently feels much need to soften its language for the other's benefit."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you've ever bought a phone, a laptop, or anything with a computer chip in it, the parts likely passed through factories or supply chains touching both the U.S. and China — so when these two governments openly distrust each other's business environment, the ripple reaches products you use every day. It also shows how arguments over technology, like who gets access to advanced chips, spill into nearly everything else these two countries discuss."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "advisory"
+              },
+              "def": {
+                "en": "A formal government warning that doesn't carry legal penalties itself but signals official concern and encourages caution."
+              }
+            },
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict which goods or technologies, like advanced computer chips, can be sold to certain countries."
+              }
+            },
+            {
+              "term": {
+                "en": "Ministry of Commerce"
+              },
+              "def": {
+                "en": "The Chinese government department that handles trade policy and speaks officially on business and commercial disputes with other countries."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Was the U.S. advisory a genuine effort to protect American businesses, or a political pressure tactic aimed at China?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It was genuine protection"
+                  },
+                  "points": {
+                    "en": [
+                      "China has passed real new laws on data and business conduct that create new legal exposure for foreign firms operating there.",
+                      "Governments routinely issue advisories about risky business environments elsewhere, and doing so isn't inherently hostile.",
+                      "Companies benefit from an early, clear warning rather than discovering regulatory risk the hard way, through fines or legal trouble."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It was political pressure"
+                  },
+                  "points": {
+                    "en": [
+                      "The timing, right alongside ongoing disputes over chip exports, suggests the advisory is part of a broader strategy to pressure China economically.",
+                      "Issuing it jointly through three major departments signals a coordinated political statement, not a routine business notice.",
+                      "If the goal were purely to inform companies, it could have been done more quietly, without the public, confrontational framing that invited a diplomatic clash."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should governments publicly warn their own companies about doing business in a rival country, even when it damages relations between the two states?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, companies deserve the warning"
+                  },
+                  "points": {
+                    "en": [
+                      "Businesses have a right to clear information about legal and regulatory risk before they invest large sums of money.",
+                      "Silence to preserve diplomatic politeness could leave companies exposed to real financial and legal harm.",
+                      "Transparency, even when uncomfortable, is generally better than governments quietly managing risk behind closed doors."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it does more harm than good"
+                  },
+                  "points": {
+                    "en": [
+                      "Public warnings like this can become self-fulfilling, discouraging investment and worsening the very relationship that might otherwise defuse tension.",
+                      "It hands the rival government a convenient excuse to further tighten its own domestic business rules, out of a sense of retaliation.",
+                      "Quieter diplomatic channels could convey the same risk information to companies without turning it into a public, nation-to-nation confrontation."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "Congress presses Nvidia's Jensen Huang in hearings",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Nvidia's Jensen Huang faces Congress over China chip questions"
+          },
+          "summary": {
+            "en": "CNBC's account of the same day's testimony adds detail on specific lawmaker questions about export enforcement. It helps fill in what was actually asked in the hearing room."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+        },
+        {
+          "title": {
+            "en": "Nvidia's board stands behind Huang as CEO"
+          },
+          "summary": {
+            "en": "Axios's report from the prior week covers Huang's brief resignation and reinstatement, which is necessary context for why Congress is pressing him now. It explains how the scandal escalated before reaching Capitol Hill."
+          },
+          "publisher": "Axios",
+          "url": "https://www.axios.com/2026/11/23/nvidia-board-jensen-huang-as-ceo"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Nvidia's Jensen Huang tells lawmakers he didn't share sensitive information with Alice Huang"
+          },
+          "summary": {
+            "en": "Engadget's account adds specifics on what Huang said he did and didn't disclose to Alice Huang, going further into the substance of his testimony. It's useful for readers who want the actual claims and denials, not just the hearing's existence."
+          },
+          "publisher": "Engadget",
+          "url": "https://www.engadget.com/2332041/nvidia-jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The Chip Boss Who Quit for Five Days Gets Questioned by Congress"
+          },
+          "hook": {
+            "en": "Nvidia makes the most powerful computer chips in the world, the kind that run AI programs. The US has a rule that says companies cannot sell their newest, strongest chips to China. Some of those chips turned up in China anyway, and now Nvidia's boss has had to answer tough questions about it."
+          },
+          "story": {
+            "en": [
+              "Nvidia builds special chips that act like super-fast brains for computers. These chips power things like chatbots and AI tools. The US government worries that if China gets the newest, strongest versions, it could use them in ways that threaten other countries, so it made a rule against selling them there.",
+              "Some of these advanced chips were found sitting in a warehouse in Shanghai, a huge city in China. People traced them back to a businesswoman named Alice Huang, who works at a Chinese company. US officials wondered if she might secretly be gathering information for the Chinese government, something called being a spy.",
+              "Nvidia's boss, Jensen Huang, knows Alice Huang. The trouble got so serious that he actually quit his job as CEO for a few days, before Nvidia's board of leaders asked him to come back.",
+              "This week, he answered questions from US lawmakers behind closed doors. He said he does not think Alice Huang is a spy, but he did not deny that they talk to each other. Lawmakers are still investigating, and it could take weeks before they are done."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Imagine a rule at your school says certain tools can only be used in certain places, and then one of those tools turns up somewhere it should not be. People would want to know how that happened and whether anyone broke the rule on purpose. This is the grown-up version of that, except the \"tool\" is some of the most powerful technology on Earth, and the rule exists because countries do not fully trust each other with it."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Rules that stop a country from selling certain powerful or dangerous products to other countries."
+              }
+            },
+            {
+              "term": {
+                "en": "testify"
+              },
+              "def": {
+                "en": "To answer questions and tell what you know, usually to a court or to government lawmakers."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should Jensen Huang have kept his job as CEO after this trouble, or should he have stayed resigned?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "He should have kept his job"
+                  },
+                  "points": {
+                    "en": [
+                      "He built Nvidia into one of the most valuable companies in the world, and losing him suddenly could hurt everyone who works there.",
+                      "He said he did not believe he did anything wrong on purpose, and nobody has proven he broke the export rule himself.",
+                      "One risky contact does not automatically mean the whole company failed at its job."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "He should have stayed resigned"
+                  },
+                  "points": {
+                    "en": [
+                      "As the boss, he is responsible for making sure his company follows the rules, even if he personally did nothing wrong.",
+                      "Once people stop trusting a leader, bringing him back after only a few days might not be enough time to fix that.",
+                      "Rushing him back could tell everyone that making money matters more than following safety rules."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should companies get to decide for themselves who they trust and talk to, or should the government have the final say?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Companies should decide"
+                  },
+                  "points": {
+                    "en": [
+                      "Business leaders meet all kinds of people every day, and not every meeting is dangerous or secretive.",
+                      "Companies often understand their own industry and partners better than government officials sitting far away.",
+                      "Too many government rules could slow down useful new inventions and ideas."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "The government should have the final say"
+                  },
+                  "points": {
+                    "en": [
+                      "Some choices affect the safety of an entire country, not just one company's profits.",
+                      "A company trying hard to make money might overlook risks that a company less focused on profit would notice.",
+                      "Only the government can see certain secret information that ordinary companies are not allowed to know about."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "The World's Most Valuable Chipmaker Gets Grilled Over How Its Best AI Chips Reached China"
+          },
+          "hook": {
+            "en": "On December 1, Nvidia's CEO Jensen Huang sat through hours of closed-door questioning from Congress about how the company's most powerful AI chips wound up in China, where U.S. rules say they aren't supposed to go. He was also asked about his contacts with a Chinese executive, also named Huang, whom officials suspect might be gathering intelligence for the Chinese government. He said he didn't believe that — but he didn't deny knowing her."
+          },
+          "story": {
+            "en": [
+              "Nvidia makes the chips that power almost every major AI system in the world, from chatbots to self-driving car software. Its newest and most powerful chips, called Blackwell, are so advanced that the U.S. government restricts selling them to China, worried they could help the Chinese military or give China's tech industry too big an edge. These restrictions are known as export controls — laws that block certain products, usually ones with security implications, from being sold to specific countries or companies.",
+              "The problem for Nvidia: some of its advanced chips have turned up in China anyway. Investigators reportedly found chips traced back to Nvidia sitting in a warehouse in Shanghai, linked to a Chinese company called Megaspeed. One of Megaspeed's executives, a woman named Alice Huang (no relation to Jensen Huang, despite the shared surname), has drawn scrutiny from U.S. officials who suspect she might be working, directly or indirectly, on behalf of Chinese intelligence services — someone who gathers information or exerts influence for a foreign government, sometimes without ever formally being a declared agent.",
+              "Jensen Huang had known Alice Huang and interacted with her, which is exactly why lawmakers wanted to talk to him. The affair briefly shook Nvidia itself: Huang stepped down as CEO at one point amid the controversy, only for Nvidia's board to reinstate him days later. That reversal suggests the board either found the concerns didn't warrant losing their CEO, or decided the company couldn't afford the disruption of replacing him — reasonable people can read it either way.",
+              "In his testimony to the House and Senate committees, Huang told lawmakers he personally did not believe Alice Huang was a spy or intelligence asset, based on his own dealings with her. But he stopped short of denying that a relationship existed, and he didn't offer an explanation for how Nvidia-linked chips ended up in a Shanghai warehouse tied to her company.",
+              "The investigations aren't over. Lawmakers are expected to keep digging for weeks into whether Nvidia's internal systems for tracking where its chips go — its export compliance controls — were strong enough, or whether the company either missed warning signs or looked the other way. Because Nvidia is currently the most valuable company in the world, built almost entirely on the AI chip boom, how this plays out will shape how closely every chipmaker's exports get watched from here on."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips inside your phone, your family's car, and the AI tools you might already be using at school all trace back to a tiny number of companies like Nvidia — which means decisions made in Washington about what those companies can sell, and to whom, ripple out into the technology everyone uses. This case is also a preview of a bigger tension: as AI becomes a tool of both economic power and military power, governments will keep trying to control who gets the best versions of it, and companies will keep being caught in the middle."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Laws that block certain products, especially ones with security risks, from being sold to specific countries or companies."
+              }
+            },
+            {
+              "term": {
+                "en": "Intelligence asset"
+              },
+              "def": {
+                "en": "A person who secretly gathers information or exerts influence for a foreign government, sometimes without being an official spy."
+              }
+            },
+            {
+              "term": {
+                "en": "Compliance controls"
+              },
+              "def": {
+                "en": "A company's internal systems for checking that its products and sales actually follow the law."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should Jensen Huang be held personally responsible if Nvidia's chips ended up in China, even if he didn't intend for that to happen?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, hold him accountable"
+                  },
+                  "points": {
+                    "en": [
+                      "As CEO, he's ultimately responsible for the systems that are supposed to stop this exact outcome.",
+                      "His own personal contact with someone under suspicion of being a foreign intelligence asset raises the stakes beyond an ordinary compliance slip.",
+                      "If leaders face no real consequences, there's little incentive for any company to take export rules seriously."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that's too harsh"
+                  },
+                  "points": {
+                    "en": [
+                      "Global supply chains are enormous and complex; products can be resold or rerouted by third parties far outside a CEO's control.",
+                      "Knowing someone personally isn't evidence of wrongdoing, and punishing him for an unproven suspicion sets a troubling precedent.",
+                      "Nvidia's board, who know the company's internal workings far better than outside observers, reinstated him almost immediately."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the U.S. restrict the sale of its most advanced AI chips to China at all?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, restrict them"
+                  },
+                  "points": {
+                    "en": [
+                      "The most powerful chips can be used to train AI systems with military and surveillance applications, which is a genuine national security concern.",
+                      "Once the technology is out, it can't be recalled — caution before the fact matters more than regret after.",
+                      "Allowing unrestricted sales could let a strategic rival close a technology gap the U.S. government has decided is worth protecting."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't restrict them"
+                  },
+                  "points": {
+                    "en": [
+                      "Blocking sales pushes China to build its own chip industry faster, potentially losing U.S. companies long-term influence and revenue for a temporary edge.",
+                      "China is an enormous market, and U.S. chipmakers lose billions in sales, money that funds the next generation of research.",
+                      "Restrictions are hard to enforce perfectly, as this very case shows, so they may create the appearance of security without much of the substance."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
