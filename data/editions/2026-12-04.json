@@ -1,0 +1,769 @@
+{
+  "date": "2026-12-04",
+  "window": {
+    "start": "2026-12-03T12:00:00-07:00",
+    "end": "2026-12-04T12:00:00-07:00",
+    "label": {
+      "en": "News from Thursday 12:00 PM to Friday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-04T19:39:07-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "Nvidia CEO Jensen Huang testifies before Senate Banking Committee",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Nvidia CEO Jensen Huang testimony: live updates"
+          },
+          "summary": {
+            "en": "CNBC's rolling coverage captures senators' exact questions and Huang's answers in real time, including the Singapore revenue numbers lawmakers cited."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        },
+        {
+          "title": {
+            "en": "Huang addresses affair, chip 'leakages' in testimony: highlights"
+          },
+          "summary": {
+            "en": "Bloomberg's rundown focuses on the personal-relationship questioning and how markets reacted to Huang's answers on export compliance."
+          },
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/huang-addresses-affairs-chip-leakages-testimony-highlights"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The Man Who Makes America's Smartest Computer Chips Gets Grilled by Senators"
+          },
+          "hook": {
+            "en": "Jensen Huang runs a company called Nvidia that makes some of the most powerful computer chips in the world — the kind that power artificial intelligence, or AI. The U.S. government has rules saying these special chips cannot be sold to China. But some of them got there anyway, and on December 3, Huang had to answer tough questions about it in front of a room full of U.S. senators."
+          },
+          "story": {
+            "en": [
+              "Imagine you own a toy that's so advanced, the government says you can't sell it to a certain country because it might be used for something risky. That's basically Nvidia's AI chips. The U.S. worries China could use the most powerful ones for things like building weapons or spying technology.",
+              "Jensen Huang sat in front of the Senate Banking Committee — a group of lawmakers who ask questions and can make new rules — and admitted for the first time that some of these chips did reach China. He said it happened through 'leakages,' meaning the chips slipped through gaps in the supply chain rather than being sent there on purpose.",
+              "Senators didn't stop there. They also asked about a big jump in money Nvidia made from Singapore, a small country some lawmakers think might be a secret stopping point for chips headed to China. And they asked about a woman Huang had a personal relationship with, who U.S. officials say had contact with Chinese spies — though nobody has proven she did anything wrong with that connection.",
+              "After the hearing, Nvidia's stock price dropped, meaning people who own small pieces of the company saw them become worth less money. Meanwhile, rival chip companies like Micron, AMD, and Intel saw their stock go up, because investors think stricter rules could help them instead. Congress has now opened a bigger investigation, with a secret hearing happening December 9."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips inside your tablet, your parents' phone, and even some toys are getting smarter because of AI technology like this. How countries control who gets the most powerful AI chips could shape who builds the smartest robots, the best translation apps, and even future weapons — which is why lawmakers are watching this so closely."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Rules a government makes about which products can or cannot be sold to another country."
+              }
+            },
+            {
+              "term": {
+                "en": "testify"
+              },
+              "def": {
+                "en": "To answer questions in front of lawmakers or in a courtroom, usually while promising to tell the truth."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If something goes wrong by accident inside a huge company, is it fair to blame the person at the top?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, the boss is responsible"
+                  },
+                  "points": {
+                    "en": [
+                      "The CEO is in charge of the whole company, so problems happening under their watch are their job to prevent.",
+                      "If leaders are never blamed for mistakes, they might not try hard enough to stop them from happening again.",
+                      "People trust a company because they trust its leader, so the leader should answer for what the company does."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that's not fair if it was an accident"
+                  },
+                  "points": {
+                    "en": [
+                      "One person can't personally check every single shipment in a giant company that sells to the whole world.",
+                      "Punishing someone for a genuine accident might make leaders too scared to admit mistakes honestly next time.",
+                      "The people who actually broke the rules in the middle of the supply chain are the ones who really caused the problem."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should who someone is dating affect whether people trust them at their job?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's reasonable to ask questions"
+                  },
+                  "points": {
+                    "en": [
+                      "If someone close to you has contact with a foreign government's spies, it's reasonable for others to wonder if secrets could leak.",
+                      "People in very important jobs sometimes have to accept extra questions about their personal life because so much is at stake.",
+                      "Even without proof of wrongdoing, it's sensible to check carefully when national safety might be involved."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that's unfair to the person"
+                  },
+                  "points": {
+                    "en": [
+                      "You shouldn't be blamed for who you love, especially with no proof you did anything wrong yourself.",
+                      "Everyone has friends, family, or partners they can't fully control or vouch for.",
+                      "Judging someone by their relationships instead of their own actions could unfairly hurt innocent people."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Nvidia's CEO Admits US Chips Are Reaching China Anyway, and Congress Wants Answers"
+          },
+          "hook": {
+            "en": "On December 3, Nvidia's chief executive Jensen Huang told a Senate committee that his company's most advanced AI chips have been ending up in China despite American rules banning that. He said it happens through 'leakages' in the supply chain, not deliberate rule-breaking. Senators weren't fully convinced, and Congress is now opening a wider investigation into him and the company."
+          },
+          "story": {
+            "en": [
+              "Nvidia makes the specialised computer chips that power almost every major artificial intelligence system in the world, from chatbots to military research tools. Because these chips are so powerful, the US government restricts selling the best ones to China, worried they could help China's military or give it an edge in the AI race. Huang's appearance before the Senate Banking Committee (a group of senators who oversee finance and trade policy) was his first time admitting under oath that the ban isn't working perfectly.",
+              "Huang's explanation was that chips leak into China through complicated supply chains — meaning a chip gets sold to a company in one country, then resold or rerouted, until it ends up somewhere it was never supposed to go, without Nvidia directly selling to anyone banned. Senators Ruben Gallego, David McCormick, Pete Ricketts and Jim Banks weren't satisfied with that framing. They pushed him on a specific detail: Nvidia's sales in Singapore have jumped sharply, and some lawmakers suspect Singapore is being used as a stopover point, where chips officially sold there actually continue on to China.",
+              "The hearing also touched on something more personal and more unusual for a corporate testimony: Huang's relationship with a woman US officials say had contact with Chinese intelligence services. Nobody has shown that any secrets or chip designs changed hands because of this relationship — it remains unconfirmed — but the fact that senators raised it at all shows how seriously they're treating the possibility that export controls could be undermined through channels that have nothing to do with paperwork or factories.",
+              "Markets reacted immediately. Nvidia's stock price dropped after the testimony, while rival chipmakers Micron, AMD, Marvell and Intel all gained value. Investors read the hearing as a signal that Washington is about to tighten enforcement of chip export rules, which would hurt Nvidia's China-related sales but could hand business to competitors who sell different kinds of chips or have less exposure to the China market.",
+              "This isn't over. According to NPR, Congress is now opening what it describes as an 'extensive' investigation into both Huang personally and Nvidia as a company. A classified hearing — meaning closed to the public, likely because it involves intelligence information — is already scheduled at the House Intelligence Committee for December 9. Huang maintains that Nvidia follows all export rules and denies any wrongdoing, and no independent investigation has yet confirmed how serious the intelligence concerns actually are."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips at the centre of this fight are the building blocks of AI systems that will shape jobs, warfare, and technology for decades — so who controls them, and who can get around the rules, matters well beyond one company's stock price. It's also a case study in how hard it is to police a global supply chain: a rule written in Washington can be dodged through a warehouse in another country entirely."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that ban or restrict selling certain products — here, advanced computer chips — to specific countries for security reasons."
+              }
+            },
+            {
+              "term": {
+                "en": "Supply chain"
+              },
+              "def": {
+                "en": "The full chain of companies and countries involved in making, shipping, and reselling a product before it reaches its final buyer."
+              }
+            },
+            {
+              "term": {
+                "en": "Classified hearing"
+              },
+              "def": {
+                "en": "A government meeting closed to the public and press because it involves sensitive national security information."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should Jensen Huang be held personally responsible if his company's chips reached China through resellers he didn't directly control?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, hold him accountable"
+                  },
+                  "points": {
+                    "en": [
+                      "As CEO, he is responsible for designing systems that prevent his products from reaching banned destinations, not just for the final sale.",
+                      "A company as large and well-resourced as Nvidia can afford to trace and monitor its major resale routes, including a sudden spike like the one in Singapore.",
+                      "If executives can blame 'leakages' whenever enforcement fails, export control laws become nearly impossible to enforce against anyone."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that's an unreasonable standard"
+                  },
+                  "points": {
+                    "en": [
+                      "Global supply chains involve thousands of resellers and middlemen that no single company can fully police once a product leaves its hands.",
+                      "Punishing a CEO for third-party smuggling could discourage honest reporting and cooperation with investigators out of fear of liability.",
+                      "Nvidia operates legally where it sells and can't be expected to enforce foreign policy on behalf of the government in every country its buyers operate in."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the US tighten chip export rules even if it costs Nvidia money and American jobs?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, tighten the rules"
+                  },
+                  "points": {
+                    "en": [
+                      "If advanced AI chips genuinely strengthen a rival country's military or surveillance capacity, the security risk outweighs one company's profits.",
+                      "Loopholes being exploited now will only get easier to use as the technology becomes more valuable, so enforcement needs to catch up quickly.",
+                      "Allowing commercial interests to soften national security policy sets a precedent that weakens control over future, even more powerful technology."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep rules as they are or loosen them"
+                  },
+                  "points": {
+                    "en": [
+                      "Overly strict controls could push China to build its own advanced chip industry faster, reducing US influence over the technology entirely.",
+                      "Nvidia and its American employees bear real economic costs, while it's unclear the restrictions meaningfully slow China's AI progress.",
+                      "Trade restrictions that are too aggressive can invite retaliation that hurts other American industries far beyond chipmaking."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "Tech giants, Microsoft, Anthropic sound alarm on quantum cryptography after NSA warning",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Tech giants sound alarm over encryption: what you need to know"
+          },
+          "summary": {
+            "en": "A wire-style explainer of the joint industry statement and the NSA warning behind it; note Al Jazeera is Qatar state-funded, so it is used here only for factual summary, not for framing or opinion."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/4/tech-giants-sound-alarm-over-encryption-tech-what-you-need-to-know"
+        },
+        {
+          "title": {
+            "en": "Tech giants urge cybersecurity overhaul"
+          },
+          "summary": {
+            "en": "UPI's wire report lists the companies involved and summarizes the NSA's specific wording on AI-accelerated quantum risk."
+          },
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/03/tech-giants-urge-cybersecurity-overhaul/4681796289772/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Is post-quantum cryptography still unhackable?"
+          },
+          "summary": {
+            "en": "A plain-language explainer of how post-quantum cryptography works and why experts disagree on how soon quantum computers could threaten it."
+          },
+          "publisher": "Live Science",
+          "url": "https://www.livescience.com/technology/quantum/is-post-quantum-cryptography-still-unhackable"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Tech Giants Warn: The Internet's Locks May Need Changing"
+          },
+          "hook": {
+            "en": "On December 3, eight of the world's biggest tech companies — including Apple, Google, Microsoft and Amazon — all signed the same warning together. They said the secret codes protecting your messages, bank accounts and passwords online might soon be breakable. A new kind of super-fast computer, called a quantum computer, could one day crack these codes far faster than any computer has before."
+          },
+          "story": {
+            "en": [
+              "Think of encryption like a lock on your diary. Right now, that lock is so complicated that even the fastest computers today would take longer than your whole lifetime to pick it. Quantum computers work in a totally different way, using the strange rules of tiny particles, and someday they might pick that lock in minutes instead.",
+              "On December 3, eight giant companies — Amazon, Apple, Google, Microsoft, Oracle, Cloudflare, Anthropic and OpenAI — stood together and said: change the locks now, before it's too late. The warning came after America's spy agency, the NSA, said new computers helped by artificial intelligence could threaten the codes protecting almost everything online, from emails to bank transfers to government secrets.",
+              "One boss, Matthew Prince of Cloudflare, put it simply: 'Do not ignore this.' Investors got nervous too. Shares in Meta, Microsoft and Amazon dipped a little as people worried about how expensive and messy it would be to swap out every lock on the internet.",
+              "Nobody has actually broken these codes yet. Some people think an AI model made surprising progress on math problems related to code-breaking, but exactly what alarmed the NSA has not been fully explained to the public, and no real attack has been confirmed."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When you play an online game, send a message, or your parents do online banking, encryption is the invisible lock keeping all of it safe. If quantum computers really can break today's locks, everything from your family's savings to government files could be at risk, which is why companies are racing to build stronger locks before that happens."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "encryption"
+              },
+              "def": {
+                "en": "A way of scrambling information into a secret code so only the right person can read it, like a locked diary only you have the key to."
+              }
+            },
+            {
+              "term": {
+                "en": "quantum computer"
+              },
+              "def": {
+                "en": "A new kind of computer that uses the strange behavior of extremely tiny particles to solve certain problems much faster than normal computers."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should tech companies spend huge amounts of money right now changing all the internet's codes, even though no one has proven quantum computers can break them yet?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Act now"
+                  },
+                  "points": {
+                    "en": [
+                      "If we wait until a quantum computer actually breaks a code, it might already be too late and secrets could already be stolen.",
+                      "Changing something as big as the whole internet's locks takes years, so starting early means being ready in time.",
+                      "The experts and spy agencies who study this closely are already worried, and they know more about the risk than the rest of us."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait and see"
+                  },
+                  "points": {
+                    "en": [
+                      "No one has shown a real quantum computer breaking real-world codes yet, so the danger might still be far away.",
+                      "Changing all the world's digital locks costs enormous amounts of money and could cause mistakes that break things that work fine today.",
+                      "It might be smarter to keep watching closely and only switch when the threat becomes clearer, instead of guessing now."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If a company discovers something that could help people break secret codes, should it tell everyone right away, or keep it quiet?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Tell everyone"
+                  },
+                  "points": {
+                    "en": [
+                      "If people don't know about a weakness, they can't fix their own locks or protect themselves.",
+                      "Being open lets scientists and companies work together faster to solve the problem.",
+                      "Secrets have a way of leaking out anyway, so it's safer for everyone to find out at the same time."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Keep it quiet"
+                  },
+                  "points": {
+                    "en": [
+                      "Announcing a weakness might give criminals or rival countries ideas before anyone has fixed it.",
+                      "Some discoveries aren't fully understood yet, so talking about them too soon could cause panic over something that isn't actually dangerous.",
+                      "Keeping it private gives experts time to quietly build a fix before bad actors find out."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Tech Giants Sound Alarm: The Locks Protecting the Internet May Need Replacing — Fast"
+          },
+          "hook": {
+            "en": "On December 3, eight of the biggest companies in technology — including Amazon, Apple, Google, Microsoft and OpenAI — issued a joint public warning that the mathematical locks protecting almost all online data could be broken sooner than experts have long assumed. The warning followed an unusual alert from the NSA, the US agency that intercepts and protects electronic communications, saying that advances in computing pose 'a significant threat' to the systems that keep digital information private. Investors reacted nervously, and shares in Meta, Microsoft and Amazon fell as markets weighed what an emergency overhaul of global security infrastructure might cost."
+          },
+          "story": {
+            "en": [
+              "Nearly everything you do online — sending a message, checking a bank balance, logging into a school account — is protected by encryption: a mathematical process that scrambles data so only the intended recipient can unscramble it. The scrambling relies on math problems that ordinary computers would take longer than the age of the universe to solve by brute force. That assumption has held for decades. It is now being questioned.",
+              "The challenge comes from quantum computers, machines that process information in a fundamentally different way from the laptop or phone you use, allowing them — in theory — to solve certain math problems far faster than any traditional computer ever could. For years, experts believed a quantum computer powerful enough to break modern encryption was a distant prospect, maybe decades away. The NSA's warning suggests that timeline may be shrinking, partly because AI systems are now being used to accelerate the kind of mathematical research that feeds into code-breaking. Some reports have linked the alarm to claims that an internal Anthropic AI model made unexpected progress on math problems relevant to breaking codes, though the exact trigger for the NSA's warning hasn't been made public, and no actual breach or attack has been confirmed.",
+              "In response, the eight companies urged rapid adoption of new encryption methods developed by NIST, the US government's standards agency, designed specifically to resist quantum attacks. These are often called post-quantum cryptography. Cloudflare's CEO, Matthew Prince, put it bluntly: 'Do not ignore this.' The unusual part isn't the warning itself — cryptographers have discussed this risk for years — it's that fierce commercial rivals agreed to say it together, in public, with urgency.",
+              "The reason for urgency isn't only about computers that might exist soon. Security researchers point to a strategy called 'harvest now, decrypt later': an attacker doesn't need a working quantum computer today to benefit from one tomorrow. They can simply copy and store encrypted data now — emails, financial records, state secrets — and wait until quantum computers are powerful enough to crack it open later. Anything worth keeping secret for years, which includes huge amounts of government, medical and financial data, is vulnerable under this logic even if the breakthrough machine doesn't exist yet.",
+              "Markets responded with unease rather than panic. Shares in Meta, Microsoft and Amazon dipped as investors tried to price in the cost of replacing encryption across the internet's infrastructure — a project likely to cost billions of dollars and take years, touching everything from banking systems to the chips inside phones. Whether that cost reflects a genuine, imminent danger or a more distant, precautionary one is exactly what isn't yet publicly clear, since the detailed evidence behind the NSA's warning hasn't been released."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Every password you've ever used, every message you've sent on an encrypted app, and every card payment you've made depends on the kind of math this warning is about. If the companies are right that the timeline for breaking it has moved closer, the fix will eventually touch devices and apps you use every day — and it's reasonable to want to know whether this is urgent or merely cautious."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "encryption"
+              },
+              "def": {
+                "en": "A process that scrambles digital information using math so that only someone with the right key can read it."
+              }
+            },
+            {
+              "term": {
+                "en": "quantum computer"
+              },
+              "def": {
+                "en": "A new kind of computer that processes information in a fundamentally different way, which could let it solve certain math problems — including some that protect encryption — far faster than ordinary computers."
+              }
+            },
+            {
+              "term": {
+                "en": "harvest now, decrypt later"
+              },
+              "def": {
+                "en": "A strategy where someone copies and stores encrypted data today, planning to unlock it once more powerful computers make that possible in the future."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When replacing the world's encryption could cost billions of dollars and take years, who should set the pace of change — governments, or the companies and markets involved?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Governments should set firm deadlines"
+                  },
+                  "points": {
+                    "en": [
+                      "A broken encryption system is a national security risk that affects everyone, not just the customers of one company.",
+                      "Left to the market, companies have an incentive to delay an expensive upgrade against a threat whose timeline is still uncertain.",
+                      "Because the internet is interconnected, one slow company can create a weak link that undermines security for everyone else, so coordinated deadlines prevent that."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Companies and markets should lead"
+                  },
+                  "points": {
+                    "en": [
+                      "Companies understand their own systems best, and a rigid government mandate risks breaking things that currently work, causing worse disruption than the problem it solves.",
+                      "Government timelines are often based on secret intelligence that can't be independently verified, so they might be wrong, overcautious, or shaped by politics.",
+                      "Competitive pressure and customer demand are already pushing companies to adopt new standards quickly, without needing heavy-handed regulation to force it."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the public treat this warning as a near-certain emergency, or view it with some skepticism given how little evidence has been made public?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Take it seriously and act now"
+                  },
+                  "points": {
+                    "en": [
+                      "Eight major, fiercely competing companies independently agreeing to raise this alarm together suggests there's a real underlying concern.",
+                      "The NSA broke from its usual habit of secrecy to warn the public, which is itself unusual and notable.",
+                      "Because of 'harvest now, decrypt later,' waiting for full proof before acting is itself risky, since data stolen today can be unlocked later regardless."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Treat it with healthy skepticism"
+                  },
+                  "points": {
+                    "en": [
+                      "The specific evidence behind the NSA's warning hasn't been released, so outsiders have no way to verify how serious or imminent the threat really is.",
+                      "Several of the companies issuing the warning sell cybersecurity products and services, and benefit commercially from public urgency around this exact issue.",
+                      "Stock prices fell partly on rumor and uncertainty, a pattern markets often show even when the underlying risk turns out to be smaller than initially feared."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "7 things to know Thursday, December 3",
+        "publisher": "The Washington Post",
+        "url": "https://www.washingtonpost.com/the-seven/2026/12/03/7-things-know-thursday-december-3/"
+      },
+      "background": [],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "America's Top Judges Debate: Can States Ban Powerful Rifles?"
+          },
+          "hook": {
+            "en": "This week, the nine judges on the United States' highest court, called the Supreme Court, listened to arguments about a tricky question. Can a state make its own law banning a type of powerful rifle called an AR-15? Two places, Cook County in Illinois and the whole state of Connecticut, already have these bans, and the judges are deciding if that's allowed."
+          },
+          "story": {
+            "en": [
+              "Cook County, in Illinois, and the state of Connecticut both passed laws that ban AR-15-style rifles. These are semi-automatic guns, which means they can fire one bullet every time you pull the trigger, very quickly, one after another.",
+              "States made these laws after terrible events, including the 2012 shooting at Sandy Hook Elementary School, where children and teachers were killed. Several states decided these particular rifles were too dangerous to allow.",
+              "This week, the Supreme Court's nine judges heard both sides argue about whether these bans break a rule in the U.S. Constitution called the Second Amendment. Early signs suggest most of the judges lean toward saying the bans go too far, but nothing is decided yet.",
+              "The judges won't give their final answer until around June 2026, nearly seven months from now. If they rule against the bans, it wouldn't just affect Illinois and Connecticut. It could affect similar laws in many other states too."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This case is about how much power a state has to make its own safety rules, even when those rules affect something written into the country's oldest rulebook. Whatever the judges decide will shape what guns are allowed where you live, and in every other state, for a long time to come."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Supreme Court"
+              },
+              "def": {
+                "en": "The highest court in the United States, where nine judges decide if laws follow the country's most important rulebook, the Constitution."
+              }
+            },
+            {
+              "term": {
+                "en": "Second Amendment"
+              },
+              "def": {
+                "en": "A very old rule added to the U.S. Constitution that says people have the right to own guns."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should each state get to decide if it bans certain guns, or should one rule apply to the whole country?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Let States Decide"
+                  },
+                  "points": {
+                    "en": [
+                      "Different states have different needs, like crowded cities compared to wide open countryside, so one rule may not fit everyone.",
+                      "People in these states already voted for leaders who passed these laws, so the rule reflects what they wanted.",
+                      "If a state's own voters agree on a rule, having outsiders overturn it can feel unfair to the people who live there."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "One Rule for the Whole Country"
+                  },
+                  "points": {
+                    "en": [
+                      "The Constitution's promises are supposed to apply equally to every American, no matter which state they live in.",
+                      "If a right can disappear just by crossing a state line, it doesn't feel like a real, steady right at all.",
+                      "A single clear answer from the Supreme Court stops confusion about what's legal in one place but not another."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If a safety rule might protect people but takes away something others want to keep, is that fair?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Safety First"
+                  },
+                  "points": {
+                    "en": [
+                      "These laws were made after real tragedies, trying to stop similar harm from happening again.",
+                      "Banning one type of rifle doesn't stop people from owning many other kinds of guns.",
+                      "Protecting schools and public places can matter more than protecting every single choice people might want."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Keep the Choice"
+                  },
+                  "points": {
+                    "en": [
+                      "The Constitution promises a right to own guns, and some believe that promise shouldn't bend because of fear.",
+                      "Many people who own these rifles use them safely for sport or hunting and never hurt anyone.",
+                      "Taking away a choice from everyone can feel like punishing millions of careful people for what a few did wrong."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Supreme Court Weighs Whether States Can Ban AR-15-Style Rifles"
+          },
+          "hook": {
+            "en": "This week the U.S. Supreme Court heard arguments over whether Cook County, Illinois, and the state of Connecticut are allowed to ban AR-15-style semi-automatic rifles. The case could overturn assault-weapons bans that several states passed after mass shootings, including the 2012 attack at Sandy Hook Elementary School. Early reporting suggests the Court's conservative majority leaned toward striking the bans down, but no ruling has been made and none is expected until around June 2026."
+          },
+          "story": {
+            "en": [
+              "An AR-15 is a civilian version of a military rifle design: it fires one bullet per trigger pull, like a regular hunting rifle, but it can be reloaded quickly with large magazines and looks and functions much like the weapons used by soldiers. After a string of mass shootings carried out with guns like it, roughly ten states — along with cities such as Chicago, which includes Cook County — passed laws banning the sale of these rifles, sometimes grouping them under the broader label \"assault weapons.\" Connecticut passed its ban directly after the Sandy Hook shooting, in which a gunman killed twenty children and six adults at an elementary school.",
+              "Gun owners and rights groups sued, arguing the bans violate the Second Amendment, the part of the U.S. Constitution that protects \"the right of the people to keep and bear arms.\" The legal fight has worked its way up for years, and this week the Supreme Court finally heard oral arguments — the stage where lawyers for both sides stand before the justices and answer their questions directly, often the clearest signal of how a case might go before any written decision appears.",
+              "Reporters who watched the arguments said the Court's conservative justices, who hold a 6–3 majority, asked questions suggesting skepticism toward the bans, pointing to how common AR-15-style rifles are among legally owned guns in America. That is being described as an early impression, not a confirmed result — the justices have not voted, and oral argument questions do not always predict the final ruling. The coverage available on this story came largely from quick news summaries rather than a single in-depth report, so the \"lean\" of the Court should be read as informed guesswork, not a done deal.",
+              "A decision is not expected until around June 2026, when the Court traditionally issues its biggest rulings of the year. If the justices strike down the Cook County and Connecticut bans, legal experts expect the ruling would apply far beyond those two places — effectively ending similar bans in every other state that has one, since the reasoning would set a nationwide constitutional rule rather than a local exception.",
+              "That would make it one of the most significant gun-rights decisions in decades, reshaping a debate that has simmered since Sandy Hook and intensified after dozens of mass shootings since. Supporters of the bans would lose a tool they argue reduces the lethality of mass shootings; opponents would see it as the Court finally recognizing that popular, commonly owned rifles cannot be banned just because of how they look or how many rounds they can fire quickly."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Whatever the Supreme Court decides will outlast this news cycle by years — it will shape which guns states can legally restrict long after today's headlines fade, affecting any state where this debate comes up again. For a reader growing up now, this is also a lesson in how slowly and indirectly big legal change actually happens: a hearing this week, a decision seven months away, and effects that ripple into state laws nationwide."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Second Amendment"
+              },
+              "def": {
+                "en": "The part of the U.S. Constitution that protects the right of Americans to own and carry weapons, though courts have long debated exactly how far that protection extends."
+              }
+            },
+            {
+              "term": {
+                "en": "assault-weapons ban"
+              },
+              "def": {
+                "en": "A state or local law that prohibits selling or owning certain semi-automatic rifles, usually defined by features like detachable magazines or a military-style appearance."
+              }
+            },
+            {
+              "term": {
+                "en": "oral arguments"
+              },
+              "def": {
+                "en": "The stage of a court case where lawyers for each side speak directly to the judges and answer their questions, often before any written ruling is issued."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the Constitution protect the right to own semi-automatic rifles like the AR-15, even where states want to ban them?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, the right should be protected"
+                  },
+                  "points": {
+                    "en": [
+                      "The AR-15 is one of the most commonly owned rifle types in the country, and courts have generally protected weapons in common civilian use.",
+                      "Treating a constitutional right as something states can strip away depending on local politics undermines the whole point of having that right nationally.",
+                      "Many owners use these rifles for hunting, sport shooting, and home defense, and a ban punishes millions of lawful owners for the actions of a small number of criminals."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, states should be able to ban them"
+                  },
+                  "points": {
+                    "en": [
+                      "These rifles combine firepower and reload speed well beyond what's needed for hunting or home defense, and their use in mass shootings has driven much of the push to restrict them.",
+                      "The Second Amendment has never been read as unlimited — machine guns and other weapons are already restricted, showing some line-drawing is accepted.",
+                      "States and cities closest to the problem should be allowed to decide, through their own elected legislatures, how to balance gun rights against public safety in their communities."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should unelected judges have the power to strike down gun laws that elected state legislatures passed?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, courts should be able to strike them down"
+                  },
+                  "points": {
+                    "en": [
+                      "Constitutional rights exist precisely to protect people from laws that a majority of voters or legislators might otherwise pass against them.",
+                      "Judicial review — courts checking whether laws violate the Constitution — is a basic feature of the American system, not an overreach.",
+                      "Without court oversight, rights could vary wildly and be eroded state by state based on shifting political moods rather than fixed principle."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, elected legislatures should decide"
+                  },
+                  "points": {
+                    "en": [
+                      "Lawmakers are accountable to voters in a way lifetime-appointed judges are not, and gun policy touches everyday safety decisions best made by representatives who can be voted out.",
+                      "The Constitution's text on arms is broad and old, leaving real room for interpretation, which critics argue means judges are imposing their own policy preferences rather than reading clear rules.",
+                      "Letting states experiment with different approaches allows the country to see what actually reduces harm, rather than locking in one nationwide answer from nine judges."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
