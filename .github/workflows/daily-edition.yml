@@ -102,19 +102,28 @@ jobs:
           #
           # Capped so the job cannot outlive the six-hour limit GitHub puts on
           # it. A run at 01:00 local still simply leaves; one from 07:30 waits.
+          # Everything above is answered for *now*, and before the cutoff "now"
+          # still belongs to yesterday's edition — which exists, because it was
+          # published yesterday evening. So `already` says nothing at all about
+          # the day a waiting run would be building, and an earlier version of
+          # this guarded the wait on it. The wait never once fired: every
+          # morning run saw yesterday's file, called itself done and left in
+          # fifteen seconds. Ask about the edition that will be due *after* the
+          # cutoff instead, by asking resolve_window for that moment.
           MAX_WAIT = 4.5 * 3600
           wait = 0
-          if not already and now.hour < cfg.hour:
+          if now.hour < cfg.hour:
               cutoff = now.replace(hour=cfg.hour, minute=1, second=0, microsecond=0)
               ahead = (cutoff - now).total_seconds()
-              if 0 < ahead <= MAX_WAIT:
+              upcoming, _, _ = appconfig.resolve_window(cfg, None, cutoff)
+              pending = not pathlib.Path(f"data/editions/{upcoming}.json").exists()
+              print(f"before the cutoff: the edition that becomes due at "
+                    f"{cfg.hour:02d}:00 is {upcoming}, pending={pending}",
+                    file=sys.stderr)
+              if pending and 0 < ahead <= MAX_WAIT:
                   wait = int(ahead)
                   due = True
-                  # The commit message names the edition, and resolve_window
-                  # answers for the moment it is asked — before the cutoff that
-                  # is yesterday. Ask again for the moment the work will start.
-                  date_str, _, _ = appconfig.resolve_window(
-                      cfg, (now + datetime.timedelta(seconds=wait)).strftime("%Y-%m-%d"))
+                  date_str = upcoming
 
           print(f"go={'true' if due else 'false'}")
           print(f"date={date_str}")
