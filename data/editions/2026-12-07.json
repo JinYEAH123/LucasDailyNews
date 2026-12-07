@@ -1,0 +1,789 @@
+{
+  "date": "2026-12-07",
+  "window": {
+    "start": "2026-12-06T12:00:00-07:00",
+    "end": "2026-12-07T12:00:00-07:00",
+    "label": {
+      "en": "News from Sunday 12:00 PM to Monday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-07T12:13:07-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "Nvidia's secret agreement with China",
+        "publisher": "CBS News",
+        "url": "https://cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Morning News Brief"
+          },
+          "summary": {
+            "en": "NPR's roundup notes Huang's upcoming appearance before the House Intelligence Committee, placing the secret-deal revelation in the context of ongoing congressional scrutiny.\nIt helps readers see this as the next chapter after Huang's earlier Senate testimony, not a standalone event."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/07/nx-s1-6063436/morning-news-brief"
+        },
+        {
+          "title": {
+            "en": "Early Edition, December 7, 2026"
+          },
+          "summary": {
+            "en": "This policy digest consolidates reporting on the clearance revocation, the DOJ's probe of an alleged Chinese agent near Huang, and the NSA's cryptography-policy response, though it is itself a secondary compilation rather than original reporting.\nUseful for readers wanting the full web of consequences in one place."
+          },
+          "publisher": "Just Security",
+          "url": "https://www.justsecurity.org/167115/early-edition-december-7-2026/"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Nvidia's Boss Steps Down After Secret China Chip Deal Comes to Light"
+          },
+          "hook": {
+            "en": "Nvidia is a giant American company that makes computer chips used in video games, phones, and powerful AI computers. Five years ago, Nvidia bought an Israeli company called Mellanox that makes chips which help computers talk to each other super fast, like cars zooming down a highway. Now it turns out Nvidia made a secret promise to China's government to get that deal approved, and Nvidia's CEO, Jensen Huang, has just stepped down."
+          },
+          "story": {
+            "en": [
+              "Back in 2020, Nvidia wanted to buy Mellanox. China had to approve the deal too, because Mellanox does business there. To get a yes from China, Nvidia secretly promised never to bring Mellanox's fastest chip technology to the United States.",
+              "That promise just became public. Nvidia's own top lawyer revealed it. Company records in China show something interesting: Chinese companies did not get Nvidia's most powerful, most restricted chips. Instead, they used Mellanox's fast-connecting technology to make their weaker chips work better. That trick does not break U.S. rules, but it finds a clever way around them.",
+              "Jensen Huang resigned as CEO on November 12th. The government also took away his security clearance, which is special permission to see secret information. Just weeks before that, senators had already questioned Huang about chips possibly being smuggled to China.",
+              "Huang now has to answer questions in a closed-door hearing with Congress on December 10th. At the same time, the Justice Department is looking into whether someone close to Huang might be a Chinese spy. Nobody has said publicly exactly what the secret deal said, and people disagree about whether using weaker chips this way was truly against the rules, or just clever and legal."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips inside Nvidia's computers help power things you might use every day, like video game graphics and apps that use artificial intelligence. When a company finds secret ways around rules meant to keep powerful technology from certain countries, it can affect how safe and fair the whole world's technology race feels, even if no law was technically broken."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Rules a government makes to stop companies from selling certain powerful technology to another country."
+              }
+            },
+            {
+              "term": {
+                "en": "security clearance"
+              },
+              "def": {
+                "en": "Special permission that lets a person see secret government information because they are trusted."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair to punish a company for finding a clever way around a rule, even if they didn't technically break it?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's fair"
+                  },
+                  "points": {
+                    "en": [
+                      "If a company bends a rule on purpose, it is still trying to trick the system, even if no law was broken.",
+                      "People made the rule for a reason, so sneaking around its purpose can cause the same harm the rule was meant to stop.",
+                      "Trusting companies to follow the spirit of a rule, not just the exact words, keeps everyone more honest."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "If the company didn't break any actual law, punishing them changes the rules after the fact, which seems unfair.",
+                      "Companies have to compete and survive, and using legal loopholes is normal in business everywhere.",
+                      "If the rule had a gap, that's the rule-makers' mistake to fix, not something the company should be blamed for."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should a company be allowed to keep secret deals from its own government, even if nothing illegal happened?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, some secrecy is okay"
+                  },
+                  "points": {
+                    "en": [
+                      "Companies make deals with other countries all the time, and not every detail needs to be shared with their home government.",
+                      "If every business secret had to be revealed, it could make it harder for companies to compete and protect their ideas.",
+                      "As long as no laws were broken, a private deal between two companies is their own business."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, they should tell the government"
+                  },
+                  "points": {
+                    "en": [
+                      "Nvidia's chips are powerful enough to affect national safety, so citizens deserve to know about deals with other countries.",
+                      "Keeping secrets about sensitive technology makes it harder for a government to protect its people and plan ahead.",
+                      "If a secret deal later affects rules and safety for everyone, hiding it stops people from catching problems early."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "A Secret 2020 Promise to China Comes Back to Haunt Nvidia's CEO"
+          },
+          "hook": {
+            "en": "When Nvidia bought an Israeli chip company called Mellanox in 2020, it needed China's government to sign off on the deal. CBS News has now revealed that Nvidia secretly promised Beijing it would never bring Mellanox's fastest networking technology into the United States. The disclosure lands just as Nvidia's CEO, Jensen Huang, is losing his security clearance and facing a classified congressional hearing over chip-smuggling concerns."
+          },
+          "story": {
+            "en": [
+              "Nvidia makes the advanced computer chips that power most of the world's artificial intelligence. In 2020, it bought Mellanox, an Israeli company that makes high-speed networking chips — the parts that let thousands of AI chips talk to each other fast enough to work as one giant machine. Because Mellanox did business in China, Chinese regulators had the power to block the sale under antitrust law, which gives governments a say over mergers that could hurt competition in their markets. According to CBS News, Nvidia's own chief lawyer has now revealed that getting China's approval came with a private condition: Nvidia agreed it would never bring Mellanox's very fastest networking technology to the United States.",
+              "That promise might sound like it mainly limited the US. But corporate filings from Shenzhen, reviewed as part of the reporting, show the real effect went the other way. Chinese companies didn't get access to Nvidia's most powerful, export-banned chips — the ones the US government already blocks from sale to China for national security reasons. Instead, they used Mellanox's networking technology to make their legally exportable, less powerful chips perform far better when wired together in large numbers. Export controls are government rules that ban selling specific advanced technology to certain countries because officials worry it could boost a rival's military or technological power. This arrangement didn't break those rules chip by chip — but it may have let China build AI systems nearly as capable as banned ones, just using permitted parts stitched together cleverly.",
+              "The timing matters. On November 12, Jensen Huang resigned and had his security clearance revoked. A security clearance is official government permission to access sensitive, classified information; losing one is a serious signal that officials now see someone as a risk rather than a trusted partner. Huang had already spent early December being questioned by senators and members of the House of Representatives about chip smuggling and the broader question of how US technology keeps ending up in Chinese hands despite the export bans. He now faces a classified hearing in front of the House Intelligence Committee on December 10 — closed to the public because it involves national security information.",
+              "The pressure doesn't stop there. The Justice Department, the federal agency that investigates and prosecutes crimes, is looking into an alleged Chinese intelligence asset connected to people around Huang — meaning someone suspected of secretly working for Chinese intelligence services while operating in Huang's circle. Separately, the National Security Agency, which handles US government cybersecurity and surveillance, is weighing new restrictions on research that uses AI to help with cryptography, the science of secure codes and encryption, over fears that AI could make it easier to crack systems meant to stay secret.",
+              "What's genuinely unclear is how damning the Mellanox side-deal really is. Nvidia hasn't publicly confirmed the exact wording of the arrangement, so reporters are working from leaked filings and secondhand accounts rather than the contract itself. And there's real disagreement over whether using lower-tier chips to carry banned technology's benefits breaks the actual rules written by regulators, or only goes against what those rules were meant to achieve — a difference lawyers call the letter versus the spirit of the law."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The rules that decide which chips can be sold to China shape how fast AI technology spreads globally — and whoever leads in AI is likely to have outsized influence over the next decade of jobs, weapons, and the internet itself. This story shows how a company trying to satisfy two governments at once can end up in a legal gray zone that neither side fully controls, which is exactly the kind of gap where future rules — and future arguments between the US and China — will get written."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that ban selling certain advanced technology to specific countries, usually because officials worry it could strengthen a rival's military or technological power."
+              }
+            },
+            {
+              "term": {
+                "en": "Security clearance"
+              },
+              "def": {
+                "en": "Official government permission to access classified information, which can be taken away if someone is seen as a security risk."
+              }
+            },
+            {
+              "term": {
+                "en": "Workaround"
+              },
+              "def": {
+                "en": "A way of achieving the same result as something that's banned, without technically breaking the rule itself."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If a company finds a legal way around export rules without breaking any specific law, has it done something wrong?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes — it defeats the purpose of the rule"
+                  },
+                  "points": {
+                    "en": [
+                      "Export controls exist to stop a rival country gaining dangerous technological power, and that goal is undermined whether the rule is broken technically or just out-maneuvered.",
+                      "The fact that the arrangement was kept secret suggests Nvidia itself suspected it wouldn't look good in the open.",
+                      "If companies can quietly route around the rules lawmakers intended, those rules become meaningless no matter how they're worded."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No — companies must follow the law as written, not as regulators might wish it were"
+                  },
+                  "points": {
+                    "en": [
+                      "Businesses can only be expected to obey the actual rules in force, not guess at unwritten intentions that could change with politics.",
+                      "Nvidia needed Chinese approval to complete a legitimate acquisition that created jobs and technology value on both sides.",
+                      "If lawmakers think the existing rules have loopholes, the fix is to rewrite the rules — not to punish a company after the fact for complying with the ones that existed."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Was it right to strip Jensen Huang of his security clearance before any wrongdoing was proven?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes — caution is justified given the stakes"
+                  },
+                  "points": {
+                    "en": [
+                      "The potential damage from AI and chip technology leaking to a rival power is severe and hard to undo, so acting early is safer than waiting for proof.",
+                      "A security clearance is a privilege granted on trust, not a right, and can reasonably be withdrawn the moment serious doubts appear.",
+                      "The emerging facts — a secret side-deal, an alleged intelligence asset nearby — already show real grounds for concern, not just suspicion."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No — it risks punishing someone before the facts are established"
+                  },
+                  "points": {
+                    "en": [
+                      "Removing someone's clearance based on suspicion rather than proven wrongdoing can unfairly damage a career and reputation that may later turn out to be innocent.",
+                      "Huang leads a company central to US technological competitiveness, and sidelining him at a sensitive moment could itself carry costs.",
+                      "Acting this fast, under intense political pressure and public hearings, risks looking like a response to optics rather than solid evidence."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "Iran war needs independent probe similar to 9/11 Commission, Senate Democrats say",
+        "publisher": "The Washington Post",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/07/iran-war-needs-independent-probe-similar-911-commission-senate-democrats-say/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Bombing of school in Iran prompts Senate letter"
+          },
+          "summary": {
+            "en": "This earlier controversy over a disputed strike near an Iranian school shows why lawmakers were already demanding answers about the conduct of the war before this new push for a formal commission.\nIt gives the earlier flashpoint that fed into today's accountability demand."
+          },
+          "publisher": "The Hill",
+          "url": "https://thehill.com/homenews/senate/5779261-bombing-school-iran-senate-letter/"
+        },
+        {
+          "title": {
+            "en": "Democrats threaten war-powers votes over Iran conflict"
+          },
+          "summary": {
+            "en": "This piece covers Congress's earlier attempt to force a vote constraining the president's war authority, the precursor fight to today's call for an independent commission.\nIt shows the oversight battle has been building for months, not emerging overnight."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/03/09/iran-war-powers-votes-congress.html"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Senators Want a Special Team to Check Up on the Iran War"
+          },
+          "hook": {
+            "en": "A group of U.S. senators wants to create a special, no-sides-taken team to investigate a war the United States fought with Iran. They say the war cost about $50 billion and want to know if it was handled the right way."
+          },
+          "story": {
+            "en": [
+              "Senator Adam Schiff is leading the push. He wants a special group — like the one that investigated the 9/11 attacks years ago — to study everything about the Iran war, from start to finish.",
+              "The war was expensive. It cost close to $50 billion. About $30 billion of that went toward precision weapons, which are smart bombs and missiles built to hit exact targets.",
+              "Here's a surprise: some Republicans agree something should be looked at too. Vice President JD Vance has said the war — and the way it messed up prices for oil and food around the world — helped cause his party to lose a lot of seats in November's elections.",
+              "But the president's team hasn't agreed to set up this special investigating group yet. People also don't agree on exactly what it should look into — the decisions to strike, the money spent, or whether Congress was properly consulted before the war began."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When something this expensive and this big happens, people want to know if it was done carefully — a bit like how your teacher might review a big test afterward to see what worked and what didn't. The money spent on this war comes from taxes, which means it's connected to money your family and every family pays."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "independent commission"
+              },
+              "def": {
+                "en": "A special group of investigators who don't belong to either political party, so they can look at what happened fairly."
+              }
+            },
+            {
+              "term": {
+                "en": "midterm elections"
+              },
+              "def": {
+                "en": "Elections held partway through a president's term, where Americans vote for many seats in Congress."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the government spend time and money looking back at a war that's already over, or focus on problems happening right now?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Look back and learn"
+                  },
+                  "points": {
+                    "en": [
+                      "Understanding mistakes can help leaders make better choices next time.",
+                      "Families and taxpayers deserve to know how $50 billion was spent.",
+                      "If something went wrong, the people responsible should be held accountable."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Move forward instead"
+                  },
+                  "points": {
+                    "en": [
+                      "Investigations take a long time and cost even more money.",
+                      "Leaders could use that time to solve problems happening today.",
+                      "Some mistakes are already obvious without a whole investigation."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If only one group of leaders wants an investigation, should they be allowed to start it without the other group agreeing?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, one side can start it"
+                  },
+                  "points": {
+                    "en": [
+                      "Waiting for everyone to agree could mean nothing ever gets investigated.",
+                      "The group raising concerns might be the only ones willing to ask hard questions.",
+                      "Even an investigation started by one side can still search for the truth fairly."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, both sides should agree first"
+                  },
+                  "points": {
+                    "en": [
+                      "An investigation started by only one side might seem unfair or one-sided to the other.",
+                      "Big decisions like this usually work better when everyone trusts the process.",
+                      "Without both sides on board, people may not believe the final answers."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Senators Want a 9/11-Style Investigation Into the War With Iran"
+          },
+          "hook": {
+            "en": "A group of Senate Democrats, led by Adam Schiff, is calling for an independent panel — modeled on the commission that investigated the September 11 attacks — to dig into how the United States ended up fighting Iran, what it cost, and whether the decisions behind it held up. The idea is gaining odd bipartisan traction: some Republicans, including Vice President JD Vance, have themselves blamed the war for the party's bad November election results."
+          },
+          "story": {
+            "en": [
+              "Adam Schiff, a senator who spent years leading high-profile congressional investigations before he was elected to the Senate, says the Iran war deserves the same kind of scrutiny Congress once gave the 9/11 attacks. He called it 'one of the most significant foreign policy decisions — blunders — in a quarter-century' and said it needs 'thorough, nonpartisan vetting.' That phrase matters: he's not just asking for a Democratic investigation, but for a panel built the way the original 9/11 Commission was — with members from both parties, independent of the White House, and empowered to dig into classified decision-making rather than rely on press releases.",
+              "The price tag is part of what's driving the push. U.S. military officials estimate the war has cost close to $50 billion so far, with about $30 billion of that going toward precision-guided weapons — bombs and missiles built with onboard guidance systems so they can hit a specific target rather than an area — used both to strike Iranian sites and to defend American bases in the region from retaliation. For comparison, $30 billion is roughly what the federal government spends on NASA in a year. Spent on munitions instead of public programs, that kind of money is exactly the sort of thing a commission could examine for waste, cost overruns, or whether the weapons used matched the actual threat.",
+              "What makes this especially unusual is who else is upset. Normally a Democratic senator demanding an investigation into a war gets treated as a partisan jab the administration can shrug off. But several prominent Republicans, including Vance, have pointed to the war itself — and the spike in oil and food prices that followed disruptions to shipping and production in the region — as a reason their party lost ground in November's midterm elections, the nationwide votes held partway through a president's term that often serve as a referendum on how things are going. That gives Schiff's proposal political cover it wouldn't otherwise have: even people who don't like Democrats are annoyed about the war.",
+              "This isn't the first friction point. Earlier this year, a U.S. strike near an Iranian school set off a controversy over whether the target selection process was careless, and Democrats had already tried and failed to force votes under war powers — the constitutional and legal rules governing whether a president can order military action without Congress formally declaring war or authorizing it. Those earlier fights set the stage: this new push for a commission is really an attempt to get, after the fact, the kind of oversight critics say should have happened before the strikes began.",
+              "What hasn't been settled is what exactly such a commission would investigate, or whether it will happen at all. Republicans in Congress and the administration have not endorsed the idea, and there's genuine disagreement over scope — whether it should focus narrowly on specific strike decisions, on whether the money was well spent, or on the bigger constitutional question of whether the executive branch followed war powers rules at all. Without White House or Republican leadership buy-in, a commission modeled on the bipartisan 9/11 inquiry may struggle to get off the ground, since that original panel's authority came precisely from both parties agreeing to it."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Wars fought with borrowed authority and little public accounting tend to repeat their own mistakes, because nobody is forced to explain what went wrong. Whether or not this commission ever forms, the argument over it is really an argument about who gets to decide when the country goes to war, and who answers for it afterward — a question that outlasts any one conflict."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Independent commission"
+              },
+              "def": {
+                "en": "A panel of people from different parties or backgrounds, set up separately from the government it is investigating, so its findings aren't controlled by the people being examined."
+              }
+            },
+            {
+              "term": {
+                "en": "War powers"
+              },
+              "def": {
+                "en": "The rules, rooted in the Constitution and later laws, that decide how much a president can do militarily on their own before needing Congress's approval."
+              }
+            },
+            {
+              "term": {
+                "en": "Precision weapons"
+              },
+              "def": {
+                "en": "Bombs or missiles with built-in guidance systems that let them hit a specific, chosen target instead of just landing in a general area."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should Congress create an independent commission to investigate the Iran war?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, investigate it"
+                  },
+                  "points": {
+                    "en": [
+                      "Billions of taxpayer dollars were spent, and the public deserves a clear, nonpartisan account of whether it was spent wisely.",
+                      "Independent commissions, like the one after 9/11, have historically produced reforms that prevented repeat failures.",
+                      "Bipartisan anger over the war's economic fallout shows this isn't just a partisan complaint, so it deserves a serious, not symbolic, response."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let it go"
+                  },
+                  "points": {
+                    "en": [
+                      "Congressional committees already have the power to investigate war decisions without creating a new, slower, costlier panel.",
+                      "A commission formed this soon after a war, during a bitter political moment, risks becoming a partisan weapon rather than a neutral inquiry.",
+                      "Military decisions made under pressure and incomplete information are hard to fairly judge in hindsight, and a commission might punish honest mistakes as if they were scandals."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should presidents need Congress's explicit approval before launching a war like this one?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, require approval"
+                  },
+                  "points": {
+                    "en": [
+                      "War powers exist because the Constitution gives Congress, not just the president, authority over declaring war, and that balance protects against one person's judgment driving the whole country into conflict.",
+                      "Requiring a vote forces public debate and accountability before lives and billions of dollars are committed, not after.",
+                      "Wars fought without clear authorization are harder to end, because no one branch of government feels fully responsible for stopping them."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, speed matters more"
+                  },
+                  "points": {
+                    "en": [
+                      "Modern threats can develop in hours, and waiting for a lengthy congressional vote could cost lives or let an enemy strike first.",
+                      "The president is given command of the military specifically so military responses don't get stuck in political gridlock.",
+                      "Congress can still exercise oversight afterward, through funding decisions and investigations, without needing to approve every action beforehand."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "business",
+      "region": "CN",
+      "source": {
+        "title": "China affirms monetary, fiscal policy stances, stock market stabilization mechanism at Politburo meeting",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "China property stocks rally on Politburo pledge to stabilise housing market"
+          },
+          "summary": {
+            "en": "This South China Morning Post piece, independent of Bloomberg's ownership, details the market reaction and frames the pledge as a shift to long-term housing reform rather than repeated short-term fixes.\nIt adds the investor-reaction angle missing from the policy announcement itself."
+          },
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/business/china-business/article/3377124/china-property-stocks-rally-politburo-pledge-stabilise-housing-market"
+        },
+        {
+          "title": {
+            "en": "Politburo vows to secure jobs, stabilise economy amid domestic, global uncertainty"
+          },
+          "summary": {
+            "en": "This companion SCMP report explains the 'four stabilisations' framing Beijing used for employment, giving the jobs-priority angle fuller context than the market-focused headline alone.\nIt shows the leadership is treating unemployment, not just asset prices, as a top-tier risk."
+          },
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty"
+        },
+        {
+          "title": {
+            "en": "Why an 'AI bust' could hit China's economy hard"
+          },
+          "summary": {
+            "en": "This Fortune piece, published weeks before the Politburo meeting, lays out the property-crash and stock-market risks that likely prompted this stabilization pledge.\nIt gives readers the economic backdrop that explains why Beijing felt compelled to act now."
+          },
+          "publisher": "Fortune",
+          "url": "https://fortune.com/2026/11/21/ai-bust-china-economy-xi-jinping-property-crash-stock-market/"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "China's Leaders Promise to Fix a Big Housing Problem"
+          },
+          "hook": {
+            "en": "China is a huge country with more people than any other except India. Its top leaders just made a promise: they will work for years to fix a housing market that has been struggling, and they will try hard to make sure people keep their jobs."
+          },
+          "story": {
+            "en": [
+              "China's government has a small group of top leaders called the Politburo. They meet to decide big plans for the whole country, which has over a billion people in it.",
+              "This group just said something important. For years, many people in China bought homes hoping prices would keep going up, like a savings account. But prices have been falling, and some building companies ran out of money to finish homes they had already sold.",
+              "The leaders promised to steady this housing problem, but not quickly. They said they will keep working on it all the way until 2027, which is more than two years away. They also said keeping people employed matters even more than usual right now.",
+              "China's leader, Xi Jinping, hinted that next year could be a bumpy one for the economy. When he said this, prices for housing company stocks jumped up, because investors felt a little more hopeful that help was coming."
+            ]
+          },
+          "why_it_matters": {
+            "en": "China makes an enormous amount of what the world buys, from phones to clothes to toys, so when its economy wobbles, it can affect prices and jobs far beyond its own borders. If you've ever seen a 'Made in China' label on something at home, that product exists because of the same economy these leaders are trying to steady."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Politburo"
+              },
+              "def": {
+                "en": "A small group of the most powerful leaders in China's Communist Party who decide the country's biggest plans."
+              }
+            },
+            {
+              "term": {
+                "en": "Stock market"
+              },
+              "def": {
+                "en": "A place where people buy and sell small pieces of companies, called stocks, hoping the pieces will become worth more money."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If prices for homes are falling, is that good news or bad news?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's good news"
+                  },
+                  "points": {
+                    "en": [
+                      "Families who haven't bought a home yet can afford one more easily.",
+                      "Lower prices mean people have more money left over for other things.",
+                      "It stops a situation where only very rich people can ever buy a home."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's bad news"
+                  },
+                  "points": {
+                    "en": [
+                      "People who already bought a home watch its value shrink, which feels unfair after they saved for years.",
+                      "Builders and workers lose jobs when fewer new homes are needed.",
+                      "Banks and companies connected to housing can get into trouble too, which can spread to other parts of the economy."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should leaders promise to fix big problems slowly over years, or try to fix them fast right now?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Fix it slowly and carefully"
+                  },
+                  "points": {
+                    "en": [
+                      "Quick fixes in the past didn't fully solve the housing problem, so maybe patience works better.",
+                      "Rushing big decisions can create new problems nobody expected.",
+                      "A long plan lets everyone, including regular families, get used to changes step by step."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Fix it fast right now"
+                  },
+                  "points": {
+                    "en": [
+                      "People who are struggling today need help today, not in two years.",
+                      "Problems left unsolved can grow bigger and harder to fix the longer they wait.",
+                      "Quick action can stop worried people and companies from panicking."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "China's Top Leaders Promise Years of Support for Housing and Jobs"
+          },
+          "hook": {
+            "en": "China's Politburo, the small group of officials who sit at the very top of the Communist Party and set the country's biggest economic decisions, just pledged to keep propping up the stock market and the housing sector all the way through 2027. President Xi Jinping also signalled he expects a bumpier economic year ahead, and for the first time in a while, keeping people employed was named as a bigger priority than previous stimulus goals. Property company shares jumped on the news."
+          },
+          "story": {
+            "en": [
+              "China's housing market has been in trouble for several years. Major developers have defaulted on debts, half-built apartment blocks sit unfinished in dozens of cities, and home prices have fallen in a way that unsettles millions of families who, in China, typically hold most of their savings in real estate rather than in stocks or pensions. This week, the Politburo — essentially the 24 or so most powerful people in the Communist Party, who meet periodically to set economic direction — said it would keep supporting housing and the stock market not just for the next few months, but through 2027.",
+              "That three-year horizon is the detail analysts are paying closest attention to. In the past, Chinese leaders have responded to economic wobbles with short, sharp bursts of stimulus — government spending or policy tweaks meant to give the economy a quick jolt, the way a defibrillator restarts a heart rather than keeping it healthy long-term. A multi-year pledge instead suggests Beijing wants to be seen as committing to slower, structural fixes: rebuilding confidence in housing step by step rather than trying to spike it overnight. Whether that's really what happens, or just a different way of describing the same old approach, is exactly what investors and economists are arguing about.",
+              "Alongside the housing pledge, the Politburo elevated 'stabilizing employment' to a more prominent place in its priorities. This matters because China's unemployment, particularly among young graduates, has been a quiet but persistent worry for the leadership — a country of 1.4 billion people depends on steady jobs for the kind of social stability the Party treats as non-negotiable. Putting jobs ahead of, say, hitting a specific growth number is a signal that leaders are more worried about people's day-to-day security than about impressing outside observers with a headline growth figure.",
+              "Xi Jinping himself struck a cautious note about next year's economic outlook, which is notable because Chinese state messaging usually leans toward confidence. Financial commentators have also flagged a newer worry sitting on top of the old ones: fears of an 'AI bust,' meaning that some of the huge sums poured into artificial intelligence companies and infrastructure worldwide — including by Chinese firms racing to compete with American ones — might be overvalued, and a sharp correction in AI-related stocks could hit Chinese markets at the same time as the property slump drags on.",
+              "What nobody can say yet is what tools Beijing will actually use to back up this pledge. Will there be interest rate cuts to make mortgages cheaper? Direct subsidies for homebuyers? A government-backed fund to buy up shares and prop up the stock market? Previous rounds of 'stabilization' promises, dating back several years, have not been enough to turn the property market around, and some economists are openly skeptical that new language about 'long-term reform' will produce different results unless it comes with real money and real changes to how local governments and developers operate."
+            ]
+          },
+          "why_it_matters": {
+            "en": "China is the world's second-largest economy, and a serious property or stock crisis there would ripple into global trade, commodity prices, and the companies — including plenty your family might invest in or buy from — that depend on Chinese demand. It's also a clear example of how governments try to manage an economy that's wobbling: do you reassure people with promises, or do you need to see actual cash and policy before the wobble stops?"
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Politburo"
+              },
+              "def": {
+                "en": "The small group of roughly two dozen top officials at the head of China's Communist Party who make the country's major political and economic decisions."
+              }
+            },
+            {
+              "term": {
+                "en": "Stimulus"
+              },
+              "def": {
+                "en": "Government spending or policy changes designed to give a slowing economy a quick boost, usually meant as a short-term fix rather than a permanent solution."
+              }
+            },
+            {
+              "term": {
+                "en": "Property sector slump"
+              },
+              "def": {
+                "en": "A prolonged drop in home sales, construction, and prices, which in China has left developers in debt and many families' savings worth less than before."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When a country's housing market is falling, should the government step in to prop up prices, or let the market correct itself?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Step in and support prices"
+                  },
+                  "points": {
+                    "en": [
+                      "Millions of ordinary families have their life savings tied up in their homes, and a crash can wipe that out overnight through no fault of their own.",
+                      "A collapsing property sector drags down construction jobs, bank stability, and local government budgets all at once, so the damage spreads far beyond homeowners.",
+                      "Confidence in an economy is partly psychological — a clear, sustained government commitment can stop a slow decline from turning into a panic."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Let the market correct itself"
+                  },
+                  "points": {
+                    "en": [
+                      "Propping up prices artificially can delay a necessary correction, meaning the eventual fall is bigger and more painful later.",
+                      "Years of government support can encourage developers and buyers to keep taking on reckless debt, assuming they'll always be bailed out.",
+                      "Cheaper housing, even if painful short-term, makes homes more affordable for younger generations who've been priced out for years."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should a government prioritize keeping people employed over pushing for faster economic growth or deeper reform?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Prioritize jobs first"
+                  },
+                  "points": {
+                    "en": [
+                      "Unemployment hits real people immediately — lost income, lost security — while growth statistics are abstract and don't always reach ordinary households.",
+                      "Social and political stability depends heavily on people feeling secure in their daily lives, which makes job stability a foundation for everything else.",
+                      "Reforms that cause short-term job losses can trigger a backlash that makes the reforms politically impossible to sustain anyway."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Prioritize growth and reform first"
+                  },
+                  "points": {
+                    "en": [
+                      "Protecting existing jobs can mean propping up inefficient industries or companies that should be allowed to fail, slowing the economy's long-term health.",
+                      "Real structural reform, even if it costs some jobs now, can create better and more jobs later by fixing underlying problems like debt-fueled property speculation.",
+                      "Focusing too much on short-term employment numbers can lead to the same cycle of temporary fixes that got the economy into trouble in the first place."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
