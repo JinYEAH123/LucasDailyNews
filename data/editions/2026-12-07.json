@@ -1,0 +1,812 @@
+{
+  "date": "2026-12-07",
+  "window": {
+    "start": "2026-12-06T12:00:00-07:00",
+    "end": "2026-12-07T12:00:00-07:00",
+    "label": {
+      "en": "News from Sunday 12:00 PM to Monday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-07T12:26:39-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "GLOBAL",
+      "source": {
+        "title": "Israel's Gadi Eisenkot announces new government that would oust Netanyahu",
+        "publisher": "The Washington Post",
+        "url": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Eisenkot secures agreement to form government in Israel"
+          },
+          "summary": {
+            "en": "This Qatari state-funded broadcaster's report lays out which parties joined Eisenkot's coalition and why, giving the back-story to Sunday's announcement. Read it alongside Western coverage since Al Jazeera's ownership can shape its framing of Israeli politics."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Israeli opposition leader Gadi Eisenkot formed a new government. What's next?"
+          },
+          "summary": {
+            "en": "Explains the parliamentary steps still required, including the confidence vote, and what Netanyahu could do to block or delay it."
+          },
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/International/wireStory/israeli-opposition-leader-gadi-eisenkot-formed-new-government-138700480"
+        },
+        {
+          "title": {
+            "en": "Israel's Eisenkot announces new government set to unseat Netanyahu"
+          },
+          "summary": {
+            "en": "An Asia-based outlet's framing of what the change in Israeli leadership could mean for the wider Middle East and for countries watching from outside the region."
+          },
+          "publisher": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/politics/israel-s-eisenkot-announces-new-government-set-to-unseat-netanyahu"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Former General Says He Can Build a New Government in Israel"
+          },
+          "hook": {
+            "en": "A man named Gadi Eisenkot, who used to be Israel's top army general, says he has gathered enough political support to try to become the country's next leader. This could end the long rule of Benjamin Netanyahu, Israel's longest-serving prime minister ever. But nothing is decided yet - lawmakers still have to vote on it this week, and Netanyahu says he will fight to stay."
+          },
+          "story": {
+            "en": [
+              "Israel is a country in the Middle East. Its leader for many years has been Benjamin Netanyahu, who has been prime minister longer than anyone else in Israel's history.",
+              "Now a man named Gadi Eisenkot, who used to be the top general in charge of Israel's whole army, says something big. He says he has put together a group of political parties willing to work together to form a new government, with him in charge instead of Netanyahu.",
+              "In Israel, one party almost never wins enough seats to rule alone. So parties team up, a bit like several small clubs joining forces to be big enough to run the school together. This teaming-up is called a coalition, and it still has to pass a vote in the Knesset, which is Israel's parliament, where laws get made and leaders get approved.",
+              "Netanyahu is not stepping aside quietly. He says he will 'fight on' and use every option he has, political and legal, to stop this change. So right now, nobody knows for certain who will be leading Israel by the end of the week."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Even though Israel is far from home, decisions made there affect wars, peace talks, and alliances that often end up in the news you hear on TV or from grown-ups. This story is also a real example of something many countries try to do: change leaders through votes and rules, instead of through fighting."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "coalition"
+              },
+              "def": {
+                "en": "A coalition is when several political parties join together so they have enough votes to run the government, like small teams combining into one big team."
+              }
+            },
+            {
+              "term": {
+                "en": "confidence vote"
+              },
+              "def": {
+                "en": "A confidence vote is when lawmakers in parliament vote on whether they support a leader or a new government enough to let them take charge."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair for a group of political parties to join together and remove a leader, even if many people still support him?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's fair"
+                  },
+                  "points": {
+                    "en": [
+                      "If the country's rules allow parliament to vote this way, then following those rules is fair.",
+                      "Leaders are supposed to answer to parliament, not just rule on their own, so this keeps power in check.",
+                      "The people who voted for those other parties also deserve to have their voices count."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "A leader who keeps getting chosen by voters for many years has earned real support that shouldn't be brushed aside.",
+                      "Switching leaders through deals between parties, instead of letting the whole country vote again, might not show what everyone wants right now.",
+                      "If ordinary citizens never got to vote directly on this exact change, some may feel left out of a huge decision."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a leader says he will 'fight on' against a vote that might remove him, is he defending something important, or refusing to accept the result?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Defending something important"
+                  },
+                  "points": {
+                    "en": [
+                      "He might truly believe he still represents what's best for his country, and standing firm shows he means it.",
+                      "Disagreeing with a political process isn't automatically wrong - arguing your case is part of how democracies work.",
+                      "He might think the process itself is rushed or unfair, and pointing that out could matter."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Refusing to accept the result"
+                  },
+                  "points": {
+                    "en": [
+                      "If the vote follows the country's own rules, fighting it could be seen as disrespecting the system everyone agreed to.",
+                      "A leader who won't accept a loss might make citizens trust their government less.",
+                      "It could make the change of power messy and confusing, leaving people unsure who is actually in charge."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "A Former General Says He Can Replace Netanyahu — If a Vote Goes His Way"
+          },
+          "hook": {
+            "en": "On Sunday, Gadi Eisenkot, who used to run Israel's armed forces, announced he had struck a deal among several political parties to form a new government and take over as prime minister. Benjamin Netanyahu, who has led Israel longer than any other prime minister, said he would 'fight on' and contest the move. Nothing is settled yet — Israel's parliament, the Knesset, still has to vote on the new government, probably later this week, and even the exact list of parties backing Eisenkot is still being argued over."
+          },
+          "story": {
+            "en": [
+              "Gadi Eisenkot spent decades in uniform before retiring as chief of Israel's armed forces and moving into politics. On Sunday he said he had done something that sounds almost administrative but would be anything but: lined up enough political parties behind him to form a new coalition government, with himself as prime minister in place of Benjamin Netanyahu.",
+              "Israel doesn't let voters pick a prime minister directly. Instead, people vote for parties, and after an election those parties negotiate until some combination of them controls a majority of seats in the Knesset, the 120-seat parliament. That winning combination is called a coalition. Once a coalition is assembled, it has to pass a confidence vote — a formal show of hands in parliament proving it actually has majority support — before it can govern. That's the vote expected this week, and it's the only thing that would make Eisenkot's announcement real rather than a claim.",
+              "Netanyahu, for his part, is not conceding anything. He has led Israel for more years than anyone else in its history and has survived plenty of predictions of his political end before, including an ongoing corruption trial that he has fought through multiple election cycles while still in office. His vow to 'fight on' means contesting the coalition's numbers, trying to peel off parties Eisenkot claims to have, and using every procedural tool available to delay or block the vote.",
+              "That's partly why the story is still unsettled rather than finished. Coalition deals in Israeli politics are notoriously fragile — a single party threatening to walk can collapse a majority that looked solid days earlier. Reporters are tracking two things at once: whether Eisenkot's numbers actually hold up on the floor of the Knesset, and what legal or political moves Netanyahu might use to stay in power even if they do.",
+              "If the confidence vote passes, it would end the longest premiership in Israeli history and hand power to a man who, until recently, was a military officer rather than a politician — a shift significant enough that it would reshape Israeli politics regardless of policy specifics, simply because of who is making the decisions and how they got there."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Israel is one of the most closely watched countries in the world, a central player in Middle East diplomacy and a major recipient of military and political support from the United States, so a change in its leadership ripples into decisions about war, peace talks, and alliances well beyond its own borders. It's also a clear, real-time example of something every democracy wrestles with: how power changes hands when no single election settles the question outright."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Coalition government"
+              },
+              "def": {
+                "en": "A government formed when several political parties agree to combine their seats in parliament to create a working majority, since no single party won enough seats alone."
+              }
+            },
+            {
+              "term": {
+                "en": "Confidence vote"
+              },
+              "def": {
+                "en": "A formal vote in parliament to check whether a government still has majority support; losing one can force a government out of office."
+              }
+            },
+            {
+              "term": {
+                "en": "Knesset"
+              },
+              "def": {
+                "en": "Israel's parliament, made up of 120 members, where laws are passed and governments are formed or removed."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should someone who recently led a country's armed forces be allowed to become its top political leader right away?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "No waiting period needed"
+                  },
+                  "points": {
+                    "en": [
+                      "Military leaders often understand security threats and crisis decision-making better than career politicians do.",
+                      "Many stable democracies have let former generals move into top political office without it causing problems.",
+                      "Voters and parties, not an abstract rule, should decide whether someone's experience qualifies them to lead."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It risks mixing military and political power"
+                  },
+                  "points": {
+                    "en": [
+                      "A quick jump from commanding the armed forces to running the government can blur the line between military authority and civilian politics, which many democracies try hard to keep separate.",
+                      "Soldiers and officers who served under him may feel awkward or pressured now that their former commander controls the government.",
+                      "Moving straight from military command to politics gives no time to build a political record independent of military authority or rank."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair for a long-serving prime minister to be removed through a coalition deal rather than losing an election outright?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "This is how parliamentary democracy is meant to work"
+                  },
+                  "points": {
+                    "en": [
+                      "Parliamentary systems are deliberately built so a government can fall whenever it loses majority support, not only on a fixed election schedule.",
+                      "A shift in which parties back which leader still reflects elected representatives exercising judgment on voters' behalf.",
+                      "It's a legal, constitutional process laid out in advance, not a backroom seizure of power."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Removing a leader without a fresh national vote feels undemocratic"
+                  },
+                  "points": {
+                    "en": [
+                      "People voted for specific parties under one set of alliances, so a later realignment can feel like a bait-and-switch they never agreed to.",
+                      "A leader who has won multiple elections can reasonably argue that only voters, not political maneuvering between parties, should decide when he leaves.",
+                      "Coalition deals can be driven by individual politicians' ambitions and rivalries rather than any clear signal from the public."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "Tesla, SpaceX end merger talks that would have been largest deal of all time",
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "SpaceX and Tesla terminate merger talks"
+          },
+          "summary": {
+            "en": "A separately owned outlet's account of the same breakdown, useful for confirming the valuation dispute was the sticking point across independent sources."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+        },
+        {
+          "title": {
+            "en": "Tesla, SpaceX call off merger over disagreements on valuation"
+          },
+          "summary": {
+            "en": "A tech-focused outlet's reporting on how the two companies' valuations diverged enough to scuttle the talks."
+          },
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Tesla, SpaceX end merger talks after failing to agree valuation terms"
+          },
+          "summary": {
+            "en": "Adds detail on what a combined Tesla-SpaceX entity might have looked like and why investors had been watching the talks closely."
+          },
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Elon Musk's Car Company and Rocket Company Won't Become One After All"
+          },
+          "hook": {
+            "en": "Elon Musk is in charge of two huge companies: Tesla, which makes electric cars, and SpaceX, which builds rockets. The two companies had been talking about joining together into one giant company. Those talks just stopped."
+          },
+          "story": {
+            "en": [
+              "Tesla makes electric cars you might spot on the road. SpaceX builds rockets that carry satellites and astronauts into space. Both companies are run by the same person, Elon Musk.",
+              "Leaders from Tesla and SpaceX had been talking about merging — that means combining two companies into one. If it had happened, it would have been the biggest merger ever between two companies.",
+              "But the talks broke down. The two sides could not agree on how much each company was worth. Tesla's worth is public, like a price tag anyone can check. SpaceX is private, so its worth is decided only by its own owners and investors, and the two numbers didn't match up.",
+              "Nobody has said if or when they might try talking again."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Imagine trying to trade your bike for a friend's scooter, but you each think your own thing is worth way more than the other person thinks. That's a bit like what happened here, except with companies worth more money than almost anything else on Earth. When companies can't agree on value, even a giant deal can fall apart."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "merger"
+              },
+              "def": {
+                "en": "A merger is when two separate companies join together to become one single company."
+              }
+            },
+            {
+              "term": {
+                "en": "valuation"
+              },
+              "def": {
+                "en": "A valuation is the amount of money people think a company is worth."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair for one person to be the boss of two giant companies that might join into one even bigger company?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, that's fine"
+                  },
+                  "points": {
+                    "en": [
+                      "He built both companies with his own ideas, so he should get to decide how they grow.",
+                      "People have run more than one big company before, so this isn't new.",
+                      "If joining them helps make better cars and rockets, customers could benefit too."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that's too much power"
+                  },
+                  "points": {
+                    "en": [
+                      "One person controlling so much means fewer other people checking his choices.",
+                      "If something goes wrong, it could affect even more workers and customers at once.",
+                      "A company that big might make it harder for other companies to compete."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When two sides can't agree on a price, is it better to walk away or keep trying to work it out?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Walk away"
+                  },
+                  "points": {
+                    "en": [
+                      "Forcing a deal when both sides don't agree on value could cause bigger problems later.",
+                      "Taking a break lets each side think clearly without pressure to rush.",
+                      "Not every partnership has to happen just because people talked about it."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Keep trying"
+                  },
+                  "points": {
+                    "en": [
+                      "Giving up could waste all the time and work already spent talking.",
+                      "Big, important deals often take a long time and many rounds of discussion.",
+                      "If the two companies really could help each other, it's worth the extra effort to find a fair number."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Elon Musk Tried to Merge Tesla and SpaceX Into One Giant Company. It Just Fell Apart."
+          },
+          "hook": {
+            "en": "Tesla, the electric car company, and SpaceX, the rocket company, were in talks to combine into a single corporation — a deal so large it would have been the biggest merger in business history. Those talks have now collapsed, with both sides reportedly unable to agree on how much each company was actually worth. Elon Musk runs both companies, but Tesla answers to public shareholders while SpaceX does not, which turned out to be the fault line in the negotiation."
+          },
+          "story": {
+            "en": [
+              "Tesla and SpaceX were, until recently, in serious discussions about merging into a single company. Both are run by Elon Musk, but they are structured very differently: Tesla is publicly traded, meaning anyone can buy shares of it on the stock market, and its value is set every day by what investors are willing to pay. SpaceX is privately held, meaning its shares aren't bought and sold on any public exchange — its value instead gets estimated whenever it raises new money from investors, and recent estimates have put it in the hundreds of billions of dollars.",
+              "That difference turned out to be the whole problem. When two companies merge, they have to agree on an exchange rate of sorts: how many shares of the combined company each side's existing shareholders get, based on what their current company is deemed to be worth. For a public company like Tesla, that number is constantly tested against real buying and selling. For a private company like SpaceX, the number is more like an educated guess, often shaped by what the company's own leadership wants investors to believe. According to four separately owned newsrooms that reported on the collapse — NBC News, CNBC, TechCrunch and The Washington Post — this valuation gap between how Tesla's side saw SpaceX and how SpaceX's side saw itself was the central sticking point, and talks broke down without it being resolved.",
+              "Had the merger happened, it would have been the largest corporate combination ever recorded, bigger than any oil merger, pharmaceutical merger, or tech acquisition in history. It would have pulled SpaceX — and the enormous pile of government and commercial rocket-launch contracts it holds — into a publicly traded company whose shares ordinary investors can buy. That carries a trade-off: public companies have to disclose much more about their finances and face much more scrutiny from regulators and shareholders than private ones do. Folding SpaceX into Tesla would have meant opening up a company that has so far kept most of its internal numbers private.",
+              "Neither company has released a detailed statement explaining precisely where the valuation disagreement lay, and no new date has been set for renewed talks. That silence is itself notable: when a deal this size falls apart, companies usually have some incentive to control the story, either to reassure investors or to blame the other side. The lack of an official account means most of what the public knows comes from these independent reports citing people familiar with the negotiations, rather than from Musk or either company directly.",
+              "The collapse doesn't erase the underlying question that prompted the talks in the first place — whether it makes sense for one person to run two giant companies with overlapping technology (both rely heavily on advanced batteries, software, and manufacturing at scale) as separate corporate entities, or as one. For now, Tesla remains a public company answerable to shareholders and stock-market swings, and SpaceX remains private, answerable mainly to Musk and a smaller circle of investors who bought in at agreed prices."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This isn't just a story about two companies you may have heard of — it's a window into how just one person, Elon Musk, can end up as a central decision-maker across cars, rockets, satellites, and soon possibly all three combined into one company whose shares anyone can own. How companies get valued, and who gets to decide that number, shapes who controls huge amounts of money and technology, which eventually touches things like the price of electric cars or the cost of satellite internet many households rely on."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "merger"
+              },
+              "def": {
+                "en": "When two separate companies combine to become a single company, usually requiring agreement on how much each side's current ownership is worth."
+              }
+            },
+            {
+              "term": {
+                "en": "publicly traded"
+              },
+              "def": {
+                "en": "A company whose shares can be bought and sold by anyone on a stock market, with its value changing based on what investors are willing to pay each day."
+              }
+            },
+            {
+              "term": {
+                "en": "valuation"
+              },
+              "def": {
+                "en": "An estimate of how much a company is worth in total, which is straightforward for public companies but much more of a judgment call for private ones."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should one person be allowed to lead two companies as large and important as Tesla and SpaceX at the same time?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it should be allowed"
+                  },
+                  "points": {
+                    "en": [
+                      "A founder's vision and technical overlap between companies can drive genuine innovation that wouldn't happen if the companies were run separately.",
+                      "Shareholders and investors choose to invest knowing exactly who is in charge, so they've already accepted the arrangement.",
+                      "Plenty of successful leaders have run multiple ventures, and skill and track record matter more than a simple headcount rule."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it shouldn't be allowed"
+                  },
+                  "points": {
+                    "en": [
+                      "Running two giant companies at once risks conflicts of interest, where decisions benefit one company at the other's expense.",
+                      "Public shareholders in Tesla may get less attention and oversight if Musk's focus is divided, especially with SpaceX's needs competing for his time.",
+                      "Concentrating this much economic and technological power in one individual reduces the checks that normally come from having separate, independent leadership."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should a private company like SpaceX be required to open up its finances the way public companies like Tesla must, even without a merger?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it should have to open up"
+                  },
+                  "points": {
+                    "en": [
+                      "SpaceX holds enormous government contracts funded by taxpayers, so the public arguably has a right to understand its finances.",
+                      "Greater transparency would let outside experts, journalists, and regulators judge whether its valuation and practices are realistic and fair.",
+                      "Companies this central to national infrastructure — satellites, launches, communications — carry public stakes that go beyond ordinary private business."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it shouldn't have to"
+                  },
+                  "points": {
+                    "en": [
+                      "Privacy around finances lets a company make long-term bets and take risks without pressure from public markets reacting to every quarter's numbers.",
+                      "Investors in SpaceX chose to invest under private terms and accepted less disclosure as part of that deal.",
+                      "Forcing disclosure on a company just because it's large or important sets a precedent that could discourage ambitious private ventures from forming in the first place."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "U.S. admiral says he's surprised by 'brazenness' of China's space weapon test",
+        "publisher": "The Washington Post",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/06/us-admiral-says-hes-surprised-by-brazenness-chinas-space-weapon-test/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "China space weapon test raises Pentagon concerns"
+          },
+          "summary": {
+            "en": "The original Pentagon confirmation of the test from earlier in the week, giving the fuller context of what the U.S. says it detected before Paparo's public remarks."
+          },
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/01/china-space-weapon-test-pentagon-trump/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "China's 'brazen' satellite weapon test poses challenge, US Pacific commander says"
+          },
+          "summary": {
+            "en": "A Hong Kong-based outlet's coverage of the same remarks, worth reading alongside U.S. sources given its ownership ties to a major Chinese company, which can shape how it frames Beijing's responses."
+          },
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/military/article/3377024/chinas-brazen-satellite-weapon-test-poses-challenge-us-pacific-commander-paparo"
+        },
+        {
+          "title": {
+            "en": "Space weapons: how China's orbital test could change the military balance"
+          },
+          "summary": {
+            "en": "Explains in plainer terms what a space-based weapon could actually do and why military planners see it as significant."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The U.S. and China Disagree About a Secret Test in Space"
+          },
+          "hook": {
+            "en": "A top U.S. military leader says China tested a weapon in space and tried to hide it. China says that is not true and that it does not want weapons in space at all. Nobody outside the two governments has been able to check who is right."
+          },
+          "story": {
+            "en": [
+              "Imagine two kids both saying different things happened on the playground, and no teacher saw it. That is kind of what is happening right now, but with two huge countries and something that happened hundreds of miles above the ground.",
+              "A U.S. admiral named Samuel Paparo, who is in charge of American forces across a huge part of the Pacific Ocean, said China recently tested a weapon built to work in space. He said he was shocked by how bold, or 'brazen,' the test was. He also said China launched a different missile from the ground at the exact same time, almost like a magician waving one hand so you don't watch the other.",
+              "The Pentagon, which runs the U.S. military, backs up part of this story. It says China really did test some kind of space weapons system. But China's government says this is the wrong way to describe it. China says it does not want weapons in space and is against any country putting them there.",
+              "So right now we have two different stories about the same event, and no outside expert has been able to look closely enough to say for sure which version is accurate. Both the U.S. and China have been building up their space technology for years, and moments like this show how tense that race has become."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Satellites up in space help run things you use every day, like GPS maps, weather forecasts, and even some phone and internet signals. If countries start building weapons that can threaten each other's satellites, it could make everyday technology on Earth less safe or reliable, even though the fighting would happen far above our heads."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Satellite"
+              },
+              "def": {
+                "en": "A machine that circles high above Earth doing jobs like sending TV signals, helping phones find directions, or watching the weather."
+              }
+            },
+            {
+              "term": {
+                "en": "Orbit"
+              },
+              "def": {
+                "en": "The path a satellite or spacecraft follows as it circles around the Earth again and again, like a ball swinging around on a string."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should countries be allowed to test weapons in space at all?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, testing should be allowed"
+                  },
+                  "points": {
+                    "en": [
+                      "A country might feel it needs to test weapons to protect its own satellites from being attacked first.",
+                      "If only some countries stop testing while others keep going, the ones who stop could end up weaker and less safe.",
+                      "Testing in space might also teach scientists things that help with safer space travel in the future."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, testing should not be allowed"
+                  },
+                  "points": {
+                    "en": [
+                      "If one country builds space weapons, other countries will feel they have to build their own, and that makes everyone less safe.",
+                      "Space is used by every country for things like weather and communication, so weapons up there could accidentally hurt everyone's satellites.",
+                      "Once a weapon exists in space, it is very hard to make everyone agree to get rid of it again."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When two countries tell completely different stories about the same event, should kids trust whichever story their own country tells?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, trust your own country's version"
+                  },
+                  "points": {
+                    "en": [
+                      "Your own country's leaders usually have more information about events involving their own military than outsiders do.",
+                      "It is normal to feel loyal to your own country, the same way you might stick up for your own family or team.",
+                      "Your country's government is the one that is supposed to be looking out for your safety, so its warnings are worth taking seriously."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't automatically trust either side"
+                  },
+                  "points": {
+                    "en": [
+                      "Every government, including your own, sometimes shapes a story to make itself look better or the other side look worse.",
+                      "If nobody outside either government has checked the facts, neither story has actually been proven true yet.",
+                      "Learning to ask 'how do they know that?' about every story, even ones from your own country, helps you think more clearly."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "A Top U.S. Admiral Says China Tested a Space Weapon — and Tried to Hide It"
+          },
+          "hook": {
+            "en": "The commander in charge of all U.S. military forces in the Pacific says China recently tested a weapon designed to work in space, and that China fired a separate missile at the same moment to cover it up. The Pentagon backs up the claim that a test happened. China's government says this is a mischaracterization and insists it opposes putting weapons in space at all."
+          },
+          "story": {
+            "en": [
+              "On Saturday, at a conference called the Reagan National Defense Forum — an annual gathering in California where top U.S. military officers, defense officials, and lawmakers talk openly about security threats — Admiral Samuel Paparo said something striking. Paparo runs U.S. Indo-Pacific Command, the branch of the American military responsible for everything from Hawaii to India, including the ships, aircraft, and troops positioned to respond if tensions with China ever turned into conflict. He said he was surprised by the 'brazenness' of a Chinese test of a space-based weapon — a system built to operate in orbit, where satellites circle the Earth doing things like relaying phone calls, guiding GPS, and watching the weather.",
+              "Paparo added a detail that makes the story more than just 'country tests weapon.' He said China appeared to launch a separate missile — a surface-to-air missile, the kind fired from the ground to shoot down aircraft or incoming weapons — at the exact same time as the space test, seemingly to draw attention away from what was really happening. If true, that would mean China wanted the test to happen without the rest of the world noticing clearly what kind of weapon was involved.",
+              "The Pentagon, the headquarters of the U.S. Department of Defense, has confirmed that China did test some kind of space-based weapons system. That much both sides effectively agree on. Where they split is on what it means. U.S. officials describe it as part of a worrying pattern: China building the ability to threaten or disable the satellites that modern militaries — and modern economies — depend on. Lose enough satellites and a country can lose precise navigation, secure communications, and the ability to see what's happening on a battlefield in real time.",
+              "China's foreign ministry, the government department that handles relations with other countries and speaks for Beijing's official position, has rejected this framing. It says China opposes the weaponization of space and is not pursuing an arms race in orbit. This is a direct clash of accounts: one government describing a provocative, concealed test, the other denying hostile intent entirely. No outside, non-government source has independently confirmed exactly what the weapon can do, so the public is left choosing between two competing narratives rather than a verified set of facts.",
+              "This exchange sits inside a much longer story — a buildup in military technology between the U.S. and China that has been accelerating for years, much of it happening in space, where both countries have launched satellites with unclear or dual-use purposes, and where neither fully knows what the other is capable of. Admiral Paparo's comments won't settle who's right about this particular test. But they show that American military leaders are increasingly willing to say, in public, that they see China testing weapons meant to threaten U.S. assets above the atmosphere — and that they expect the public to take that seriously, even without full proof."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Satellites quietly run things you use every day — maps on your phone, weather forecasts, bank transactions that need precise timing. A rivalry over weapons that could disable them isn't abstract: it's a contest over the infrastructure sitting behind ordinary life, playing out in a part of the world — the Indo-Pacific — where the U.S. and China's military forces now operate closer to each other than at almost any point in decades."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Indo-Pacific Command"
+              },
+              "def": {
+                "en": "The branch of the U.S. military responsible for American forces across a huge region stretching from Hawaii to India, including everywhere U.S.-China tensions are most likely to turn serious."
+              }
+            },
+            {
+              "term": {
+                "en": "space-based weapon"
+              },
+              "def": {
+                "en": "A weapon built to operate in orbit — the path satellites travel around Earth — rather than on land, at sea, or in the air."
+              }
+            },
+            {
+              "term": {
+                "en": "surface-to-air missile"
+              },
+              "def": {
+                "en": "A missile launched from the ground that is designed to hit targets in the sky, such as aircraft or incoming weapons."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When a government suspects a rival is testing a hidden weapon, is it better to say so publicly, like Admiral Paparo did, or to handle it quietly through private diplomatic and military channels?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Speak out publicly"
+                  },
+                  "points": {
+                    "en": [
+                      "Public statements warn allies and the public honestly about real risks instead of leaving them in the dark.",
+                      "Calling out suspicious behavior puts pressure on the other country to explain itself or stop.",
+                      "Staying silent can look like weakness or like permission to keep testing without consequence."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Handle it privately"
+                  },
+                  "points": {
+                    "en": [
+                      "Public accusations without full proof can inflame tensions over something that might be misunderstood.",
+                      "Quiet diplomacy leaves room for both sides to de-escalate without losing face in front of their own publics.",
+                      "Announcing suspicions can tip off a rival about exactly what surveillance caught, making future monitoring harder."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Given that both the U.S. and China are expanding military capabilities in space, should the world treat an arms race in orbit as unavoidable, or push hard for new treaties to prevent one?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "An arms race is effectively unavoidable"
+                  },
+                  "points": {
+                    "en": [
+                      "Nations build weapons based on what rivals might do, not just what they currently do, so each side will keep advancing regardless of agreements.",
+                      "Space weapons are hard to verify, meaning treaties could be signed and quietly ignored without anyone able to prove it.",
+                      "Falling behind in space technology could leave a country unable to defend satellites it depends on for basic security."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Treaties and restraint are worth pursuing"
+                  },
+                  "points": {
+                    "en": [
+                      "Unchecked competition in orbit risks an accident or miscalculation that could escalate into a wider conflict neither side wants.",
+                      "Space debris from weapons tests can endanger everyone's satellites, including those of countries not involved in the rivalry at all.",
+                      "Previous arms-control agreements, even imperfect ones, have historically slowed dangerous buildups and created channels for dialogue."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
