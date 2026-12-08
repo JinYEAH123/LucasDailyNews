@@ -1,0 +1,799 @@
+{
+  "date": "2026-12-08",
+  "window": {
+    "start": "2026-12-07T12:00:00-07:00",
+    "end": "2026-12-08T12:00:00-07:00",
+    "label": {
+      "en": "News from Monday 12:00 PM to Tuesday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-08T12:20:16-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "Trump Threatens Troop, Ukraine Aid Cuts If Government Shuts Down",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-07/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down"
+      },
+      "background": [],
+      "further": [
+        {
+          "title": {
+            "en": "Trump Threatens to Halt Ukraine Aid, Withdraw Troops in Case of Shutdown"
+          },
+          "summary": {
+            "en": "The Washington Post adds detail on which overseas deployments could be affected and how allied governments are reacting to the threat."
+          },
+          "publisher": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/08/trump-threatens-halt-ukraine-aid-withdraw-troops-case-shutdown/"
+        },
+        {
+          "title": {
+            "en": "US Shutdown Threat: Can Trump Pull Troops Globally and Cut Ukraine Aid?"
+          },
+          "summary": {
+            "en": "Al Jazeera examines the legal question of whether a president can unilaterally withdraw troops or halt congressionally approved aid, a dispute central to how seriously the threat should be taken."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-shutdown-threat-can-trump-pull-troops-globally-cut-ukraine-aid"
+        },
+        {
+          "title": {
+            "en": "Trump Ukraine Aid Government Shutdown"
+          },
+          "summary": {
+            "en": "CNBC's account includes detail on the unsigned Pentagon memo and notes it does not specify troop numbers, underscoring how much about the plan remains unconfirmed."
+          },
+          "publisher": "CNBC",
+          "url": "https://cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Trump Says He'll Pull Troops Home If the Government Shuts Down"
+          },
+          "hook": {
+            "en": "On Monday, President Trump wrote online that if the U.S. government shuts down on Friday, he will order American soldiers to come home from other countries and stop sending help to Ukraine. A government shutdown happens when Congress can't agree on how to spend money, so parts of government stop working. Right now, people are arguing about whether a president is even allowed to do what Trump is threatening."
+          },
+          "story": {
+            "en": [
+              "President Trump posted a warning on his website, Truth Social. He said that if Congress does not agree on a spending plan by Friday, he will pull U.S. troops out of Asia, Europe, and Africa. That includes soldiers who protect NATO allies and help defend Ukraine. He also said he would stop all U.S. foreign aid, which is money and supplies America sends to help other countries.",
+              "Some reporters say they have seen a secret paper from the Pentagon, which is where America's military leaders work. The paper seems to describe a real plan for pulling troops out. But nobody can be completely sure the paper is genuine, and it does not say how many soldiers would actually come home.",
+              "Many legal experts say the president might not have the power to do this alone. In the United States, Congress controls the money and decides how it gets spent, not the president by himself. Officials at the Pentagon and the State Department have refused to say whether any actual orders have been written or given.",
+              "For now, nobody knows if any of this will really happen. The deadline for Congress to agree on a budget is Friday, and everyone is waiting to see what happens next."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When grown-ups argue about money at home, sometimes someone threatens to cancel something big to make the other person agree faster. This is a bit like that, except the 'something big' is American soldiers stationed around the world and help sent to a country at war. If allies start to worry that U.S. promises can change overnight, they may trust America less, and that can affect peace and safety far beyond Washington."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "government shutdown"
+              },
+              "def": {
+                "en": "A government shutdown happens when the people in charge of spending money can't agree on a plan, so parts of the government stop working for a while."
+              }
+            },
+            {
+              "term": {
+                "en": "NATO"
+              },
+              "def": {
+                "en": "NATO is a group of countries, including the United States, that promise to help defend each other if one of them is attacked."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a president be allowed to make a huge decision like pulling troops out of other countries all by himself, or should Congress always have to agree first?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Let the president decide"
+                  },
+                  "points": {
+                    "en": [
+                      "The military needs one clear leader who can act fast, especially during an emergency.",
+                      "Presidents are elected by the whole country, so they already have the people's trust to make big decisions.",
+                      "Waiting for Congress to agree on everything can take a very long time, and some situations can't wait."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Congress should decide together"
+                  },
+                  "points": {
+                    "en": [
+                      "The rules say Congress controls money, so spending and troops should need their approval too.",
+                      "One person acting alone could make a huge decision that affects millions of people without anyone checking it.",
+                      "Allies and other countries might trust America less if promises can change based on just one person's mood."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair to threaten to stop helping other countries, like Ukraine, in order to pressure Congress into agreeing on a budget faster?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's a fair move"
+                  },
+                  "points": {
+                    "en": [
+                      "Sometimes strong pressure is the only way to get people who disagree to finally make a deal.",
+                      "The government needs money for everything it does, including helping other countries, so the budget problem is connected to the aid.",
+                      "Leaders often use big threats to get what they believe is best for their own country first."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "Countries like Ukraine are depending on that help for their safety, and they didn't cause the budget disagreement.",
+                      "Using promises to allies as a bargaining chip can make other countries stop trusting America's word.",
+                      "It mixes two separate problems together, so people who need help get caught in an argument that isn't really about them."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Trump Says He'll Pull U.S. Troops From Europe and Asia If the Government Shuts Down"
+          },
+          "hook": {
+            "en": "On Monday, President Trump posted that if Congress lets the government shut down when funding runs out Friday, he will order American troops withdrawn from Asia, Europe — including NATO allies and forces linked to the war in Ukraine — and Africa, and will cut off all remaining U.S. foreign aid, including aid to Ukraine. A reportedly leaked Pentagon memo suggests planning may already be underway, but officials won't confirm it, and lawyers are already arguing over whether a president can legally do any of this on his own."
+          },
+          "story": {
+            "en": [
+              "Every year, Congress has to pass laws that fund the government — everything from soldiers' paychecks to national parks. If lawmakers miss the deadline, agencies run out of legal authority to spend money, and a 'shutdown' begins: non-essential operations pause, workers get furloughed, and the country effectively runs on autopilot until Congress acts. Friday is this year's deadline, and a shutdown looks possible because Republicans and Democrats disagree over what the funding bill should include.",
+              "What's new is how Trump is responding to that threat. In a post on his social media platform, he said that if a shutdown happens, he won't just let agencies freeze — he'll use it as a reason to pull U.S. troops out of countries across three continents and stop sending foreign aid altogether, including the aid that has helped Ukraine fight off Russia's invasion since 2022. That turns a routine, if messy, budget fight into something that touches military alliances and an active war thousands of miles away.",
+              "The evidence that this is a real, drafted plan — rather than just a pressure tactic — is thin. The Wall Street Journal first reported on an unsigned Pentagon memo describing a withdrawal plan, and CNBC added more detail, but the memo doesn't list how many troops would move or from where exactly, and nobody has confirmed it's authentic. When reporters from the Washington Post and NBC News asked the Pentagon and the State Department directly, officials wouldn't say whether any withdrawal order has actually been written, let alone signed.",
+              "Legal experts quoted by Al Jazeera point out that this threat runs into a basic question about how U.S. government power is divided. Congress, not the president, controls federal spending — money for foreign aid has to be approved by lawmakers through a process called appropriations, and a president can't simply redirect or cancel it by announcement. Troop deployments are murkier: presidents do have significant authority over where forces are stationed, but pulling out of NATO countries touches a decades-old mutual defense treaty, not just a domestic decision.",
+              "The reaction from U.S. allies has been uneasy. NATO membership is built on the idea that an attack on one member is treated as an attack on all, and that only works if everyone trusts the commitment is solid regardless of domestic politics back home. Hearing an American president float withdrawal as a bargaining chip in a budget dispute — one that has nothing to do with Europe or Ukraine — makes some allies wonder how dependable that promise really is.",
+              "As of now, nothing has actually happened. The shutdown deadline hasn't passed, no withdrawal order has been confirmed, and officials in Washington are staying vague on purpose. Whether this was a genuine plan, a threat meant to pressure Congress into avoiding a shutdown, or some mix of both remains unresolved."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This fight is about more than a budget deadline in Washington — it's a test of whether America's promises to its allies can survive a domestic political argument. If military and aid commitments can be threatened over something unrelated like a funding fight, that changes how much other countries can plan around U.S. support, which matters for everything from war outcomes in Ukraine to how safe NATO countries feel."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "government shutdown"
+              },
+              "def": {
+                "en": "What happens when Congress fails to pass funding laws by the deadline, forcing federal agencies to pause non-essential operations."
+              }
+            },
+            {
+              "term": {
+                "en": "NATO"
+              },
+              "def": {
+                "en": "A military alliance of the U.S., Canada, and European countries that have agreed to defend each other if one member is attacked."
+              }
+            },
+            {
+              "term": {
+                "en": "appropriations"
+              },
+              "def": {
+                "en": "The legal process by which Congress approves how much money the government can spend, and on what — without it, agencies can't legally spend funds."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a president be allowed to threaten troop withdrawals as leverage in a domestic budget fight?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's legitimate pressure"
+                  },
+                  "points": {
+                    "en": [
+                      "Presidents already hold broad authority over where troops are deployed, and using that authority to break political gridlock isn't new.",
+                      "A firm deadline can force Congress to act instead of drifting into another prolonged shutdown that hurts ordinary workers and services.",
+                      "Foreign policy decisions are ultimately the president's responsibility, and voters can judge those choices at the next election."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's dangerous overreach"
+                  },
+                  "points": {
+                    "en": [
+                      "Treaty-based commitments like NATO shouldn't be used as bargaining chips in fights that have nothing to do with foreign policy.",
+                      "Unpredictability about U.S. resolve could be read by allies and rivals alike as a sign of weakness or instability.",
+                      "The Constitution gives Congress control over appropriated funds specifically so that spending isn't subject to a single person's demands."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Does this threat make the U.S. look like a less reliable ally, or is it a fair challenge to commitments that have gone unquestioned for too long?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It makes the U.S. less reliable"
+                  },
+                  "points": {
+                    "en": [
+                      "Allies build years of defense planning around the assumption that American support is steady, and using it as leverage breaks that trust.",
+                      "Ukraine's ability to keep defending itself depends partly on continued U.S. aid, so threatening to cut it off has real consequences for people fighting a war right now.",
+                      "Rivals like Russia could see the instability as an opening to test how far American commitments actually extend."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's a fair challenge to old assumptions"
+                  },
+                  "points": {
+                    "en": [
+                      "The U.S. has carried a disproportionate share of alliance costs for decades, and periodic pressure might push allies toward paying their fair share.",
+                      "Forcing a public conversation about what America's commitments actually cost could lead to more sustainable arrangements long-term.",
+                      "A country's ability to support its allies depends on its own financial stability, so linking the two issues isn't automatically unreasonable."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "Microsoft President Calls for Regulating AI Like Nuclear Technology",
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498"
+      },
+      "background": [],
+      "further": [
+        {
+          "title": {
+            "en": "Government Should Consider Blocking Private Firms From Getting the Most Dangerous AI, Microsoft Says"
+          },
+          "summary": {
+            "en": "The Washington Post lays out the specific powers Smith wants Congress to hand government agencies, including blocking releases of the riskiest models."
+          },
+          "publisher": "Washington Post",
+          "url": "https://www.washingtonpost.com/technology/2026/12/08/government-should-consider-blocking-private-firms-getting-most-dangerous-ai-microsoft-says/"
+        },
+        {
+          "title": {
+            "en": "Microsoft: Government Should Be Able to Block Dangerous AI Models"
+          },
+          "summary": {
+            "en": "UPI's account adds reaction from Washington policymakers to Smith's call for first-half-2027 legislation."
+          },
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/08/microsoft-president-smith-ai-regulations-congress/9231796745226"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The Man Who Helps Build AI Says It Needs a Leash"
+          },
+          "hook": {
+            "en": "Brad Smith is one of the top bosses at Microsoft, a giant computer company. He just said artificial intelligence, or AI, is getting too powerful to control. He wants the US government to pass a law by 2027 that would test the strongest AI systems before anyone can use them."
+          },
+          "story": {
+            "en": [
+              "Brad Smith works at Microsoft. Microsoft makes some of the most powerful AI in the world, including the chatbot technology inside programs like ChatGPT.",
+              "Smith wrote a plan asking the US government to make new rules. He wants government testers to check the strongest AI systems, called 'frontier models,' before companies release them. If a model seems too dangerous, the government could stop it from being sold.",
+              "His plan also asks for new limits on encryption, which is the scrambling code that keeps messages private. Another AI company, called Anthropic, has asked for similar rules before.",
+              "Here's the tricky part. Microsoft itself builds and sells AI. Some people wonder if Microsoft wants rules that are easy for a giant company like itself to follow, but hard for smaller AI companies to manage. Congress, the part of the US government that makes laws, hasn't written any actual rules yet."
+            ]
+          },
+          "why_it_matters": {
+            "en": "AI chatbots and tools are showing up in games, homework helpers, and even toys. The rules grown-ups make now about testing AI for safety could decide what kind of AI you get to use when you're older, and how carefully it gets checked first."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Artificial intelligence (AI)"
+              },
+              "def": {
+                "en": "Computer programs built to do things that usually need a human brain, like writing, chatting, or recognizing pictures."
+              }
+            },
+            {
+              "term": {
+                "en": "Frontier model"
+              },
+              "def": {
+                "en": "The newest, most powerful kind of AI system, more advanced than anything made before it."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the government be allowed to stop a company from releasing a new AI if officials worry it's too dangerous?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, check it first"
+                  },
+                  "points": {
+                    "en": [
+                      "Once something dangerous is released, it's hard to take back, like a message sent to everyone at once.",
+                      "We already test medicines before they're sold, so testing powerful AI makes sense too.",
+                      "A pause to check safety protects millions of people who didn't get a say in building the AI."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let companies decide"
+                  },
+                  "points": {
+                    "en": [
+                      "Government officials might not understand the technology well enough to judge it fairly.",
+                      "Being too cautious could block helpful inventions that could have done a lot of good.",
+                      "The companies building the AI often understand it better than anyone checking it from outside."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should we trust a company's call for new safety rules, even though that company would also benefit from those rules?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Trust it"
+                  },
+                  "points": {
+                    "en": [
+                      "The people who build AI every day may understand its risks better than almost anyone else.",
+                      "Even if a rule helps a big company, it can still genuinely protect everyone else too.",
+                      "Something imperfect is still better than having no safety rules at all."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Be skeptical"
+                  },
+                  "points": {
+                    "en": [
+                      "A company asking for rules it can easily follow might be trying to make life harder for smaller rivals.",
+                      "Companies have said they care about safety before while still rushing new products to market.",
+                      "It's fair to judge a company by what it actually does, not just by what it says it wants."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Microsoft Says AI Is Getting Out of Hand — and Wants a Law to Rein It In"
+          },
+          "hook": {
+            "en": "Microsoft's president, Brad Smith, published a proposal arguing that artificial intelligence is \"slipping beyond our control.\" He's calling on the U.S. Congress to pass a binding law by mid-2027 that would require government testing of the most powerful AI systems before release, and give regulators the power to block ones judged too dangerous. The complicated part: Microsoft is also one of the companies making the most money from AI."
+          },
+          "story": {
+            "en": [
+              "Brad Smith runs Microsoft's legal and policy operations, which makes him one of the most powerful unelected voices in American tech. In a proposal published this week, he wrote that AI is advancing so fast it risks \"slipping beyond our control,\" and said Congress needs to act with a real law — not a voluntary pledge — within the next year and a half.",
+              "His plan has specific teeth. It would require the government to test the most advanced AI systems, known as \"frontier models,\" before companies are allowed to release them to the public. It would give a federal agency the authority to actually block a release if the testing turned up something too dangerous. It would also set new limits connected to encryption, the technology that scrambles data so only the intended recipient can read it.",
+              "This isn't the first time a major AI company has asked Washington to regulate it. Anthropic, a rival firm that makes the Claude chatbot, has been making similar arguments for months. It's an unusual pattern — industries facing new rules usually lobby against them, not for them — and it signals that at least some of the people building these systems genuinely believe they're moving faster than anyone can check.",
+              "But there's a catch that critics keep pointing to. Microsoft isn't a neutral observer here: it owns a large stake in OpenAI, the company behind ChatGPT, and builds its own AI products into Windows, Office and other software used by hundreds of millions of people. A law requiring expensive government testing before release is a cost that a company Microsoft's size can absorb far more easily than a small startup trying to compete with it. Critics call this pattern \"regulatory capture\" — when safety rules end up shaped in a way that mainly protects the biggest companies already in the market.",
+              "None of the outlets that covered this found Microsoft's original blog post directly; the account comes from several news organizations describing the same proposal secondhand, so some of the exact wording and detail may not be fully captured here. Congress, for its part, hasn't responded with any actual bill or legislative text — Smith's 2027 deadline is his own target, not a promise anyone in government has made."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chatbots, homework helpers, and image generators already showing up in apps you use every day run on the same kind of frontier AI models this proposal is about. Whether a government agency gets the power to test and block these systems before release — and whether that power ends up protecting the public or just protecting the biggest companies — will shape which AI tools exist, how safe they are, and who gets to build the next ones."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Frontier AI model"
+              },
+              "def": {
+                "en": "The most advanced AI systems that currently exist, at the edge — the \"frontier\" — of what the technology can do."
+              }
+            },
+            {
+              "term": {
+                "en": "Binding legislation"
+              },
+              "def": {
+                "en": "An actual law that companies are legally required to follow, as opposed to a voluntary promise they can break without consequences."
+              }
+            },
+            {
+              "term": {
+                "en": "Regulatory capture"
+              },
+              "def": {
+                "en": "When rules meant to control an industry end up written in a way that mainly protects the biggest companies already in it, often making it harder for smaller rivals to compete."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a government agency have the power to block an AI company from releasing a model it judges too dangerous?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, give regulators that power"
+                  },
+                  "points": {
+                    "en": [
+                      "Some AI capabilities, like helping design weapons or cyberattacks, could cause harm that can't be undone once a model is out in the world, so testing beforehand makes more sense than fixing problems afterward.",
+                      "Industries from aviation to medicine already require safety testing before public release, and AI is starting to affect just as many people's lives.",
+                      "Waiting for competition or company goodwill to catch dangerous flaws has already failed with other technologies, from social media addiction to major data breaches."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't give regulators that power"
+                  },
+                  "points": {
+                    "en": [
+                      "Government officials testing cutting-edge AI may not have the technical expertise to tell what's genuinely dangerous from what's just unfamiliar, risking blocked tools that were actually safe.",
+                      "Giving officials veto power over releases could slow down American AI development while other countries, including China, keep racing ahead without the same restraints.",
+                      "Defining \"too dangerous\" is subjective, and the standard could shift with political pressure rather than staying tied to consistent evidence."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it reassuring or worrying that the companies building the most powerful AI are the ones asking to be regulated?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's reassuring"
+                  },
+                  "points": {
+                    "en": [
+                      "The people building these systems understand their risks better than almost anyone outside the company, so their warnings deserve to be taken seriously rather than dismissed as self-interest.",
+                      "Industry leaders publicly asking for rules puts pressure on Congress to actually act, instead of letting the issue drift with no attention at all.",
+                      "It echoes how other dangerous technologies, like nuclear power, became safer once the industry worked with regulators instead of only against them."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's worrying"
+                  },
+                  "points": {
+                    "en": [
+                      "Large companies with the resources to handle expensive testing requirements benefit if those same requirements make it harder for smaller competitors to catch up.",
+                      "A company's public call for \"safety\" can be a way to help write the rules before someone else does, shaping the law to fit its own advantage.",
+                      "Relying on the industry being regulated to describe how dangerous its own products are means the public never gets a fully independent picture of the risk."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "science",
+      "region": "GLOBAL",
+      "source": {
+        "title": "Trump Stopped Funding This Climate Report. Scientists Finished It Anyway.",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Trump Administration Will End Support for Key Arctic Climate Report"
+          },
+          "summary": {
+            "en": "The Washington Post's August report on NOAA's original decision to cut funding explains why scientists had to self-organize this year's release."
+          },
+          "publisher": "Washington Post",
+          "url": "https://www.washingtonpost.com/climate-environment/2026/08/11/trump-administration-will-end-support-key-arctic-climate-report/"
+        },
+        {
+          "title": {
+            "en": "NOAA Ends Arctic Report Card Support"
+          },
+          "summary": {
+            "en": "The Hill's August coverage of the funding cutoff adds detail on NOAA's stated reasoning and the reaction from the scientific community at the time."
+          },
+          "publisher": "The Hill",
+          "url": "https://thehill.com/policy/energy-environment/6023519-noaa-ends-arctic-report-card-support/"
+        }
+      ],
+      "further": [],
+      "videos": [
+        {
+          "title": "Trump administration ends funding for Arctic climate report",
+          "channel": "YouTube",
+          "url": "https://www.youtube.com/watch?v=Wrj47ALYzeE",
+          "summary": {
+            "en": "A short explainer on what the Arctic Report Card tracks and why losing federal funding mattered for how it gets made."
+          }
+        }
+      ],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The Arctic's Ice Shrank More Than Ever Before — So Scientists Finished the Report Without Help"
+          },
+          "hook": {
+            "en": "Every year, scientists measure how much ice covers the top of the world, near the North Pole. This year, there was less ice at its biggest point than in any year since people started watching from space in 1979. That's nearly 50 years of records. And this time, the scientists had to put the report together themselves, because the U.S. government stopped paying for it."
+          },
+          "story": {
+            "en": [
+              "Picture the Arctic Ocean, way up at the top of the globe, covered in ice like a giant skating rink. Each winter, that ice grows. Each summer, it melts back. Scientists check how big it gets every year.",
+              "This year, the ice reached its smallest 'biggest size' ever measured. Since satellites started watching from space in 1979, no year has had less ice at its peak. The Arctic is also warming up much faster than the rest of Earth — think of it like one corner of a room heating up way quicker than everywhere else.",
+              "That matters for people who live there, for the animals that depend on sea ice, like polar bears, and for weather and oceans far away too. Melting ice at the top of the world changes ocean currents and can raise sea levels everywhere.",
+              "Normally, a U.S. government science agency called NOAA helps pay for this yearly report. But in August 2026, the Trump administration ended that support. The scientists didn't stop. They organized the report and released it anyway, without the government's money or official backing — which is almost as big a part of this story as the ice itself."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The Arctic might feel far away, but what happens there affects weather and oceans everywhere, including wherever you live. This story also shows something else: sometimes when grown-ups in charge decide not to pay for important work, the people doing that work find a way to keep going anyway."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Arctic sea ice"
+              },
+              "def": {
+                "en": "This is the floating ice that covers much of the ocean near the North Pole, growing bigger in winter and smaller in summer."
+              }
+            },
+            {
+              "term": {
+                "en": "NOAA"
+              },
+              "def": {
+                "en": "NOAA is a U.S. government agency that studies weather, oceans, and climate, and it used to help pay for this yearly Arctic report."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If the government stops paying for important scientific work, should scientists keep doing it anyway without pay or support?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, they should keep going"
+                  },
+                  "points": {
+                    "en": [
+                      "If the information is important for everyone's safety, like tracking melting ice, it shouldn't stop just because of money.",
+                      "Scientists often care deeply about their work and may be willing to find other ways to keep it alive.",
+                      "Waiting even one year could mean losing a measurement that can never be taken again."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, they shouldn't have to"
+                  },
+                  "points": {
+                    "en": [
+                      "Scientists still need to eat, pay rent, and support their families — doing unpaid work isn't fair to ask of them long-term.",
+                      "If the government decided not to fund it, maybe other priorities were more urgent that year.",
+                      "Relying on people to volunteer important work could let governments avoid paying for things they really should pay for."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should every country be required to pay for climate research, even when it's very expensive?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it should be required"
+                  },
+                  "points": {
+                    "en": [
+                      "Climate affects everyone, so understanding it helps protect people, animals, and places far beyond just one country.",
+                      "Without consistent tracking over many years, we might miss important changes before it's too late to respond.",
+                      "Governments already pay for roads, hospitals, and schools because they help everyone — climate research can be seen the same way."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it shouldn't always be required"
+                  },
+                  "points": {
+                    "en": [
+                      "Governments have limited money and have to choose between many important needs, like healthcare or education.",
+                      "Some people think private groups, universities, or other countries could fund this research instead.",
+                      "Not every country may agree on how much climate research is worth compared to other urgent problems they face."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Arctic Ice Hits a Record Low — and Scientists Had to Pay for the Report Themselves"
+          },
+          "hook": {
+            "en": "Every year, a team of scientists publishes the Arctic Report Card, a checkup on how the top of the planet is changing. This year it found that winter sea ice shrank to its smallest size ever recorded since satellites started tracking it in 1979 — and the scientists had to produce the report without the US government agency that used to fund it, after that support was cut in August 2026."
+          },
+          "story": {
+            "en": [
+              "Each winter, ice spreads across the Arctic Ocean, and each year scientists measure how far it reaches before it starts melting again — a number called the 'maximum extent.' This year's maximum was the lowest ever recorded in the 46 years satellites have been watching. Think of it like a lake that freezes over every winter: this year, for the first time since anyone started measuring, the ice barely crept past the shore before stopping.",
+              "That matters beyond the Arctic itself. The region is warming several times faster than the rest of the planet, a pattern scientists call 'Arctic amplification' — dark ocean water, once hidden under ice, absorbs sunlight instead of reflecting it, which melts more ice, which exposes more dark water, and so on. Less Arctic ice and melting land ice feed into rising sea levels worldwide, and the warming disrupts weather patterns far from the Arctic, including storm tracks that affect places thousands of miles away. For Indigenous communities who live in the Arctic and depend on sea ice for hunting, travel and food, the changes are not a future risk — they are already reshaping daily life.",
+              "The report itself almost didn't happen this way. NOAA — the US National Oceanic and Atmospheric Administration, the federal agency that has historically organized and funded the Arctic Report Card — withdrew its official support in August 2026, under direction from the Trump administration. The Washington Post and The Hill reported at the time that climate scientists objected strongly, warning that cutting support for long-running monitoring programs breaks up datasets that only have value because they stretch back decades without gaps.",
+              "Rather than let the project lapse, the scientists who normally contribute to the report organized its production and release independently this year, without NOAA's official backing. NPR, reporting on the final report, treated that fact — that scientists self-organized to keep a government tradition alive after the government itself stepped back — as news in its own right, alongside the ice data.",
+              "What isn't yet public is exactly how much money NOAA cut, or precisely which researchers and institutions stepped in to fund and coordinate this year's edition. That detail matters for understanding how sustainable this workaround is — whether it's a one-time rescue or a sign that the report will need a permanent new home if government funding doesn't return."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Arctic ice loss isn't a distant problem — it feeds into the sea-level rise and shifting weather patterns that affect coastlines and storms everywhere, including wherever you live. And the fact that scientists had to fund this report themselves raises a separate question worth sitting with: what happens to long-term knowledge when the institutions that used to pay for it decide to stop."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "NOAA"
+              },
+              "def": {
+                "en": "The National Oceanic and Atmospheric Administration, the US government agency that has historically tracked weather, oceans and climate, including funding the Arctic Report Card."
+              }
+            },
+            {
+              "term": {
+                "en": "Maximum extent"
+              },
+              "def": {
+                "en": "The furthest the Arctic sea ice spreads each winter before it starts shrinking again, used to compare how much ice exists year to year."
+              }
+            },
+            {
+              "term": {
+                "en": "Arctic amplification"
+              },
+              "def": {
+                "en": "The pattern where the Arctic warms much faster than the rest of the planet, partly because melting ice exposes dark ocean water that absorbs more heat and melts even more ice."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should governments be required to keep funding long-running scientific monitoring projects, even when political priorities change?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, continuity should be protected"
+                  },
+                  "points": {
+                    "en": [
+                      "Decades-long datasets like Arctic ice records only have scientific value because they're unbroken — a gap can't be filled in later.",
+                      "Long-term monitoring is a public good that benefits everyone, including future governments, not just whoever is currently in office.",
+                      "Cutting funding for data collection can look like avoiding uncomfortable findings rather than a genuine budget decision."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, funding should stay flexible"
+                  },
+                  "points": {
+                    "en": [
+                      "Governments have finite budgets and have to make trade-offs between competing needs every year, including scientific programs.",
+                      "Locking in permanent funding for any project, however valuable, removes a government's ability to respond to new priorities.",
+                      "If a report is important enough, other funders — universities, nonprofits, international partners — can and did step in to keep it going."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When scientists fund and organize research themselves after government support ends, does that make the findings more trustworthy or less?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "More trustworthy"
+                  },
+                  "points": {
+                    "en": [
+                      "It shows the scientists cared enough about accuracy to keep the project alive without being paid to do it.",
+                      "Removing a government sponsor can reduce the appearance of political pressure shaping what gets reported.",
+                      "The scientific methods and peer review used to produce the report didn't change just because the funding source did."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Less trustworthy, or at least less clear"
+                  },
+                  "points": {
+                    "en": [
+                      "Without knowing who funded this year's report, it's harder for the public to check for potential conflicts of interest.",
+                      "Independent, ad-hoc funding may be less stable and harder to scrutinize than a transparent government budget line.",
+                      "A one-off rescue doesn't guarantee the same rigor or independence next year if different funders step in with different motives."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
