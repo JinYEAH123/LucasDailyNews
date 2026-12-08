@@ -1,0 +1,811 @@
+{
+  "date": "2026-12-08",
+  "window": {
+    "start": "2026-12-07T12:00:00-07:00",
+    "end": "2026-12-08T12:00:00-07:00",
+    "label": {
+      "en": "News from Monday 12:00 PM to Tuesday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-08T12:09:03-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "GLOBAL",
+      "source": {
+        "title": "Trump, Iran war escalates near Hormuz as oil markets react",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "F-16 crashed near Strait of Hormuz after incorrect targeting by another US aircraft, military says"
+          },
+          "summary": {
+            "en": "This explains the days-earlier incident the US military attributes to friendly fire, the immediate precursor to the tanker attack. It lays out why investigators are still unsure exactly what happened."
+          },
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/f-16-crashed-near-strait-of-hormuz-after-incorrect-targeting-by-another-u-s-aircraft-military-says"
+        },
+        {
+          "title": {
+            "en": "Iran war live updates: Tehran wants 'real peace deal,' missile downed over Riyadh"
+          },
+          "summary": {
+            "en": "A live-updates feed with on-the-ground detail from the region as the conflict widens; note Al Jazeera is funded by the Qatari government, so it is used here for added detail rather than as the sole account of events."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Bessent hints US moves spur Iran retaliation risk, gives warning"
+          },
+          "summary": {
+            "en": "Treasury Secretary Bessent's remarks point to how Washington sees the risk of further Iranian retaliation and what new sanctions are meant to signal. Useful for readers tracking where the standoff could go next."
+          },
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/bessent-hints-us-moves-spur-iran-retaliation-risk-gives-warning"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Ships Catch Fire, a Jet Crashes: Tensions Rise Between the US and Iran at Sea"
+          },
+          "hook": {
+            "en": "In a narrow stretch of ocean called the Strait of Hormuz, a huge ship carrying gas caught fire after being hit by something nobody agrees on. Days before, a US fighter jet crashed nearby — the US thinks it was an accident caused by one of its own planes. The United States and Iran are not officially at war, but fighting keeps happening near this busy waterway, and it's now tangled up with an argument in Washington about government money."
+          },
+          "story": {
+            "en": [
+              "Picture a narrow doorway that giant trucks must squeeze through to deliver oil to the whole world. That's the Strait of Hormuz — a thin stretch of sea between Iran and other countries. This week, a huge ship carrying liquid gas caught fire there after being hit by something. Officials called it an 'unknown projectile,' meaning something that struck it, but they aren't sure what. Iran says the damage came from floating mines in the water, not from any US attack.",
+              "Just days earlier, an American fighter jet called an F-16 crashed in the same area. The US military thinks another American plane accidentally hit it by mistake — something called 'friendly fire,' when your own side's weapon hits you instead of the enemy. Investigators are still working out exactly what happened.",
+              "US Vice President JD Vance said he doesn't think American troops are in enough danger yet to call for full-scale fighting. But the US government just added new penalties on Iran, called sanctions, which make it harder for Iran to trade money and goods with other countries.",
+              "Back in Washington, this fight is now mixed up with a money argument. Lawmakers have until Saturday, December 12th, to agree on how the US government will spend its money, or else many government offices will have to close. One of the biggest sticking points is how much money to keep spending on this conflict."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When ships get damaged near the Strait of Hormuz, it becomes riskier to move oil through there, which can push up gas prices for cars and trucks everywhere, including near your home. It also shows how fighting far away can affect decisions about money at home — when a country spends more on conflicts, there's less left over for things like schools or roads."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Strait of Hormuz"
+              },
+              "def": {
+                "en": "A narrow strip of ocean between Iran and nearby countries where many ships carrying oil and gas must pass through."
+              }
+            },
+            {
+              "term": {
+                "en": "government shutdown"
+              },
+              "def": {
+                "en": "When lawmakers can't agree on a budget, so the government runs out of money to pay for many of its offices and workers."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the United States keep its soldiers and ships near the Strait of Hormuz, even though fighting could break out?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Stay"
+                  },
+                  "points": {
+                    "en": [
+                      "Many countries' ships pass through there, so protecting them keeps goods flowing to people's homes.",
+                      "If US forces leave, the area might become even more dangerous for everyone.",
+                      "Having US ships there might convince Iran not to attack passing ships."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Leave"
+                  },
+                  "points": {
+                    "en": [
+                      "Soldiers could get hurt in a conflict far from their own country.",
+                      "Leaving might help stop the shooting before it grows worse.",
+                      "Money spent on ships and weapons there could instead help people back home."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When something like a plane crash happens and nobody is fully sure why, should leaders say 'it was probably our own mistake' right away, or wait until they know for certain?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Speak now"
+                  },
+                  "points": {
+                    "en": [
+                      "People, especially the pilots' families, deserve to know quickly what might have happened.",
+                      "Being honest early, even with some uncertainty, helps people trust their leaders.",
+                      "It can calm fears of an enemy attack if it turns out to just be an accident."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait and check"
+                  },
+                  "points": {
+                    "en": [
+                      "Guessing wrong could make people panic or blame the wrong side.",
+                      "Investigations take time, and early guesses might turn out to be mistaken.",
+                      "Big decisions, like whether to go to war, need facts that are checked carefully first."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Tanker Fire, a Downed F-16, and a Government Shutdown Deadline: How a Shadow War With Iran Is Colliding With US Politics"
+          },
+          "hook": {
+            "en": "A fire broke out on a gas tanker near the Strait of Hormuz this week after it was hit by what US officials call an unknown projectile — Iran says it was a naval mine, not an attack. The incident came days after an American F-16 fighter jet crashed in the same region, which the US military now believes was caused by one of its own planes firing on it by mistake. As Washington adds new sanctions on Iran, lawmakers back home are fighting over whether to keep paying for military operations there at all, with a government shutdown deadline just days away."
+          },
+          "story": {
+            "en": [
+              "The Strait of Hormuz is a narrow stretch of water between Iran and the Arabian Peninsula — about as wide as the English Channel at its narrowest point — through which roughly a fifth of the world's oil and a large share of its liquefied natural gas (LNG, gas cooled into liquid form so it can be shipped by sea) passes every day. It has been a flashpoint for decades, but in the past week the tension there has turned openly violent.",
+              "On the night of December 7 into 8, an outbound LNG tanker caught fire after being struck by what US officials described only as an 'unknown projectile.' Iran rejects that account entirely, saying the damage came from naval mines — explosive devices that float or sit on the seabed waiting for a ship to pass — rather than from any missile or drone fired by the US or its allies. Nobody outside the investigation knows for certain which version is true, and in a region crowded with warships, drones, and mines left over from earlier conflicts, that kind of disagreement is common and hard to settle quickly.",
+              "This followed an earlier, separate incident: a US F-16 fighter jet went down near Hormuz, and the US military now says the most likely explanation is 'friendly fire' — meaning another American aircraft accidentally targeted and hit it, rather than Iran shooting it down. The investigation isn't finished, but if confirmed, it would be a reminder that in a crowded, high-tension military zone, your own side's mistakes can be as dangerous as the enemy's.",
+              "US Vice President JD Vance tried to lower the temperature on Monday, saying the risk to American troops in the region 'is not at a level where major combat operations are justified' — in other words, the administration is not treating this as the start of a full war, even as ships burn and jets crash. At the same time, the US Treasury announced a fresh round of sanctions on Iran: financial penalties that cut off Iranian banks, companies, or officials from the US financial system, intended to squeeze Iran's economy without firing a shot.",
+              "All of this is now tangled up with a very different fight in Washington. Congress faces a deadline of Saturday, December 12, to pass a funding bill or trigger a government shutdown — a lapse in funding that forces many federal agencies to stop non-essential operations. Money for continued military operations near Iran has become one of the central sticking points in those negotiations, meaning a dispute thousands of miles away in the Gulf is now directly shaping whether paychecks go out and offices stay open in the United States this weekend."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Oil and gas prices, which move when shipping lanes like Hormuz look unsafe, affect what you pay at the pump and what things cost at the store, even if you've never thought about where your family's gas comes from. And the shutdown fight is a reminder that decisions about far-off wars aren't separate from decisions about schools, paychecks, and government services back home — they're often paid for out of the very same pot of money."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Strait of Hormuz"
+              },
+              "def": {
+                "en": "A narrow sea passage between Iran and the Arabian Peninsula that a huge share of the world's oil and gas must travel through, making it one of the most strategically important waterways on Earth."
+              }
+            },
+            {
+              "term": {
+                "en": "Friendly fire"
+              },
+              "def": {
+                "en": "When a military force accidentally attacks its own troops or equipment instead of the enemy, usually due to confusion, miscommunication, or mistaken identification in combat."
+              }
+            },
+            {
+              "term": {
+                "en": "Sanctions"
+              },
+              "def": {
+                "en": "Official penalties, often financial, that one country imposes on another to pressure it — for example, cutting its banks or companies off from access to money and trade — without using military force."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When military mistakes like friendly fire happen, is that a reason to keep operations going so the sacrifice wasn't wasted, or a sign to scale back before more mistakes occur?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Keep the pressure on"
+                  },
+                  "points": {
+                    "en": [
+                      "Pulling back right after an accident can look like weakness and invite more aggression from Iran, not less.",
+                      "Accidents are a tragic but expected cost of any serious military operation, and they don't by themselves prove the mission is wrong.",
+                      "Protecting a chokepoint through which a fifth of the world's oil flows affects the whole global economy, not just one country's interests."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Scale back now"
+                  },
+                  "points": {
+                    "en": [
+                      "If your own side's confusion is dangerous enough to shoot down your own jet, that's a sign the operation is too chaotic or poorly coordinated to continue safely.",
+                      "Every additional week of operations risks more lives for a goal — deterring Iran — that hasn't been clearly defined or shown to be working.",
+                      "Leaders can de-escalate without it being 'weakness'; avoiding unnecessary casualties is itself a responsible choice, not a failure."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it responsible for Congress to use a government shutdown deadline as leverage to force a reckoning over war spending, or is that playing politics with essential government services?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Use the leverage"
+                  },
+                  "points": {
+                    "en": [
+                      "Controlling spending, including military spending, is one of Congress's core constitutional powers, and a funding deadline is exactly the moment to exercise it.",
+                      "Tying war costs to the budget forces an open, public debate about whether this operation is worth paying for, instead of it continuing quietly without scrutiny.",
+                      "If lawmakers never use funding deadlines as leverage, there's little practical check on how long or how expensive a military operation becomes."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Don't hold the government hostage"
+                  },
+                  "points": {
+                    "en": [
+                      "A shutdown affects millions of ordinary people — federal workers missing paychecks, services freezing up — who have nothing to do with the dispute over Iran policy.",
+                      "Mixing an urgent foreign crisis with a domestic budget fight makes it harder to think clearly about either issue on its own merits.",
+                      "Using a shutdown as a bargaining chip can look like brinkmanship — risking real harm to force a political outcome — rather than careful governing."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "politics",
+      "region": "CN",
+      "source": {
+        "title": "Chinese vice premier to lead Shanghai after shock purge of party chief Chen Jining",
+        "publisher": "NBC News (via Reuters)",
+        "url": "https://www.nbcnews.com/world/asia/chinese-vice-premier-lead-shanghai-shock-purge-party-chief-chen-jining-rcna613453"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Vice-Premier Zhang Guoqing to replace ousted Shanghai party chief"
+          },
+          "summary": {
+            "en": "More detail on Zhang's career and why his defense-industry background and Politburo seat make this appointment significant beyond a routine reshuffle. Adds texture on how Beijing is managing the fallout from Chen Jining's investigation."
+          },
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/politics/article/3377155/vice-premier-zhang-guoqing-replace-ousted-shanghai-party-chief"
+        },
+        {
+          "title": {
+            "en": "China picks vice premier to replace Shanghai chief under probe"
+          },
+          "summary": {
+            "en": "Independent financial-press framing of the reshuffle and its implications for Shanghai's governance and investor confidence in the lead-up to next year's leadership changes."
+          },
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-picks-vice-premier-to-replace-shanghai-chief-under-probe"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Zhang Guoqing appointed Shanghai party secretary"
+          },
+          "summary": {
+            "en": "China's own state media account of the appointment — included as the official Chinese framing of the move, not as an independent account, since China Daily is state-owned."
+          },
+          "publisher": "China Daily",
+          "url": "https://www.chinadaily.com.cn/a/202612/08/WS6b16d9a6e4b03ebf851a0caa.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A New Boss for China's Biggest City — After the Old One Got In Trouble"
+          },
+          "hook": {
+            "en": "China just picked a new leader for Shanghai, one of its biggest and richest cities. The person who used to have that job was suddenly put under investigation two weeks ago for possibly breaking party rules. The new leader, Zhang Guoqing, already has a big job in China's government and now has two important jobs at once."
+          },
+          "story": {
+            "en": [
+              "Shanghai is one of the biggest cities in China. Millions of people live there, and lots of money moves through its banks and ports every day.",
+              "Until recently, a man named Chen Jining was in charge of Shanghai. Then China's Communist Party — the one group that runs the whole country — said he was being investigated. That means people are checking if he broke important rules.",
+              "Now a different leader, Zhang Guoqing, has been given the job instead. He already helps run the whole country as a Vice Premier, kind of like a top helper to the president. Having two big jobs at once is unusual and has people wondering if he might get an even bigger role soon.",
+              "China only has one political party allowed to run the government. So when someone gets investigated or replaced, it usually happens quickly and quietly, without the public getting to vote on who comes next."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Imagine if the principal of your school suddenly got replaced, with no explanation, and a new principal who already runs a different school started doing both jobs. You'd probably want to know why! In China, these decisions happen behind closed doors, which is very different from countries where leaders explain themselves publicly or get voted out."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Communist Party"
+              },
+              "def": {
+                "en": "The one group of leaders that runs all of China's government — no other political party is allowed to compete with it."
+              }
+            },
+            {
+              "term": {
+                "en": "Investigation"
+              },
+              "def": {
+                "en": "When officials carefully check whether someone broke important rules, before anyone decides if they are guilty."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair to remove someone from their job before anyone has proven they did anything wrong?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, remove them right away"
+                  },
+                  "points": {
+                    "en": [
+                      "If someone powerful might be cheating, keeping them in charge could let them cause more harm or hide evidence.",
+                      "People trust leaders more when problems are dealt with quickly instead of being ignored.",
+                      "Important jobs, like running a huge city, need someone others can fully trust while questions are sorted out."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, wait until it's proven"
+                  },
+                  "points": {
+                    "en": [
+                      "Everyone deserves a chance to explain themselves before losing their job and their reputation.",
+                      "Being removed makes people assume you're guilty, even if it turns out you did nothing wrong.",
+                      "If being accused is enough to lose your job, people might accuse others just to get them removed."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it better for one country to have just one political party in charge, or to let many parties compete?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "One party is better"
+                  },
+                  "points": {
+                    "en": [
+                      "Decisions can be made faster without lots of arguing between different parties.",
+                      "Leaders can plan for a long time without worrying about losing the next election.",
+                      "It can feel more stable, with fewer sudden changes in direction."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Many parties are better"
+                  },
+                  "points": {
+                    "en": [
+                      "Citizens get to choose who leads them and can vote out leaders they don't like.",
+                      "Competing parties can catch each other's mistakes, since they're watching one another closely.",
+                      "People's different opinions and needs are more likely to be heard and represented."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "China Puts a Defense-Industry Insider in Charge of Shanghai After a Stunning Purge"
+          },
+          "hook": {
+            "en": "China's Communist Party has named Zhang Guoqing, a vice premier with deep roots in the weapons industry, to run Shanghai, the country's financial capital. He replaces Chen Jining, who vanished from public view and was placed under corruption investigation just two weeks earlier — one of the most unexpected moves in President Xi Jinping's decade-long crackdown on corrupt officials. The appointment has set off a wave of speculation about who is gaining power ahead of a major leadership reshuffle next year."
+          },
+          "story": {
+            "en": [
+              "Shanghai is not an ordinary city job. It is China's financial capital, home to one of the world's biggest stock exchanges and the kind of posting that has historically launched national leaders — several past Chinese presidents ran Shanghai first. So when the party suddenly announced that its sitting boss, Chen Jining, was under investigation by the Communist Party's internal anti-corruption watchdog, and then replaced him within two weeks with Zhang Guoqing, people who study Chinese politics sat up.",
+              "Zhang is already a vice premier, one of a handful of top officials who help run China's government day to day, and he sits on the 24-member Politburo, the inner circle of senior leaders who make the party's biggest decisions. His background is unusual for someone taking over a financial hub: he spent years in the defense industry, overseeing state-owned companies that build weapons and military equipment, before moving into broader economic and political roles. Now he will double as Shanghai's party secretary — a position that outranks the city's mayor and answers directly to Beijing — while keeping his national job.",
+              "Chen Jining's fall is the striking part of the story. Officials are investigated by the party's Central Commission for Discipline Inspection, the body Xi has used for over a decade to remove rivals and officials accused of corruption, fairly often in China, but rarely this abruptly or at this level. Chen was seen as a competent, rising technocrat — an environmental scientist by training who had led Beijing before Shanghai. His sudden removal, with few public details about what he is accused of, has fed arguments among China watchers about what is really happening inside the party.",
+              "One reading is straightforward: the anti-corruption campaign is still active and no one, however senior, is protected from it. Xi has built his authority partly on the promise of a cleaner, more disciplined party, and periodic purges — even of officials who looked safe — reinforce that message. The other reading is less tidy: because China's internal politics happen almost entirely behind closed doors, a sudden purge just as a major leadership reshuffle approaches next year could also reflect a power struggle, a settling of factional scores, or simply the removal of someone who fell out of favor for reasons that have nothing to do with actual corruption.",
+              "Zhang's appointment ahead of that reshuffle, where Xi is expected to confirm or reshape his top team, has made him one of the names to watch. Putting a defense-industry figure in charge of China's financial and trading hub could mean several things at once: a signal that Xi trusts people from the military-industrial world more than traditional economic technocrats, a reward for loyalty, or simply a pragmatic choice of an experienced administrator. Because the party does not explain these moves in public, outside observers are left reading tea leaves — official statements, who attends which meetings, and who disappears from them."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Shanghai's stock exchange and port touch global trade, supply chains, and the savings of investors far beyond China, so who runs the city and how stable that leadership is can ripple into markets the reader's own country trades with. The story is also a window into how power actually moves inside a one-party system with no elections, no public debates, and no official explanations — a contrast worth noticing against how leadership changes happen in democracies."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Politburo"
+              },
+              "def": {
+                "en": "A group of about two dozen of the most senior officials in China's Communist Party, who make the country's most important decisions."
+              }
+            },
+            {
+              "term": {
+                "en": "Anti-corruption campaign"
+              },
+              "def": {
+                "en": "A long-running effort by China's leadership to investigate and remove officials accused of bribery or abuse of power, which critics say is sometimes also used to sideline political rivals."
+              }
+            },
+            {
+              "term": {
+                "en": "Party secretary"
+              },
+              "def": {
+                "en": "In China, the top political boss of a city or region, who holds more real power than the mayor or governor and reports directly up the Communist Party chain of command."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When a powerful country investigates and removes a top official with almost no public explanation, is that a sign the system is working or a sign something is wrong with it?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "The system is working"
+                  },
+                  "points": {
+                    "en": [
+                      "No official, however senior, is treated as untouchable, which deters corruption at every level.",
+                      "Investigations into sensitive officials often have to stay private at first to avoid destroying evidence or warning other suspects.",
+                      "A government that can remove its own high-ranking members shows internal discipline rather than paralysis."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Something is wrong"
+                  },
+                  "points": {
+                    "en": [
+                      "Without public evidence or a fair trial shown to citizens, there's no way to know if the accusation is genuine or political.",
+                      "Sudden, unexplained purges right before a leadership reshuffle look at least as consistent with a power struggle as with real wrongdoing.",
+                      "A system where officials can vanish overnight with no due process concentrates enormous, unchecked power in very few hands."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it a good idea to put someone from the defense industry in charge of a country's financial capital?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it can work well"
+                  },
+                  "points": {
+                    "en": [
+                      "Managing large state-owned defense companies requires exactly the kind of complex organizational and budget skills a financial hub also needs.",
+                      "Leaders who rotate between sectors often bring useful outside perspective instead of groupthink from career finance officials.",
+                      "It signals the city will be run with discipline and long-term planning rather than short-term market thinking."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's a risky mismatch"
+                  },
+                  "points": {
+                    "en": [
+                      "Finance and defense industries run on very different incentives, markets need openness and investor confidence, while defense industries are built around secrecy and state control.",
+                      "Putting military-linked leadership over a financial hub can worry foreign investors who fear political priorities will override economic ones.",
+                      "It may reflect a broader shift where loyalty to the leader matters more than specific expertise in the job."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "science",
+      "region": "US",
+      "source": {
+        "title": "NASA's new Nancy Grace Roman Space Telescope reveals its first images",
+        "publisher": "The Washington Post",
+        "url": "https://www.washingtonpost.com/science/2026/12/07/nasas-new-nancy-grace-roman-space-telescope-reveals-its-first-images/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "NASA's new Nancy Grace Roman Space Telescope images show scale of new mission"
+          },
+          "summary": {
+            "en": "Explains the telescope's design goals and how its wide-field view differs from Hubble and Webb, useful for understanding why these first images matter scientifically."
+          },
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/science/space/nasa-images-nancy-grace-roman-space-telescope-rcna610088"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "NASA reveals 'breathtaking' first images from Roman Space Telescope"
+          },
+          "summary": {
+            "en": "Additional detail on the imagery and international reaction to the telescope's debut, useful for readers wanting more visuals and context from outside the US press."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+        }
+      ],
+      "videos": [
+        {
+          "title": "NASA unveils first images from Nancy Grace Roman Space Telescope",
+          "channel": "NASA/YouTube explainer",
+          "url": "https://www.youtube.com/watch?v=K5QYXmNnvI0",
+          "summary": {
+            "en": "A short video walkthrough of the telescope's first released images, including the Large Magellanic Cloud and Orion Nebula scans."
+          }
+        }
+      ],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A New Space Telescope Takes a Picture of 300 Million Stars"
+          },
+          "hook": {
+            "en": "This week, NASA showed off the very first pictures from a brand new space telescope called Roman. One picture shows 300 million stars all at once. Another is an 11-hour movie of a giant cloud where baby stars are forming."
+          },
+          "story": {
+            "en": [
+              "NASA has a new telescope. It is named after Nancy Grace Roman, a scientist who helped start NASA's space telescope program many years ago. This week, scientists finally showed everyone its first pictures.",
+              "One picture shows a huge group of stars called the Large Magellanic Cloud. It holds about 300 million stars. That is more stars than there are people in the entire United States, all caught in one single photo.",
+              "Another picture is really a video. The telescope watched a nebula, a giant cloud of gas and dust, for 11 hours straight without stopping. Nebulae are places in space where new stars are born.",
+              "Roman can see much more sky at once than two other famous telescopes, called Hubble and James Webb. Scientists hope it will help them understand dark matter and dark energy, two of the biggest mysteries in the whole universe."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Everything you can touch, like your bike or your dog or even you, is made of matter scientists understand pretty well. But most of the universe is made of dark matter and dark energy, stuff nobody has ever directly seen. Pictures like these give scientists new clues about what that invisible stuff really is."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "dark matter"
+              },
+              "def": {
+                "en": "An invisible kind of stuff in space that we cannot see, but scientists know it is there because of how it pulls on stars with its gravity."
+              }
+            },
+            {
+              "term": {
+                "en": "nebula"
+              },
+              "def": {
+                "en": "A huge cloud of gas and dust in space, often a place where brand new stars are being born."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should countries spend billions of dollars building telescopes to study faraway stars, or should that money go to solving problems here on Earth?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Explore space"
+                  },
+                  "points": {
+                    "en": [
+                      "Space discoveries often lead to inventions that help us on Earth too, like better medical scanners and satellites.",
+                      "Learning about the universe inspires kids to become scientists and engineers, which helps everyone later.",
+                      "Studying space can even help us understand our own planet, like how storms and climate work."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Focus on Earth"
+                  },
+                  "points": {
+                    "en": [
+                      "The same money could feed hungry people, build schools, or help sick people right now.",
+                      "Space discoveries can take decades to help anyone, while Earth's problems need solving today.",
+                      "Most people will never use knowledge about faraway stars, but everyone benefits from clean water and good hospitals."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it exciting or a little bit scary that most of the universe, like dark matter and dark energy, is invisible and still a total mystery?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's exciting"
+                  },
+                  "points": {
+                    "en": [
+                      "Not knowing something means there is still a wonderful puzzle left for people to solve.",
+                      "Finding out that invisible stuff makes up most of everything shows how much more there is to discover.",
+                      "Every new clue scientists find makes the universe feel like an amazing mystery story."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's unsettling"
+                  },
+                  "points": {
+                    "en": [
+                      "It feels strange to think that most of everything around us is made of something we cannot see or touch.",
+                      "Not being able to explain something this big makes some people feel like we understand less than we thought.",
+                      "Scientists have been confused about dark matter for decades already, so answers might be a very long way off."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "NASA's New Telescope Just Photographed 300 Million Stars in One Shot"
+          },
+          "hook": {
+            "en": "On Monday, NASA released the first images from its newest space telescope, named after astronomer Nancy Grace Roman. One photo alone captures around 300 million stars in a single frame. The telescope isn't just about pretty pictures — it's built to help answer one of the biggest open questions in physics: what most of the universe is actually made of."
+          },
+          "story": {
+            "en": [
+              "Imagine trying to photograph a football stadium, but your camera can only capture one seat at a time. That's roughly the problem with NASA's two most famous telescopes, Hubble and James Webb: they take extraordinarily detailed pictures, but only of tiny patches of sky. The Roman Space Telescope solves a different problem. It trades some of that pixel-level detail for a vastly wider field of view, meaning it can photograph huge chunks of the night sky at once, with enough clarity to still pick out individual stars and galaxies within them.",
+              "The two images released this week show what that trade-off buys you. One is a single shot of the Large Magellanic Cloud, a small galaxy orbiting our own Milky Way, containing an estimated 300 million stars. The other is an 11-hour continuous scan of the Orion Nebula, a cloud of gas and dust about 1,350 light-years away where new stars are actively forming. Both images would have required Hubble or Webb to stitch together hundreds or thousands of separate exposures to achieve the same coverage; Roman got there in far less time, because wide-angle scanning is what it was designed to do.",
+              "That design choice connects directly to Roman's main scientific job: investigating dark matter and dark energy. Dark matter is the name scientists give to an invisible substance that seems to make up most of the mass in the universe — we can't see it directly, but we can detect its gravity pulling on galaxies and bending light around them. Dark energy is even stranger: it's the unexplained force that appears to be causing the expansion of the universe to speed up rather than slow down. Both ideas come from decades of observations that didn't match what visible matter alone could explain, and both remain genuinely unsolved mysteries in physics.",
+              "To study something invisible, you need statistics, not just sharp focus. Roman's approach is to map the shapes, positions, and movements of millions of galaxies across enormous stretches of sky, then look for patterns in how their light has been bent and stretched by the gravity of things we can't see directly. That kind of pattern-hunting only works if you can survey huge numbers of galaxies at once, which is exactly what Hubble and Webb, built for close-up precision, aren't equipped to do efficiently.",
+              "Roman isn't replacing Hubble or Webb; it's complementing them. Astronomers expect to use Roman's wide scans to spot interesting objects — a strange galaxy, an exploding star, a potential exoplanet — and then point Webb's far more powerful zoom at those specific targets for a closer look. The telescope, launched after years of delays and budget fights in Congress, is now expected to begin its official science mission within the next year, mapping cosmic territory no previous telescope has covered at this scale."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Dark matter and dark energy together are thought to make up about 95% of everything in the universe, meaning the ordinary matter that makes up you, this page, and every star we can see is a small minority. A telescope that can finally gather enough data to test theories about that invisible majority isn't just an incremental upgrade — it's a shot at rewriting a large part of what we think we know about reality."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Dark matter"
+              },
+              "def": {
+                "en": "An invisible substance that scientists believe makes up most of the universe's mass, detected only through its gravitational effects on visible objects."
+              }
+            },
+            {
+              "term": {
+                "en": "Dark energy"
+              },
+              "def": {
+                "en": "An unexplained force believed to be causing the universe's expansion to accelerate over time."
+              }
+            },
+            {
+              "term": {
+                "en": "Field of view"
+              },
+              "def": {
+                "en": "The amount of sky a telescope can capture in a single image, where a wider field means less zoom but more coverage."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it worth spending billions of public dollars on a telescope whose main goal is understanding something as abstract as dark matter, which has no obvious practical use?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, fund it"
+                  },
+                  "points": {
+                    "en": [
+                      "Basic research into fundamental physics has historically led to unexpected practical technologies, from GPS to medical imaging.",
+                      "Understanding what the universe is actually made of is one of the most important open questions in science, regardless of immediate application.",
+                      "Large, ambitious government-funded projects like this one are exactly the kind of long-term research private companies rarely have the incentive to pursue."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, prioritize differently"
+                  },
+                  "points": {
+                    "en": [
+                      "Billions of dollars could address more immediate problems, like healthcare, education, or climate adaptation, with clearer benefits to living people.",
+                      "There's no guarantee the research produces practical results within any specific timeframe, or ever.",
+                      "Public budgets are limited, and funding choices always mean something else goes unfunded."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If Roman's data eventually shows that dark matter or dark energy don't exist in the form scientists currently theorize, would that count as a success or a failure for the mission?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "A success either way"
+                  },
+                  "points": {
+                    "en": [
+                      "Science advances by testing theories and ruling out wrong ones, not just by confirming existing beliefs.",
+                      "A surprising result that overturns current thinking would be more scientifically valuable than simply confirming what was already suspected.",
+                      "The mission's goal is to gather accurate data, not to prove a specific hypothesis correct."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "A disappointment for the project's original purpose"
+                  },
+                  "points": {
+                    "en": [
+                      "The mission was pitched to the public and to Congress specifically as a tool to study dark matter and dark energy, and funding decisions were made on that premise.",
+                      "If the core theories turn out to be wrong, decades of related research built on those assumptions would need significant rethinking.",
+                      "Taxpayers and scientists invested resources expecting answers to a specific question, not a demonstration that the question was framed incorrectly."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
