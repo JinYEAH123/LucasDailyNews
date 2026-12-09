@@ -1,0 +1,788 @@
+{
+  "date": "2026-12-09",
+  "window": {
+    "start": "2026-12-08T12:00:00-07:00",
+    "end": "2026-12-09T12:00:00-07:00",
+    "label": {
+      "en": "News from Tuesday 12:00 PM to Wednesday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-09T12:08:45-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "New Export Controls Put on Fast Track After Jensen Huang Hearing",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Congress Moves to Tighten China Chip Export Controls Amid Mounting Scrutiny of Nvidia"
+          },
+          "summary": {
+            "en": "This piece traces how scrutiny of Nvidia's chip sales built into the current legislative push. It gives useful context on the political coalition behind the three bills."
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/congress-moves-to-tighten-china-chip-export-controls-amid-mounting-scrutiny-of-nvidia-122704445.html"
+        },
+        {
+          "title": {
+            "en": "Vance and Huang Face Lawmakers Over Nvidia Export Controls"
+          },
+          "summary": {
+            "en": "Covers the Senate exchange between Vice President Vance and Nvidia's Jensen Huang that preceded this week's fast-tracked bills. Useful for understanding why lawmakers felt curbs had been evaded."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Lawmakers Rush New Rules to Stop Super-Computer Chips Reaching China"
+          },
+          "hook": {
+            "en": "The United States Congress is moving fast to pass new rules that would stop American and Dutch companies from selling their most powerful computer chips to China. The push started after it came out that chips from a company called Nvidia had ended up in China anyway, even though rules already said that should not happen. Now lawmakers from both major U.S. political parties want to make the rules much stronger, and fast."
+          },
+          "story": {
+            "en": [
+              "Nvidia makes some of the world's most powerful computer chips. These chips are tiny, but they are the 'brains' that let computers do artificial intelligence, like running chatbots or training robots to recognize faces.",
+              "A while back, the U.S. government told American companies they could not sell their newest, most powerful AI chips to China. The idea was to keep the most advanced technology at home. But at a hearing in the Senate, Nvidia's boss, Jensen Huang, was questioned, and it came out that some of these chips had gotten into China anyway.",
+              "Now Congress is writing three new rules with names like the AI Overwatch Act and the Chip Security Act. They want to attach these rules to a huge yearly bill called the NDAA, which funds the U.S. military, so the new chip rules can pass quickly along with it.",
+              "A Dutch company called ASML, which makes the machines that help build these chips, has warned its own government that these tougher rules could hurt chip companies everywhere, not just in China. Lawmakers still expect the rules to pass within days."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips inside video game consoles, phones, and computers at school often come from a long chain of companies around the world. When governments change the rules about which chips can go where, it can change what devices get made, how much they cost, and who gets the newest technology first."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "AI chip"
+              },
+              "def": {
+                "en": "A tiny, very powerful computer part that helps machines do smart tasks quickly, like understanding speech or recognizing pictures."
+              }
+            },
+            {
+              "term": {
+                "en": "Export rule"
+              },
+              "def": {
+                "en": "A government rule that says a country's companies are not allowed to sell certain things to another country."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the U.S. stop selling its most powerful computer chips to China?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, keep the most powerful chips at home"
+                  },
+                  "points": {
+                    "en": [
+                      "If the chips can be used to build powerful weapons or spy tools, it could be risky to share them.",
+                      "It is a country's choice who it trades its best inventions with, the same way you might not lend your newest toy to someone you don't trust yet.",
+                      "If everyone follows the same rule fairly, it stops one country from secretly getting ahead."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep trading and selling chips"
+                  },
+                  "points": {
+                    "en": [
+                      "Companies like Nvidia make money selling chips everywhere, and blocking sales can hurt their business and their workers.",
+                      "When countries stop trading, it can make both sides poorer and slow down new inventions for everyone.",
+                      "Other countries might just build their own chips instead, so the rule may not even keep the technology away."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair to make tough new rules for every chip company because one company's chips slipped through?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's fair to tighten the rules for everyone"
+                  },
+                  "points": {
+                    "en": [
+                      "If one gap let chips through, there could be other gaps nobody has noticed yet.",
+                      "Clear rules for every company are easier to follow than special rules for just one.",
+                      "It shows every company that the rules really matter, not just the one that got caught."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's unfair to punish companies that followed the rules"
+                  },
+                  "points": {
+                    "en": [
+                      "Companies that never broke the old rules now have to deal with stricter ones anyway.",
+                      "Making rules stricter for everyone can slow down good, honest businesses along with the one that made a mistake.",
+                      "It might be better to fix exactly how the mistake happened instead of changing everything for everybody."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Congress Moves to Lock China Out of America's Most Advanced Chips — By Law, Not Just By Order"
+          },
+          "hook": {
+            "en": "After Nvidia's CEO admitted under Senate questioning that the company's advanced chips had still reached China despite existing export bans, lawmakers from both parties are writing new restrictions directly into the defense budget bill. If passed, it would turn a patchwork of executive rules into permanent law covering not just Nvidia but the entire chain of companies that make and sell advanced chip technology."
+          },
+          "story": {
+            "en": [
+              "For the past few years, the US government has tried to stop China from getting the most advanced computer chips — the kind that power artificial intelligence systems — using a tool called an export control. These are rules, set by the executive branch, that ban American companies from selling certain technology to certain countries. They can be tightened or loosened by whoever is in the White House, and companies have sometimes found legal ways around them, routing chips through other countries or exploiting gaps in the wording.",
+              "That flexibility became a problem earlier this year when Nvidia's CEO, Jensen Huang, testified before the Senate and acknowledged that some of the company's advanced AI chips had ended up in China anyway, despite the restrictions meant to stop exactly that. For lawmakers already uneasy about China's progress in AI, this was proof that rules written by an agency could be quietly worked around, and that depending on the executive branch's goodwill wasn't enough.",
+              "So Congress is now doing something more permanent: writing the restrictions into actual law. Three measures — nicknamed the AI Overwatch Act, the Chip Security Act, and the Match Act — are being folded into the House version of the National Defense Authorization Act, the enormous annual bill that funds and governs the military and is considered must-pass legislation. Attaching the chip rules to it is a common tactic: bills with broad support get bundled onto bills that are almost guaranteed to pass, making it much harder for any single administration to later loosen the restrictions without Congress's agreement.",
+              "The target isn't only Nvidia. ASML, a Dutch company that makes the extraordinarily precise machines required to manufacture the most advanced chips, would also be swept into these new rules, since its tools are what make cutting-edge chip production possible in the first place. ASML has pushed back, warning the Dutch parliament that tighter American rules could ripple outward and hurt chipmakers across the allied world, not just in China — because modern chip supply chains cross dozens of countries, and a rule aimed at one link can strain the whole chain.",
+              "Both parties in Congress support this shift, which is notable at a moment when they agree on very little else. That bipartisan backing, combined with the bill's fast track toward passage, suggests this will become law within days rather than being debated for months. It marks a shift from Congress merely grilling one company's executives to Congress rewriting the rules for an entire industry."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips at stake are what train and run the AI systems increasingly built into phones, cars, hospitals, and militaries, so controlling who can buy the best ones is really a fight over who leads the next decade of technology. If you've ever wondered why a graphics card or phone chip costs what it does, or waited months for one to be in stock, this is part of why — global chip supply is tightly bottlenecked, and these rules tighten that bottleneck further on purpose."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export control"
+              },
+              "def": {
+                "en": "A government rule that restricts which products or technologies companies are allowed to sell to certain countries."
+              }
+            },
+            {
+              "term": {
+                "en": "National Defense Authorization Act (NDAA)"
+              },
+              "def": {
+                "en": "An annual law that sets policy and funding for the US military, which other unrelated measures are often attached to because it is almost certain to pass."
+              }
+            },
+            {
+              "term": {
+                "en": "Chipmaking tools"
+              },
+              "def": {
+                "en": "The specialized machines, like those made by ASML, required to manufacture advanced computer chips, as opposed to the chips themselves."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should Congress lock these chip restrictions into permanent law, rather than leaving them as rules a president can adjust?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, make it law"
+                  },
+                  "points": {
+                    "en": [
+                      "A law can't be quietly loosened by lobbying or a change in administration the way an executive rule can.",
+                      "Nvidia's chips still reaching China shows that flexible, agency-level rules weren't being enforced strictly enough.",
+                      "Permanent law sends a clearer, more credible signal to allies and rivals than rules that shift every few years."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep it flexible"
+                  },
+                  "points": {
+                    "en": [
+                      "Technology and global relationships change fast, and a rigid law is much harder to adjust when circumstances shift.",
+                      "Export rules often need quick, technical updates that Congress is slow and ill-suited to make.",
+                      "Locking in strict controls now could box in future negotiators who might want to trade chip access for something else."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Do the risks to American chip companies and their allies outweigh the benefits of slowing China's AI progress?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "The restrictions are worth it"
+                  },
+                  "points": {
+                    "en": [
+                      "Keeping the most advanced AI chips out of Chinese hands could meaningfully slow military and surveillance uses of that technology.",
+                      "A short-term hit to company profits is a small price if it protects a long-term technological and strategic edge.",
+                      "Allies like the Netherlands ultimately share the goal of restraining China's AI capability, even if they dislike the method."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "The costs are too high"
+                  },
+                  "points": {
+                    "en": [
+                      "ASML's warning suggests the rules could damage trusted allies' industries, not just rival countries, straining partnerships America needs.",
+                      "Restricted companies lose revenue and could fall behind rivals elsewhere who aren't bound by the same rules, weakening the industry the US wants to lead.",
+                      "Export bans have a track record of being worked around, so the restriction may cost allies more than it actually denies China."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "Fed Rate Decision December 2026 Live Updates",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Fed Meeting Live Updates: Federal Reserve Meets for Final Interest Rate Decision of 2026 With Dot Plot in Focus"
+          },
+          "summary": {
+            "en": "Live coverage of the same meeting focused on the Fed's dot-plot projections, which signal where officials expect rates to go next year. Useful for readers wanting the forward-looking piece of the decision."
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+        },
+        {
+          "title": {
+            "en": "Federal Reserve Interest Rate Decision Preview"
+          },
+          "summary": {
+            "en": "Published ahead of the meeting, this explains what economists were watching for — including the political pressure from the White House — and why the decision was seen as contentious before it happened."
+          },
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/federal-reserve-interest-rate-decision-preview-rcna613367"
+        }
+      ],
+      "further": [],
+      "videos": [
+        {
+          "title": "Watch Live: Fed Chair Warsh Holds News Conference After Latest Interest Rate Decision",
+          "channel": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2",
+          "summary": {
+            "en": "Shows Fed Chair Kevin Warsh explaining the rate decision directly to reporters, including questions about the pressure from President Trump."
+          }
+        }
+      ],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "America's Money Referee Says No to the President"
+          },
+          "hook": {
+            "en": "This week, the group that controls how expensive it is to borrow money in America made a big decision. The President, Donald Trump, sent them an email asking them not to do it. They did it anyway."
+          },
+          "story": {
+            "en": [
+              "There is a group in America called the Federal Reserve. Its job is to decide how much it costs to borrow money — like when someone takes out a loan to buy a house or a car.",
+              "This week, the Federal Reserve raised that cost for the second time this year. President Trump had sent them an email saying don't do it. The Fed's new leader, a man named Kevin Warsh, held a meeting with reporters afterward to explain why they went ahead anyway.",
+              "The reason it was a tricky decision is that the economy is sending mixed signals. The country's overall economy grew very fast — like a kid growing three inches in one summer instead of one. But at the same time, fewer new jobs are being created, which worries some people.",
+              "This decision matters because it touches almost everyone. If your family has a mortgage on your house, a credit card, or a car loan, this choice makes borrowing a little more expensive for them."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If your parents ever borrow money — for a car, a house, or even a credit card — this decision changes how much extra they have to pay back. It is also a story about whether the President should be able to tell this group what to do, which is a question grown-ups argue about a lot."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Federal Reserve"
+              },
+              "def": {
+                "en": "A group of people in America whose job is to decide how expensive it should be to borrow money, kind of like a referee for the whole country's money."
+              }
+            },
+            {
+              "term": {
+                "en": "Interest rate"
+              },
+              "def": {
+                "en": "The extra money you have to pay back when you borrow money, like a fee for using someone else's cash for a while."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the President be able to tell the Federal Reserve what to do with interest rates?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, he should have a say"
+                  },
+                  "points": {
+                    "en": [
+                      "The President is chosen by millions of voters, so his ideas represent what a lot of people want.",
+                      "The economy affects everything the President is trying to do for the country, so they should work as a team.",
+                      "If the leader of the country asks nicely, ignoring him completely might seem disrespectful."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, they should decide alone"
+                  },
+                  "points": {
+                    "en": [
+                      "If the President could control interest rates, he might change them to make himself look good instead of doing what's best for everyone.",
+                      "The people at the Federal Reserve study money and jobs every single day, so they may understand timing better than a politician.",
+                      "Keeping the decision separate from politics helps people trust that the rules are fair, no matter who is in charge."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the Federal Reserve have raised rates even though jobs are getting harder to find?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, raise rates now"
+                  },
+                  "points": {
+                    "en": [
+                      "The economy was growing very fast, and waiting too long could let prices rise too much, like letting a snowball roll downhill before stopping it.",
+                      "A small change now might prevent the need for a much bigger, more painful change later.",
+                      "Fast growth now could turn into a problem later if nobody slows it down a little."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, wait a while"
+                  },
+                  "points": {
+                    "en": [
+                      "If fewer jobs are being created, making borrowing pricier could make it even harder for businesses to hire people.",
+                      "The signals are mixed, so it's hard to know for sure if the fast growth will even continue.",
+                      "Families already worried about jobs might struggle even more if loans suddenly cost more too."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "The Fed Raises Rates Again — and Defies a President Who Told It Not To"
+          },
+          "hook": {
+            "en": "The Federal Reserve, the United States' central bank, raised interest rates for the second time this year, even after President Trump sent an email demanding its leaders not do it. The new Fed chair, Kevin Warsh, held a press conference afterward to explain the reasoning. The decision lands on a strange moment in the economy: growth is strong, but hiring is weak — two signals that usually don't point the same direction."
+          },
+          "story": {
+            "en": [
+              "The Federal Reserve doesn't lend money to ordinary people, but almost every loan in America is priced off a number it controls: the federal funds rate, the interest rate banks charge each other for overnight loans. Push that number up, and mortgages, credit cards, car loans and business loans all tend to get more expensive within weeks. Push it down, and borrowing gets cheaper, which usually makes people spend and businesses invest more. This week the Fed pushed it up — the second increase of 2026 — a decision most investors had expected, but not an easy one given what the rest of the data was saying.",
+              "That's because the economy sent the Fed two contradictory messages at once. Gross domestic product (GDP), the total value of everything the country produced, grew at an annualized rate of 4.3% in the third quarter — a genuinely strong number, the kind that normally means an economy running hot and in need of cooling down. But at the same time, the labor market has been quietly weakening: fewer new jobs, more layoffs, employers pulling back. Raising rates is the classic tool for cooling an overheating economy, but it's also the thing most likely to turn a soft job market into a shrinking one. The Fed had to pick a side, knowing it might be wrong either way.",
+              "The more unusual part of the story is the pressure that came from the White House. President Trump sent an email urging the Fed's Board of Governors not to raise rates — a direct, public attempt to influence a decision that, by long-standing American tradition, the president is not supposed to touch. The Fed is deliberately built to be independent of elected politicians, on the theory that interest rate decisions are easier to get right when they're not timed to help whoever is up for re-election. Trump has argued, in this case and before, that lower rates would help growth and jobs, and that an elected president should have some say over decisions that affect every voter's wallet.",
+              "What made this especially pointed is that Kevin Warsh, the man running the Fed's press conference, was appointed to the chair by Trump himself. He raised rates anyway. Whether you see that as the system working exactly as designed — a Fed chair resisting political pressure even from the person who picked him — or as a sign that even a hand-picked chair couldn't be fully controlled, depends on what you think the Fed's job actually is.",
+              "For families, the practical effect shows up slowly but widely. A rate increase means new mortgages, car loans and credit card balances get a bit more expensive, while money sitting in savings accounts tends to earn a bit more interest. It also matters for anyone running a business that borrows to grow — a higher rate makes expansion more costly, which can mean slower hiring. The Fed also released its 'dot plot,' a chart showing where each of its policymakers expects rates to go over the next couple of years — though exactly how high the dots pointed, and how this hike compared in size to the last one, wasn't something independently confirmed by more than one outlet by the time this was written."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you, your parents, or anyone you know has a mortgage, a car loan, a credit card balance, or a business that borrows money, this decision touches you — even though nobody voted on it. It's also a live example of a bigger argument: when a president disagrees with an unelected institution, should that institution bend, or hold firm?"
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Federal funds rate"
+              },
+              "def": {
+                "en": "The interest rate the Federal Reserve sets for banks lending to each other overnight, which ripples out to affect nearly every other interest rate in the economy."
+              }
+            },
+            {
+              "term": {
+                "en": "GDP (Gross Domestic Product)"
+              },
+              "def": {
+                "en": "The total dollar value of everything a country produces in a given period, used as the main measure of whether an economy is growing or shrinking."
+              }
+            },
+            {
+              "term": {
+                "en": "Dot plot"
+              },
+              "def": {
+                "en": "A chart the Federal Reserve publishes showing where each of its policymakers individually expects interest rates to be in future years."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should an elected president be able to pressure the Federal Reserve on interest rate decisions?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, elected leaders should have a say"
+                  },
+                  "points": {
+                    "en": [
+                      "Interest rate decisions affect every voter's cost of living, and voters elected the president to manage exactly these kinds of economic outcomes.",
+                      "Unelected officials making enormous decisions with no accountability to anyone is itself a democratic problem, not a safeguard.",
+                      "A president raising concerns publicly is different from forcing a decision — pressure through an email isn't the same as control."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, the Fed must stay independent"
+                  },
+                  "points": {
+                    "en": [
+                      "Politicians face re-election pressure that tempts them toward short-term fixes, like cutting rates right before a vote, even when it damages the economy long-term.",
+                      "Countries where politicians directly control the money supply have a long history of spiraling inflation that hurts ordinary people the most.",
+                      "Fed independence is designed precisely so that unpopular but necessary decisions can be made without being overruled by whoever currently holds power."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Given strong growth but a weakening job market, was raising rates the right call?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, raising rates was right"
+                  },
+                  "points": {
+                    "en": [
+                      "4.3% annualized growth is strong enough that letting the economy run without any brake risks it overheating and causing bigger inflation problems later.",
+                      "Acting early and gradually is safer than waiting until problems are undeniable and then needing a much larger, more painful correction.",
+                      "A weak labor market alone isn't proof of recession, and overreacting to one signal while ignoring strong growth would be its own mistake."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, raising rates was the wrong call"
+                  },
+                  "points": {
+                    "en": [
+                      "A weakening job market is often the earliest warning sign of a slowdown, and raising rates further restricts hiring and spending right when the economy can least afford it.",
+                      "Mixed signals call for caution, not action — the safer move is to wait for clearer data rather than risk tipping a fragile labor market into outright job losses.",
+                      "GDP growth can look strong in hindsight even as the economy is already turning, meaning the Fed may be reacting to old news instead of what's coming next."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "House Releases Short-Term Bill to Avert Government Shutdown Before Holiday",
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "House GOP Unveils Funding Bill as Senate Pursues Broader Deal"
+          },
+          "summary": {
+            "en": "Details the gap between the House's narrower stopgap approach and the Senate's push for a bigger package including the farm bill and defense authorization. Useful for understanding where the two chambers could still clash before Friday."
+          },
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
+        },
+        {
+          "title": {
+            "en": "Congress Races to Avert Government Shutdown by Friday"
+          },
+          "summary": {
+            "en": "Lays out the practical stakes of a shutdown for federal workers and government services, and tracks which lawmakers remain opposed to the current plan."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Lawmakers Race to Stop the Government From Shutting Down"
+          },
+          "hook": {
+            "en": "On Tuesday, U.S. lawmakers wrote a new plan to keep paying for government workers and programs past this Friday. Without a deal, parts of the government could close this weekend. The plan would only last until March 19, so the whole problem could come back again soon."
+          },
+          "story": {
+            "en": [
+              "Imagine if your school suddenly ran out of money to pay teachers or buy lunch supplies until someone found more. That is close to what almost happens to the U.S. government every year. Congress has to agree on how much money to spend on things like the army, national parks, and food help programs.",
+              "This week, a group called House Republicans wrote a bill, which is just a written plan, to keep paying for most of the government the same way as before. It would last until March 19 — about three and a half months from now. Only two small parts of government got a full-year deal. The other ten parts just got a patch, a quick temporary fix, not a real solution.",
+              "At the same time, the Senate wants something bigger. They want to add a farm bill, which helps farmers, and a defense bill, which pays for the military, into the same plan. Now the two groups have to agree with each other before Friday night, or things could fall apart.",
+              "If no deal is reached in time, the government would partly shut down. That means some federal workers would stop getting paid for a while. Some offices would close, and programs that help families, like school lunch funding, could be delayed."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If the government shuts down, things that seem ordinary could stop working, like visiting a national park, getting a new passport, or a parent who works for the government getting paid on time. Even kids who never think about Congress can feel it when the grown-ups in charge of money can't agree."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "shutdown"
+              },
+              "def": {
+                "en": "A shutdown happens when the government temporarily stops some of its work because lawmakers haven't agreed on how to pay for it."
+              }
+            },
+            {
+              "term": {
+                "en": "bipartisan"
+              },
+              "def": {
+                "en": "Bipartisan means people from both of the two major U.S. political parties, Republicans and Democrats, agree on something together."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it better for lawmakers to pass a smaller, quicker deal now, or wait for one big deal even if it risks a shutdown?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Pass it now, even if it's small"
+                  },
+                  "points": {
+                    "en": [
+                      "A quick deal stops paychecks and services from being interrupted right away.",
+                      "People who depend on government help, like food programs, keep getting it without a pause.",
+                      "Smaller deals are easier to agree on, so there's less chance everything falls apart at once."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait and solve everything together"
+                  },
+                  "points": {
+                    "en": [
+                      "Combining issues like farming and defense means problems get solved fully instead of left for another fight later.",
+                      "A rushed partial deal might just mean the same argument happens again very soon, in March.",
+                      "A bigger deal lets more groups get a fair say in what the final plan includes."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If the government shuts down, is that the lawmakers' fault, or is it just a normal part of democracy where people are allowed to disagree strongly?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's the lawmakers' fault"
+                  },
+                  "points": {
+                    "en": [
+                      "They were elected to solve problems, not let paychecks and services stop.",
+                      "A shutdown hurts regular families who had no part in the disagreement.",
+                      "Lawmakers could choose to compromise instead of insisting on getting everything they want."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's just disagreement, and that's allowed"
+                  },
+                  "points": {
+                    "en": [
+                      "Standing firm on strong beliefs is part of how democracy is supposed to work.",
+                      "Rushing to avoid any shutdown could mean passing weaker, less thought-out laws just to avoid conflict.",
+                      "Sometimes the pressure of a shutdown is what finally pushes people toward a fairer compromise."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Congress Rushes to Avoid Another Government Shutdown Before the Weekend"
+          },
+          "hook": {
+            "en": "House Republicans released a bill on Tuesday that would keep the federal government funded through March 19, trying to beat a deadline this Friday when current funding runs out. The bill locks in full-year spending deals for two parts of government while funding the other ten at existing levels on a temporary basis. The Senate wants something more complicated — attaching a farm bill and a major defense bill to the package — which could cause a standoff between the two chambers before time runs out."
+          },
+          "story": {
+            "en": [
+              "The U.S. government doesn't get one big budget passed once a year. Instead, Congress is supposed to pass twelve separate spending bills, called appropriations bills, each covering a different slice of government — defense, education, transportation, and so on. In practice, Congress almost never finishes all twelve on time, so lawmakers patch the gap with a continuing resolution: a temporary law that keeps agencies running at their current spending levels until a real deal gets done. That's what's happening again this week, with funding set to expire Friday.",
+              "The bill House Republicans released on Tuesday does two things at once. First, it finally locks in full-year agreements for two of the twelve appropriations bills — meaning those parts of government get settled funding instead of another temporary patch. Second, it extends a continuing resolution for the remaining ten areas through March 19, buying Congress a few more months to negotiate the rest without an immediate shutdown.",
+              "The Senate, however, is pushing a bigger and messier version of the deal. Senators want to attach a farm bill — legislation covering crop subsidies, food assistance, and agricultural policy, which also technically expires and needs renewal — along with a defense authorization bill that sets policy and spending priorities for the military. Bundling these unrelated bills together can make a package more attractive to enough lawmakers to pass it, but it also means more people have to agree on more things at once, which raises the odds that the House and Senate end up with different bills and run out of time reconciling them before Friday.",
+              "If no agreement is reached, the government shuts down: federal agencies without funding have to furlough — temporarily lay off — non-essential workers, while employees in jobs considered essential, like air traffic controllers and border agents, keep working without being paid until funding resumes. Shutdowns have ripple effects well beyond Washington — delayed tax refunds, paused loan processing, closed national parks, and slower government services that millions of people rely on without necessarily thinking of them as \"government services\" day to day.",
+              "This has happened often enough in recent years that it can start to feel routine, but each near-miss represents a real policy failure to pass a budget through the normal process, and each one carries real risk — markets react to shutdown uncertainty, federal workers go without pay, and agencies lose planning time. Whether this particular patch holds depends on whether the House and Senate can agree on how much to bundle into one bill before Friday's deadline arrives."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you know anyone who works for the federal government, in the military, or depends on programs like food assistance or federal loans, a shutdown isn't abstract — it can mean a missed paycheck or a stalled application. Even if no one in your life works for the government directly, shutdowns show up in things like slower airport security lines, delayed national park trips, or paused processing for things like passports."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Appropriations bill"
+              },
+              "def": {
+                "en": "One of twelve separate laws Congress is supposed to pass each year to fund a specific part of the federal government."
+              }
+            },
+            {
+              "term": {
+                "en": "Continuing resolution"
+              },
+              "def": {
+                "en": "A temporary law that keeps government agencies funded at their current spending levels while Congress finishes negotiating a full deal."
+              }
+            },
+            {
+              "term": {
+                "en": "Government shutdown"
+              },
+              "def": {
+                "en": "A situation where federal agencies run out of funding and have to pause non-essential operations and furlough many workers until Congress acts."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it better for Congress to keep patching government funding with short-term continuing resolutions, or to force a real reckoning by letting deadlines pass?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Keep patching"
+                  },
+                  "points": {
+                    "en": [
+                      "Continuing resolutions prevent immediate harm to federal workers, benefit recipients, and essential services that depend on uninterrupted funding.",
+                      "Negotiating a full budget takes time, and a temporary patch buys space for better long-term deals instead of rushed, worse ones.",
+                      "A functioning government that avoids chaos, even imperfectly, is more valuable to ordinary people than a political standoff over principle."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Force the reckoning"
+                  },
+                  "points": {
+                    "en": [
+                      "Endless short-term patches let Congress avoid the harder work of actually agreeing on spending priorities, so the same crisis just repeats every few months.",
+                      "Continuing resolutions freeze funding at old levels, which can underfund growing needs or waste money on outdated priorities.",
+                      "Allowing deadlines to actually bite is sometimes the only thing that creates real pressure for lawmakers to negotiate seriously."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should lawmakers be allowed to attach unrelated bills, like a farm bill or defense policy, to a must-pass funding package?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, bundle it"
+                  },
+                  "points": {
+                    "en": [
+                      "Bundling is often the only realistic way to pass important legislation that might otherwise stall for lack of floor time or political will on its own.",
+                      "A must-pass deadline creates leverage that gets reluctant lawmakers to compromise on bills they'd otherwise avoid entirely.",
+                      "Many of these bills, like the farm bill, also have their own expiration dates, so handling them together can be efficient rather than wasteful."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep them separate"
+                  },
+                  "points": {
+                    "en": [
+                      "Bundling forces lawmakers to vote for or against a whole package rather than judging each policy on its own merits.",
+                      "It lets unpopular or poorly scrutinized provisions pass by hiding inside a bill nobody wants to vote against for fear of a shutdown.",
+                      "Using a funding deadline as leverage for unrelated policy turns routine government operation into a recurring hostage situation."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
