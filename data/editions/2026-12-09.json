@@ -1,0 +1,811 @@
+{
+  "date": "2026-12-09",
+  "window": {
+    "start": "2026-12-08T12:00:00-07:00",
+    "end": "2026-12-09T12:00:00-07:00",
+    "label": {
+      "en": "News from Tuesday 12:00 PM to Wednesday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-09T12:17:22-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "Fed rate decision: December 2026 live updates",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Fed meeting live updates: Federal Reserve meets for final interest rate decision of 2026"
+          },
+          "summary": {
+            "en": "A rolling account of the meeting that shows how markets and officials reacted in real time, including the dot-plot details. Useful for the minute-by-minute build-up to the announcement."
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/live/fed-meeting-live-updates-federal-reserve-meets-for-final-interest-rate-decision-of-2026-with-dot-plot-in-focus-153511028.html"
+        },
+        {
+          "title": {
+            "en": "Fed raises rates, sees multiple hikes in 2027"
+          },
+          "summary": {
+            "en": "An independently owned wire account (Reuters via Nikkei Asia) of the same decision, useful for confirming details from a newsroom outside the US cable-news ecosystem."
+          },
+          "publisher": "Nikkei Asia (Reuters)",
+          "url": "https://asia.nikkei.com/economy/fed-raises-rates-sees-multiple-hikes-in-2027"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Fed interest rate decision live"
+          },
+          "summary": {
+            "en": "Follow-up coverage tracking market and political reaction in the hours after the announcement, including how Trump's demand was handled publicly by Fed officials."
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/fed-interest-rate-decision-live-120000635.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "America's Money Referee Raises Prices on Borrowing — Even After the President Said Don't"
+          },
+          "hook": {
+            "en": "On Tuesday, a group called the Federal Reserve made it a little more expensive to borrow money in America. They did this even though President Donald Trump sent them an email asking them not to. Every single person who votes on these decisions agreed to raise it anyway."
+          },
+          "story": {
+            "en": [
+              "Imagine your parents want to borrow money from a bank to buy a car or a house. The bank doesn't lend it for free — it charges extra money back over time. That extra charge is called an interest rate, and this week, the Federal Reserve (America's special money referee) made that extra charge a tiny bit bigger.",
+              "This was the second time this year the Federal Reserve raised this rate. President Trump did not want them to. He sent them a message asking them to keep rates the same, or even lower them. The Federal Reserve raised the rate anyway, and every person who votes on the decision agreed to do it.",
+              "This matters because the Federal Reserve is supposed to be independent. That means it's allowed to make its own choices about money, without the President telling it what to do — kind of like how a referee in a soccer game isn't supposed to take instructions from either team's coach.",
+              "The Federal Reserve also hinted it might raise rates again next year. But that's just a guess about the future, not a promise."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If your family has a loan for a house or a car, or uses a credit card, this change could mean slightly higher payments. If your family has money saved in a bank account, you might actually earn a little more interest on it. Either way, decisions made by a few people in Washington can reach all the way into your family's kitchen table."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "interest rate"
+              },
+              "def": {
+                "en": "The extra money you have to pay back when you borrow money, like a fee for using someone else's cash."
+              }
+            },
+            {
+              "term": {
+                "en": "Federal Reserve"
+              },
+              "def": {
+                "en": "America's special bank in charge of deciding how expensive or cheap it is to borrow money across the whole country."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the President be allowed to tell the Federal Reserve what to do with interest rates?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, he should have a say"
+                  },
+                  "points": {
+                    "en": [
+                      "The President was elected by everyone, so he represents all the people who use money every day.",
+                      "If prices or jobs go wrong, people blame the President, so he should have some influence over decisions that affect them.",
+                      "Having one clear leader in charge could make big decisions happen faster."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, the Fed should decide alone"
+                  },
+                  "points": {
+                    "en": [
+                      "If the President controlled interest rates, he might change them just to win votes instead of doing what's best for everyone's money.",
+                      "The people at the Federal Reserve study money and economies for their whole careers, not politics.",
+                      "Keeping them separate from the President helps people trust that decisions are fair, not favors."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the Federal Reserve raise rates even if it makes borrowing harder for families right now?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, raise the rate"
+                  },
+                  "points": {
+                    "en": [
+                      "Raising rates can help stop prices from rising too fast later, which protects families in the long run.",
+                      "Small, steady increases now might prevent a much bigger money problem down the road.",
+                      "People who save money in the bank actually earn more interest when rates go up."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't raise it"
+                  },
+                  "points": {
+                    "en": [
+                      "Higher rates make houses, cars, and credit card debt more expensive for families right away.",
+                      "It can slow down the whole economy, meaning fewer new jobs or smaller raises at work.",
+                      "Many families are already struggling with costs, and this adds one more burden."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "The Fed Raised Interest Rates Anyway — Even After the President Told It Not To"
+          },
+          "hook": {
+            "en": "On Tuesday, the Federal Reserve — the US central bank — raised its key interest rate by a quarter of a percentage point, to a range of 4% to 4.25%. President Trump had sent the Fed's Board of Governors an email demanding they hold rates steady or cut them instead. Every voting member ignored him and raised rates anyway."
+          },
+          "story": {
+            "en": [
+              "The Federal Reserve sets a target range for interest rates roughly eight times a year, and this was its last meeting of 2026. The increase was small in absolute terms — 25 basis points, meaning a quarter of one percent — but it ripples outward into almost every loan and savings account in the country. Mortgages get a little pricier. Credit card interest climbs. Car loans cost more. Savings accounts, on the upside, tend to pay a bit more interest too.",
+              "What makes this particular meeting newsworthy isn't the size of the move — it's who tried to stop it. President Trump reportedly emailed the Board of Governors directly, pushing them to hold rates flat or cut them, which would have made borrowing cheaper and, in theory, given the economy a short-term lift. The vote to raise rates anyway was unanimous. Every single voting policymaker, including ones Trump himself has appointed in the past, sided against the pressure.",
+              "This matters because the Fed is supposed to be independent of the White House by design, not by accident. Congress built it that way decades ago, on the theory that elected politicians — who face voters every two, four, or six years — have an incentive to want cheap borrowing and a booming economy right now, even if that stokes inflation down the road. A central bank insulated from that pressure, the thinking goes, can make unpopular but necessary calls, like raising rates to cool off an overheating economy, without worrying about losing an election over it.",
+              "Alongside the rate decision, the Fed released its 'dot plot' — a chart where each policymaker anonymously marks a dot showing where they think rates should be in future years. This round's dot plot suggests more increases could come in 2027. It's worth being clear that this is a projection, not a promise: the Fed updates these dots every few months, and they shift as new economic data comes in. Still, markets and journalists read the dot plot closely because it's the clearest public signal of how the Fed's own members are thinking.",
+              "Open conflict between a president and the Fed is unusual. Presidents have grumbled about rate decisions before, sometimes publicly, but sending a direct demand and having it flatly ignored by a unanimous vote is a sharper break than the normal grumbling. It raises a real question about what happens if a future president tries harder — through appointments, through legislation, or through sustained public pressure — to bring the Fed under more direct political control."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Interest rates set by a small group of officials in Washington quietly shape what a family pays on their mortgage, what interest piles up on a credit card balance, and how much a new car loan costs — effects that land on nearly every household, not just investors. The standoff with the president also tests whether an institution built to resist short-term political pressure can actually hold that line when a president pushes back directly."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Basis point"
+              },
+              "def": {
+                "en": "A basis point is one-hundredth of a percent, so 25 basis points equals a quarter of one percentage point — the size of this week's rate increase."
+              }
+            },
+            {
+              "term": {
+                "en": "Dot plot"
+              },
+              "def": {
+                "en": "The dot plot is a chart where each Federal Reserve policymaker anonymously marks where they expect interest rates to be in future years, showing the group's thinking without a formal vote."
+              }
+            },
+            {
+              "term": {
+                "en": "Central bank independence"
+              },
+              "def": {
+                "en": "Central bank independence means an institution like the Federal Reserve is legally shielded from day-to-day political control, so elected officials cannot simply order it to raise or cut rates to suit short-term political goals."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the president have more direct influence over interest rate decisions?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, give elected leaders more say"
+                  },
+                  "points": {
+                    "en": [
+                      "The president is accountable to voters, while Fed officials are not elected and answer to almost no one if their decisions go badly.",
+                      "Interest rates shape jobs, wages, and the cost of living for everyone, so the people most affected deserve a voice through the officials they elected.",
+                      "When monetary policy and the rest of economic policy pull in different directions, families bear the cost of that mismatch."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep the Fed independent"
+                  },
+                  "points": {
+                    "en": [
+                      "Politicians facing re-election have an incentive to want cheap money right before a vote, even if it causes inflation afterward — independence removes that temptation.",
+                      "Countries where the central bank takes direct orders from the government have historically suffered worse, longer-lasting inflation.",
+                      "Difficult decisions that help the economy in the long run, like raising rates when it's unpopular, are easier to make without worrying about a president's reaction."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Given the pressure not to, was raising rates still the right call?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, raising rates was right"
+                  },
+                  "points": {
+                    "en": [
+                      "Letting inflation run unchecked hurts lower-income households hardest, since rising prices eat into their budgets faster than their wages tend to rise.",
+                      "Acting now, even if it's uncomfortable, can prevent a bigger, more painful round of rate hikes later if inflation gets entrenched.",
+                      "Every single voting member agreed, which suggests this wasn't a close call based on the economic data in front of them."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, holding or cutting rates would have been better"
+                  },
+                  "points": {
+                    "en": [
+                      "Higher rates raise the cost of mortgages, car loans, and credit card debt right as many households are already financially stretched.",
+                      "Raising rates risks slowing the economy enough to cost people their jobs, which is a heavier burden than somewhat higher prices.",
+                      "With political tension and economic uncertainty already high, some economists would argue this was not the moment to tighten further."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "The CIA is sharing secret economic intelligence with top AI companies, officials say",
+        "publisher": "The Washington Post",
+        "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "China expresses 'serious concern' over reports CIA is sharing intelligence with AI firms"
+          },
+          "summary": {
+            "en": "Beijing's official reaction to the Washington Post report, from a Hong Kong outlet, shows how China is framing the story diplomatically rather than confirming its substance."
+          },
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3377451/china-expresses-serious-concern-over-reports-cia-sharing-intelligence-ai-firms"
+        },
+        {
+          "title": {
+            "en": "China 'gravely concerned' by report that CIA helps US AI firms"
+          },
+          "summary": {
+            "en": "A second independent account of Beijing's reaction, useful for corroborating the diplomatic fallout without relying on a single news organization."
+          },
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/china-gravely-concerned-by-report-that-cia-helps-us-ai-firms"
+        },
+        {
+          "title": {
+            "en": "Chinese CEO helped smuggle Nvidia technology to China, DOJ alleges"
+          },
+          "summary": {
+            "en": "Details the parallel Justice Department case naming Megaspeed's CEO, part of the same broader US-China chip-smuggling dispute referenced in the main story."
+          },
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/08/chinese-ceo-helped-smuggle-nvidia-technology-china-doj-alleges/"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "America's Spy Agency May Be Secretly Helping AI Companies Beat China"
+          },
+          "hook": {
+            "en": "A newspaper reported that the CIA, America's top spy agency, has been quietly sharing secret information with giant AI companies like OpenAI, Google, Meta and Anthropic. The goal, according to unnamed officials, is to help American AI stay ahead of China's AI. No other news organization has confirmed this yet, so some details are still unclear. China's government says it is 'seriously concerned' about the reports."
+          },
+          "story": {
+            "en": [
+              "A big American newspaper, the Washington Post, said the CIA has been sharing secret information it collects from spying in other countries. It is giving this information to some of the biggest AI companies in America, including OpenAI, Google, Meta, Anthropic and xAI.",
+              "Why would spies help AI companies? The United States and China are racing to build the smartest, most powerful computers and AI systems. The idea is that secret information gathered by spies could help American companies build better AI faster than Chinese companies can.",
+              "China's government quickly said it was 'seriously concerned' about this. At the same time, other AI news broke too. American officials publicly named a chip company boss, Shuwei Shao, saying he may have illegally sent extremely powerful computer chips, made by a company called Nvidia, to China. A Dutch company called ASML, which builds the machines that make these chips, warned that if America blocks more chip sales to China, it could hurt chip businesses in Europe too.",
+              "Together, these stories show just how serious the competition over smart computers has become between the world's two biggest economic powers."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The AI systems powering your phone's voice helper, your games, and apps your family uses are built by the very companies named in this story. Decisions made by spies and governments today about chips and secret information will shape what kind of smart technology exists when you grow up."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "CIA"
+              },
+              "def": {
+                "en": "The CIA is the United States' top spy agency, whose job is to secretly gather information about other countries."
+              }
+            },
+            {
+              "term": {
+                "en": "AI chip"
+              },
+              "def": {
+                "en": "An AI chip is a special, extremely powerful computer part designed to run artificial intelligence programs quickly."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a country's spy agency share secret information with private companies to help them win a technology race?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, share it"
+                  },
+                  "points": {
+                    "en": [
+                      "If companies have better secret information, they might build safer and smarter technology faster.",
+                      "Winning the AI race could help keep the whole country stronger and more prepared for the future.",
+                      "Spies already work to protect their country, so helping important companies could be part of that same job."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep it separate"
+                  },
+                  "points": {
+                    "en": [
+                      "Secret information could leak or be misused if too many companies are allowed to see it.",
+                      "Mixing government secrets with private business might make people trust both the government and the companies less.",
+                      "Giving secrets to only a few companies gives them an unfair head start over smaller competitors."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should governments stop companies from selling powerful computer chips to other countries?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, restrict them"
+                  },
+                  "points": {
+                    "en": [
+                      "Powerful chips can be used to build weapons or spying tools, so limiting them might keep people safer.",
+                      "Blocking chip sales can slow down a rival country from catching up in important technology.",
+                      "Companies that break the rules by sending chips in secret should face real consequences."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let them trade"
+                  },
+                  "points": {
+                    "en": [
+                      "Chip companies earn money and create jobs by selling to many countries, and blocking sales can hurt their business badly.",
+                      "Other countries might just learn to build their own chips anyway, so restrictions may not actually stop them.",
+                      "Trading chips openly around the world can encourage cooperation and new ideas that help everyone."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "The CIA Is Reportedly Feeding Secret Intelligence to AI Companies — and Only One Newspaper Has Confirmed It"
+          },
+          "hook": {
+            "en": "The Washington Post reported that the CIA is sharing intelligence gathered overseas with top American AI companies, including Anthropic, OpenAI, Meta, Google and Elon Musk's xAI, to help them stay ahead of Chinese competitors. The report relies entirely on unnamed government officials, and no other newsroom has independently verified it. China's government has already said it is 'seriously concerned.' The story lands alongside separate news about chip smuggling and a European warning that US trade restrictions could backfire."
+          },
+          "story": {
+            "en": [
+              "Imagine the government handing a company secret information it gathered through spies and satellites — not to catch a criminal, but to help that company build a better product than its foreign rivals. That is roughly what the Washington Post says is happening: the CIA, America's main foreign intelligence agency, is reportedly sharing classified material with leading AI firms so their systems can outperform Chinese competitors. The goal, according to the officials who spoke to the Post, is to protect America's lead in artificial intelligence, which both Washington and Beijing now treat as a technology as strategically important as nuclear weapons once were.",
+              "This is a genuinely new kind of arrangement. Intelligence agencies and tech companies have cooperated before — on cybersecurity, for instance, or in building specialized tools for the military — but folding spy-gathered intelligence directly into commercial AI development would blur a line that has normally stayed fairly firm: state secrets on one side, private products on the other. If true, it would mean the government is treating a handful of AI companies less like ordinary businesses and more like extensions of national strategy.",
+              "There's an important catch, though: this entire story currently rests on one newspaper's unnamed sources. No other outlet covering this beat has independently confirmed the arrangement, and anonymous-official reporting, even when accurate, can be incomplete, exaggerated, or selectively leaked by someone with their own agenda. That doesn't mean it's false — but it means readers should hold it as 'reported, not yet verified elsewhere' rather than settled fact. China's government didn't wait for confirmation; it quickly called the reported arrangement a cause for 'serious concern,' which is diplomatic language for 'we see this as hostile and we're watching closely.'",
+              "The story doesn't exist in isolation. The same week, the US Justice Department publicly named Shuwei Shao, the CEO of a company called Megaspeed, accusing him of helping funnel powerful Nvidia AI chips into China — chips the US has tried to keep out of Chinese hands because they're considered too useful for training advanced AI systems. Separately, ASML, the Dutch company that makes the extraordinarily precise machines used to manufacture advanced computer chips, warned that if the US keeps tightening restrictions on chip sales to China, it could damage European companies' competitiveness and provoke retaliation that hurts everyone, not just China.",
+              "Put together, these three threads describe the same underlying contest from different angles: Washington trying to keep the most advanced computing power and AI capability out of Chinese hands, companies and individuals finding ways around those barriers, and allies caught in the middle worried about collateral damage to their own economies. Whether the CIA intelligence-sharing report turns out to be fully accurate or only partly so, it fits a pattern that is already well documented — a US government willing to intervene directly in private industry to win what it sees as a race with existential stakes."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The AI systems you might use in a few years — for schoolwork, for finding information, for just about everything — are being shaped right now by a fight over who controls the most powerful computing technology on Earth. Decisions made in this contest, about what information governments share with which companies and what gets restricted from which countries, will likely determine which country's values and rules end up embedded in the AI tools the whole world eventually uses."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Classified intelligence"
+              },
+              "def": {
+                "en": "Information gathered by government agencies, often through spying, that is legally kept secret because its exposure could harm national security."
+              }
+            },
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict selling certain products, like advanced computer chips, to specific countries for security reasons."
+              }
+            },
+            {
+              "term": {
+                "en": "Single-sourced report"
+              },
+              "def": {
+                "en": "A news story based on information from only one outlet's sources, meaning other newsrooms have not yet independently confirmed the details."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should intelligence agencies be allowed to share secret information with private companies to help them compete internationally?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's justified"
+                  },
+                  "points": {
+                    "en": [
+                      "If AI capability really is a matter of national security, treating it differently from an ordinary industry makes sense.",
+                      "Falling behind a rival power in AI could carry consequences for military and economic strength that last for decades.",
+                      "Cooperation between government and industry already happens in other strategic fields, like defense contracting, without destroying public trust."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it crosses a line"
+                  },
+                  "points": {
+                    "en": [
+                      "Secret intelligence was gathered using public resources and should serve public security goals, not boost a handful of private companies' profits and market value.",
+                      "Blurring the line between state power and corporate power makes it harder to hold either one accountable when something goes wrong.",
+                      "Other countries and companies who don't get this advantage are placed at an unfair disadvantage, which could fuel the very rivalry the policy claims to manage."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the US keep tightening restrictions on selling advanced chips to China, even when allies warn it could hurt them too?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, keep tightening"
+                  },
+                  "points": {
+                    "en": [
+                      "Slowing down a rival's access to the most powerful AI-training chips can meaningfully delay its military and strategic development.",
+                      "Allowing loopholes, like the alleged chip smuggling case, undermines the entire point of having restrictions at all.",
+                      "Short-term pain for allied companies may be worth it if the restrictions preserve a long-term technological advantage for the US and its partners."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, ease up or go slower"
+                  },
+                  "points": {
+                    "en": [
+                      "Punishing allied companies like ASML for a policy aimed at China risks fracturing the very alliance the US needs to stay competitive.",
+                      "Export restrictions create economic incentives for the targeted country to simply build its own alternative technology faster, reducing long-term US leverage.",
+                      "Global supply chains are so interconnected that restrictions often end up hurting multiple countries' economies without fully achieving their security goal."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "Supreme Court hears Arizona voting law case",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Supreme Court grapples with Arizona voting laws that have 2028 implications"
+          },
+          "summary": {
+            "en": "A detailed walkthrough of the oral arguments and the justices' apparent leanings, explaining why the case matters for the next presidential election."
+          },
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/08/supreme-court-grapples-with-arizona-voting-laws-that-have-2028-implications/"
+        },
+        {
+          "title": {
+            "en": "Supreme Court voter roll purges citizenship Arizona"
+          },
+          "summary": {
+            "en": "A concise explainer on what the two Arizona laws actually require and what mass voter-roll purges would mean in practice for registered voters."
+          },
+          "publisher": "Axios",
+          "url": "https://www.axios.com/2026/12/08/supreme-court-voter-roll-purges-citizenship-arizona"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Supreme Court majority seems headed toward dismembering another federal voting law"
+          },
+          "summary": {
+            "en": "Analysis suggesting the court's conservative majority may be inclined to weaken federal voting-law protections more broadly, placing this case in the context of a longer legal trend."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "America's Top Judges Argue About Who Gets to Vote"
+          },
+          "hook": {
+            "en": "Nine judges on the United States' highest court, called the Supreme Court, spent a whole day this week arguing about voting rules in a state called Arizona. Arizona wants to make people show special papers, like a passport or birth certificate, before they can register to vote. Arizona also wants to be able to remove names from its voter list in the weeks right before a big election. The judges have not decided anything yet — they just listened to both sides argue."
+          },
+          "story": {
+            "en": [
+              "Imagine a school registering kids for a trip. Arizona wants voters to prove they are American citizens with official papers before they can sign up to vote, not just promise it on a form.",
+              "Arizona also wants to clean its voter list close to election day, taking off names of people it thinks moved away or are not eligible anymore. Groups that fight for voting rights say this is risky. They worry real, eligible voters could get removed by mistake, especially if the cleanup happens right before people are about to vote.",
+              "People who support Arizona's rules say they are just trying to stop people who are not citizens from voting, even though that is already very rare. They call it a safety check, like checking tickets before letting people onto a ride.",
+              "The nine judges listened to lawyers from both sides this week, but they have not made a decision. Whatever they decide could change how every state in the country checks voters and manages voter lists before the next presidential election in 2028."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Voting is how grown-ups choose their leaders and decide big rules for everyone, including kids. If it gets harder to register or easier to accidentally get removed from the list, some people who are allowed to vote might not get the chance. This case could change those rules for the whole country, not just Arizona."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Supreme Court"
+              },
+              "def": {
+                "en": "The most powerful group of judges in the United States, whose decisions about laws apply to the whole country."
+              }
+            },
+            {
+              "term": {
+                "en": "Voter roll"
+              },
+              "def": {
+                "en": "The official list of everyone who is allowed to vote in an area, kind of like a class roster but for an entire state."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should everyone have to show special papers, like a passport, to prove they can vote?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, require proof"
+                  },
+                  "points": {
+                    "en": [
+                      "It makes sure only people who are allowed to vote actually vote.",
+                      "It could make people trust that elections are fair and accurate.",
+                      "Many important things, like getting a passport, already require proof of identity."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't require it"
+                  },
+                  "points": {
+                    "en": [
+                      "Not everyone has easy access to papers like birth certificates, so some eligible people could be left out.",
+                      "People who are not citizens voting is extremely rare, so the rule may fix a problem that barely exists.",
+                      "Extra paperwork could stop busy or poorer families from registering in time."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should states be allowed to remove names from the voter list close to an election?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, allow it"
+                  },
+                  "points": {
+                    "en": [
+                      "It keeps the list accurate by removing people who moved away or passed away.",
+                      "A clean list makes the election easier and faster to run.",
+                      "States say they need updated information before people show up to vote."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't allow it"
+                  },
+                  "points": {
+                    "en": [
+                      "Doing it right before an election leaves little time to fix mistakes.",
+                      "Eligible voters could be removed by accident and not find out until it's too late.",
+                      "It could unfairly affect certain groups of people more than others."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Supreme Court Hears Arizona Case That Could Rewrite Voting Rules Nationwide"
+          },
+          "hook": {
+            "en": "On Tuesday, the US Supreme Court heard arguments over two Arizona laws that would require voters to prove their citizenship with documents like a passport or birth certificate, and would let the state remove names from voter rolls in the final weeks before a federal election. The justices haven't ruled yet — they only listened to arguments from both sides — but the case could change how every state in the country checks who's eligible to vote, starting as early as the 2028 presidential election."
+          },
+          "story": {
+            "en": [
+              "Right now, when you register to vote in most US states, you sign a form swearing under penalty of perjury that you're a citizen. You don't have to show a passport or birth certificate. Arizona wants to change that, requiring documentary proof of citizenship before your name goes on the rolls — the official list of everyone registered to vote in a given area. The state also wants the power to purge, or remove, names from those rolls in the weeks immediately before a federal election, if officials suspect someone shouldn't be on the list.",
+              "Civil rights groups and voting-rights organizations are fighting both rules in court. Their argument isn't that citizenship requirements are wrong in principle — only citizens are supposed to vote in federal elections already — but that these particular methods are clumsy and will catch innocent people in their net. Someone who's lived in the US their whole life but doesn't have quick access to a birth certificate could get turned away. Someone purged from the rolls two weeks before an election might not find out until they show up to vote and get told their name isn't there, with no time left to fix the paperwork.",
+              "Arizona and its supporters argue the opposite: that proof of citizenship and late purges are basic safeguards, not obstacles. They point out that even a small number of noncitizens voting undermines public confidence in elections, and that states have both the right and the responsibility to keep their rolls accurate. Research by independent election experts has generally found that noncitizen voting is extremely rare in the US — but how rare, and how much that should matter, is exactly the kind of thing the two sides disagree about.",
+              "This case matters far beyond Arizona because the Supreme Court's reasoning, whichever way it goes, will apply as precedent to every other state. If the justices rule Arizona's approach is constitutional, expect a wave of similar laws in other states controlled by lawmakers who want them — potentially reshaping how tens of millions of Americans register and stay registered to vote. If the Court strikes the laws down, that forecloses this particular approach nationwide, at least for now.",
+              "It's worth being clear about what actually happened this week: the Court heard oral arguments, meaning lawyers for each side made their case and justices asked questions, sometimes revealing skepticism or sympathy toward one argument or another. No decision has been made. Rulings in cases like this often take months, meaning this one could land anywhere from this spring to next year — timing that itself matters, since states need lead time to change their election procedures before 2028."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you'll be eligible to vote by 2028, the rules this case decides could determine exactly what you need to bring to register and whether you could be removed from the rolls without much warning. It's also a clear example of how a single court case, with no dramatic headlines of its own, can quietly reshape something as basic as how democracy runs."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "voter rolls"
+              },
+              "def": {
+                "en": "The official list a state keeps of everyone registered to vote in its elections."
+              }
+            },
+            {
+              "term": {
+                "en": "proof of citizenship"
+              },
+              "def": {
+                "en": "Physical documents, like a passport or birth certificate, used to confirm someone is legally a citizen, as opposed to just stating it on a form."
+              }
+            },
+            {
+              "term": {
+                "en": "oral arguments"
+              },
+              "def": {
+                "en": "The part of a Supreme Court case where lawyers speak directly to the justices and answer their questions, before any ruling is made."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should states be allowed to require documentary proof of citizenship to register to vote?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, require it"
+                  },
+                  "points": {
+                    "en": [
+                      "Elections depend on public trust, and visible safeguards help maintain that trust even if fraud is rare.",
+                      "States already require ID for many everyday tasks, like boarding a plane or opening a bank account, so a parallel standard for voting isn't an unreasonable burden.",
+                      "Preventing a problem before it happens is cheaper and simpler than untangling disputed election results after the fact."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't require it"
+                  },
+                  "points": {
+                    "en": [
+                      "Independent research consistently shows noncitizen voting is extremely rare, meaning the rule solves a problem that barely exists while creating new, real ones.",
+                      "Not everyone has easy access to a birth certificate or passport, particularly poorer, elderly, or rural citizens, so the rule risks blocking eligible voters.",
+                      "The existing penalty-of-perjury system already makes false claims of citizenship a serious crime, which is itself a deterrent."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should states be allowed to purge voter rolls in the final weeks before a federal election?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, allow late purges"
+                  },
+                  "points": {
+                    "en": [
+                      "Rolls can genuinely go stale — people move, die, or become ineligible — and catching errors right before an election is better than not catching them at all.",
+                      "States have limited staff and resources, and restricting purges to earlier in the year could mean errors that surface late simply never get fixed.",
+                      "Allowing corrections up until the last reasonable moment keeps the system responsive rather than frozen months in advance."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, restrict late purges"
+                  },
+                  "points": {
+                    "en": [
+                      "Removing someone close to an election leaves little or no time to challenge a mistake before voting happens.",
+                      "Rushed, high-volume purges are more likely to contain errors than ones done carefully, earlier, with time to double-check.",
+                      "The people most likely to be wrongly purged — those who've moved recently or have common names — are often already underrepresented voters, compounding existing inequalities."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
