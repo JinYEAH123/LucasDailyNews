@@ -1,0 +1,791 @@
+{
+  "date": "2026-12-10",
+  "window": {
+    "start": "2026-12-09T12:00:00-07:00",
+    "end": "2026-12-10T12:00:00-07:00",
+    "label": {
+      "en": "News from Wednesday 12:00 PM to Thursday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-10T12:10:06-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "House passes bill to fund government into March, Senate action unclear",
+        "publisher": "The Washington Post",
+        "url": "https://www.washingtonpost.com/business/2026/12/09/house-senate-government-shutdown-deadline-funding/42b396b8-f3f6-11f1-86fa-1c77a3d526b5_story.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "US House passes stopgap funding bill as government shutdown looms"
+          },
+          "summary": {
+            "en": "This recaps the House vote and explains the broader shutdown threat hanging over Friday's deadline, including the bipartisan margin by which the bill passed.\n"
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-house-passes-stopgap-funding-bill-as-government-shutdown-looms"
+        },
+        {
+          "title": {
+            "en": "House passes shutdown stopgap, Senate path uncertain"
+          },
+          "summary": {
+            "en": "A wire report giving financial-market context on how investors and federal agencies are reacting to the funding uncertainty.\n"
+          },
+          "publisher": "Bloomberg via Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/house-passes-shutdown-stopgap-while-183850873.html"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Democrats block shutdown deal in Senate"
+          },
+          "summary": {
+            "en": "Explains why Senate Democrats objected to the broader package Thune tried to advance, and what happens next if no deal is reached by Friday.\n"
+          },
+          "publisher": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6269300-democrats-block-shutdown-deal/"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Congress Rushes to Stop the Government From Running Out of Money"
+          },
+          "hook": {
+            "en": "The United States government needs Congress to approve money so it can keep paying workers and running offices. On Wednesday, one part of Congress, the House of Representatives, voted to give the government just enough money to keep going until March. But the other part, the Senate, got stuck arguing, and nobody knows yet if the government will have enough money by Friday."
+          },
+          "story": {
+            "en": [
+              "Imagine your school needed permission slips signed every few months just to stay open. That is a bit like what happens with the U.S. government. It needs Congress to approve money regularly, or workers cannot get paid and offices have to close.",
+              "On Wednesday, the House of Representatives voted 344 to 74 to approve a short-term funding bill. That is a huge, lopsided vote — almost five times as many yes votes as no votes. The bill gives the government money to keep running through March.",
+              "But there is a disagreement. The United States has been spending money on a war involving Iran, and many lawmakers called Democrats wanted this bill to limit how much could be spent on that war without Congress approving it first. That limit was left out, and the fight is not over.",
+              "Meanwhile, the Senate — the other half of Congress — was supposed to vote on its own bigger bundle of bills, covering things like military spending and farm programs. A senator named John Thune, who leads the Senate, postponed that vote after other senators objected. Now it is unclear if the Senate will act before Friday, when the government's current money runs out."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If Congress cannot agree in time, many government workers — like park rangers, scientists, and even some soldiers — might not get paid on schedule, even though they still have to go to work. This kind of standoff has happened before, and it shows how even when most lawmakers agree on something, one disagreement can hold everything up."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "government shutdown"
+              },
+              "def": {
+                "en": "A government shutdown happens when Congress has not approved enough money, so many government offices and workers have to pause until it's fixed."
+              }
+            },
+            {
+              "term": {
+                "en": "stopgap bill"
+              },
+              "def": {
+                "en": "A stopgap bill is a temporary law that gives the government just enough money to keep running for a short while, so lawmakers can keep arguing about a longer-term plan."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should lawmakers have kept arguing about the war funding limit before passing the bill, even if it risked a shutdown?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Pass it now, argue later"
+                  },
+                  "points": {
+                    "en": [
+                      "If the government shuts down, workers don't get paid even though they still show up to their jobs.",
+                      "Important services, like national parks and food safety checks, can stop working during a shutdown.",
+                      "You can always pass a smaller fix now and keep negotiating the bigger disagreement afterward."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Hold out for the limit"
+                  },
+                  "points": {
+                    "en": [
+                      "If lawmakers always give in to avoid a shutdown, they may never get the changes they think are important.",
+                      "Spending huge amounts of money on a war without any limits might lead to decisions nobody gets to vote on later.",
+                      "Sometimes a short pause is worth it if it means fixing a bigger problem for a long time."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair that millions of workers' paychecks depend on whether politicians in Washington can agree with each other?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's not fair to the workers"
+                  },
+                  "points": {
+                    "en": [
+                      "Workers did their jobs and shouldn't be punished for an argument they have nothing to do with.",
+                      "Not knowing if you'll be paid on time can make it hard to pay for rent, food, or school supplies.",
+                      "The disagreement is about war spending, something most everyday workers don't even get to vote on directly."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's how the system holds leaders accountable"
+                  },
+                  "points": {
+                    "en": [
+                      "Requiring regular approval means leaders can't just spend money forever without checking in with the public's representatives.",
+                      "If there were no deadlines, disagreements like the war funding limit might never get debated at all.",
+                      "Workers have been paid back after past shutdowns, so the risk, while stressful, isn't the same as losing the money forever."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "House Votes to Keep Government Open, But a Bigger Fight Over War Funding Is Still Unsettled"
+          },
+          "hook": {
+            "en": "With a shutdown deadline looming this Friday, the House of Representatives voted 344 to 74 to keep most of the federal government funded into March. But the bill skips a question many Democrats wanted answered — whether money for the ongoing conflict with Iran should come with limits Congress controls — and the Senate hasn't even agreed on its own, larger funding package yet."
+          },
+          "story": {
+            "en": [
+              "Every year, Congress has to pass bills that keep the federal government paying its bills — everything from soldiers' salaries to national park rangers to the people who process Social Security checks. When lawmakers can't agree on a full-year budget in time, they often pass a 'stopgap' bill instead: a temporary patch that keeps money flowing at current levels for a few more months while the real argument continues behind the scenes. That's what the House just did, extending most government funding into March.",
+              "The vote itself wasn't close — 344 to 74, with support from both parties — which tells you the House agrees on keeping lights on almost everyone wants that. The disagreement is over something the bill left out entirely: a limit on how much money can go toward the ongoing U.S. military involvement tied to Iran. Many Democrats wanted language in the bill that would force the administration to come back to Congress for approval before spending more on that conflict, rather than letting funding continue on autopilot. The House bill doesn't include that, and Democrats who wanted it haven't gotten it — they just haven't blocked the stopgap over it, at least not yet.",
+              "Over in the Senate, things are messier. The Senate had been trying to pass its own, bigger package combining the annual defense policy bill known as the NDAA (which sets rules and funding levels for the military each year), a farm bill covering agricultural programs and food assistance, and separate Pentagon funding. Majority Leader John Thune postponed a procedural vote — essentially a vote to formally start debate and move the bill forward — after Democrats objected to parts of it. That vote hasn't happened, and it's not clear when it will.",
+              "This leaves a strange situation two days before the deadline: the House has acted, but the Senate hasn't decided whether to simply pass what the House sent over, push its own larger bill instead, or do neither. If neither chamber manages to get a bill to the president's desk by Friday, parts of the government run out of legal authority to spend money, which is what triggers a shutdown — federal employees get furloughed or work without pay, and some government services stop or slow down.",
+              "The underlying dispute isn't really about dollar amounts. It's about control: whether Congress, which the Constitution gives the power to declare war and approve all federal spending, should use its funding power to put a leash on an ongoing military conflict, or whether doing that risks turning unrelated government funding into a hostage in a fight over war policy. That question hasn't been resolved by anything that's happened so far — it's just been set aside, again, in favor of buying more time."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you know anyone whose paycheck comes from the federal government — a relative in the military, a park ranger, an air traffic controller, someone at a federal agency — a shutdown isn't abstract; it can mean missed or delayed pay and disrupted work. The deeper fight, over whether Congress gets a real say before money keeps flowing to a war, is also about something that outlasts this week's deadline: who actually controls decisions about war once it's underway."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "stopgap bill"
+              },
+              "def": {
+                "en": "A temporary funding law that keeps the government running for a limited time while lawmakers keep negotiating a longer-term deal."
+              }
+            },
+            {
+              "term": {
+                "en": "government shutdown"
+              },
+              "def": {
+                "en": "What happens when Congress fails to pass funding in time, forcing many federal agencies to stop normal operations and furlough workers."
+              }
+            },
+            {
+              "term": {
+                "en": "NDAA (National Defense Authorization Act)"
+              },
+              "def": {
+                "en": "The annual bill that sets policy and funding levels for the U.S. military, separate from the regular spending bills that actually release the money."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should Congress attach limits on war funding to must-pass spending bills, or keep war policy decisions separate from routine government funding?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Attach the limits"
+                  },
+                  "points": {
+                    "en": [
+                      "Funding is one of the few real levers Congress has to check how a war is conducted once it has started.",
+                      "Keeping war funding separate from spending bills lets a conflict continue indefinitely without Congress ever having to vote on it directly.",
+                      "The Constitution splits war powers between Congress and the president specifically so neither can act with a free hand."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Keep them separate"
+                  },
+                  "points": {
+                    "en": [
+                      "Tying unrelated war policy to routine funding risks shutting down the whole government over one disputed issue.",
+                      "A decision about an active conflict deserves its own focused debate and vote, not a rider buried in a funding bill.",
+                      "Using government paychecks and services as leverage over war policy punishes people who have nothing to do with the dispute."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it better to pass a short-term stopgap to avoid a shutdown, or hold out for a fuller deal even if that risks one?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Pass the stopgap"
+                  },
+                  "points": {
+                    "en": [
+                      "Avoiding a shutdown protects millions of federal workers and the public from disrupted pay and services right away.",
+                      "A short-term bill buys time to negotiate harder disputes without a hard deadline forcing rushed, worse decisions.",
+                      "Keeping the government functioning is a baseline responsibility that shouldn't depend on resolving every disagreement first."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Hold out for more"
+                  },
+                  "points": {
+                    "en": [
+                      "Repeatedly passing stopgaps lets Congress avoid ever actually resolving disputes like the war-funding limits.",
+                      "A shutdown, while painful, creates real pressure that can force a resolution instead of endless postponement.",
+                      "Accepting a bill without the limits one side wanted hands leverage to whichever side didn't have to compromise."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "Nscale pauses construction of a major data center for Anthropic",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Stock market today: live updates"
+          },
+          "summary": {
+            "en": "Live market coverage tracing how the Nscale news spread into a trillion-dollar-plus selloff across the Dow, S&P 500, and Nasdaq the same day.\n"
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps"
+          },
+          "summary": {
+            "en": "Breaks down which companies lost the most value and why Anthropic itself, despite the crisis at its data-center partner, saw its own valuation rise.\n"
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-1-trillion-off-wall-street-as-nvidia-slides-and-anthropic-jumps-175229173.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Giant AI Computer Farm Runs Out of Cash — And Stock Markets Shake"
+          },
+          "hook": {
+            "en": "A company called Nscale was building a massive computer center in West Virginia to power an AI company called Anthropic. The project costs $45 billion — that's like spending $45,000 for every single kid in a big school district. Nscale suddenly ran out of money to keep building, and the bad news helped send stock markets tumbling, wiping out more than a trillion dollars in value in a single day."
+          },
+          "story": {
+            "en": [
+              "Nscale builds giant buildings full of powerful computers. These buildings, called data centers, help run artificial intelligence, or AI — computer programs that can write, draw, or answer questions like a person.",
+              "Nscale's West Virginia project is enormous. It costs $45 billion, which is enough money to buy over 400,000 brand-new cars. But Nscale ran into serious money trouble. It missed an important backup loan deal with the chip company Nvidia, delayed its plan to sell shares to the public, left bills unpaid, and cancelled a $1.65 billion deal to buy another company.",
+              "When investors heard this news, they got worried. They sold huge amounts of stock all at once. The Dow Jones, a group of 30 big American companies, dropped by 1,447 points in one day — about 2.9% of its total value gone. The S&P 500 and Nasdaq, two other big stock groups, also fell sharply, and shares of the chip maker Nvidia dropped close to their lowest price in over a year.",
+              "People who study money think this is important. For months, companies have poured enormous amounts of cash into building AI computer centers, betting it would pay off. Nscale's cash crunch is the first clear sign that some of that money might be running dry — not just that investors are nervous, but that real financial trouble may be starting."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Lots of families have savings tucked into the stock market without even thinking about it — through a parent's retirement account or a college fund. When stock prices fall by a trillion dollars in a day, that can shrink the value of those savings, even for people who have never heard of Nscale or AI data centers. It also matters because AI is being built into games, homework helpers, and apps many kids already use, so whether these companies succeed or struggle affects the technology showing up in their lives next."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "data center"
+              },
+              "def": {
+                "en": "A giant building packed with powerful computers that run programs like AI, instead of regular offices or houses."
+              }
+            },
+            {
+              "term": {
+                "en": "stock market"
+              },
+              "def": {
+                "en": "A place where people buy and sell tiny pieces of companies, called shares, and prices go up or down depending on how much people want them."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If a big AI company runs out of money, should the government step in and help it?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, help it"
+                  },
+                  "points": {
+                    "en": [
+                      "AI might be so important for the future that losing a major builder could hurt everyone later.",
+                      "If a huge company like this fails, thousands of workers could lose their jobs right away.",
+                      "If the government doesn't help, companies in other countries might race ahead and build AI faster."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let it struggle on its own"
+                  },
+                  "points": {
+                    "en": [
+                      "Companies should succeed or fail based on their own choices, not get rescued every time.",
+                      "Money used to help a struggling company could instead go toward schools, roads, or hospitals that everyone needs.",
+                      "Bailing companies out might teach them it's fine to take reckless risks, since help will always come."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it smart to pour enormous amounts of money very quickly into something new and risky, like AI data centers?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, big fast bets are worth it"
+                  },
+                  "points": {
+                    "en": [
+                      "Huge early investments can lead to breakthroughs that change everything, from medicine to how we talk to computers.",
+                      "Moving slowly might mean missing the chance to lead in a brand-new kind of technology.",
+                      "Many important inventions in history only happened because someone was willing to risk a lot of money first."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's too risky to rush"
+                  },
+                  "points": {
+                    "en": [
+                      "Moving too fast can lead to exactly the kind of cash crunch Nscale just had.",
+                      "When markets lose a trillion dollars in a day, it doesn't just hurt one company — it touches everyone with savings.",
+                      "Building more slowly and carefully could avoid sudden crashes and job losses down the road."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "A Company Building Giant AI Data Centers Ran Out of Cash — and Wall Street Panicked"
+          },
+          "hook": {
+            "en": "Nscale, a company racing to build a $45 billion network of data centers in West Virginia for the AI firm Anthropic, suddenly paused construction after running short on money. Within days, the news helped trigger a stock market selloff that wiped out more than $1 trillion in value across major US companies. It was the clearest sign yet that the astronomical cost of building AI's physical infrastructure might be harder to finance than investors assumed."
+          },
+          "story": {
+            "en": [
+              "Nscale is what's called a 'neocloud' — a newer company that builds and rents out massive computing facilities packed with specialized chips, specifically to train and run AI systems like the ones made by Anthropic (a major AI lab that competes with OpenAI). Its West Virginia project was meant to be one of the largest facilities of its kind: $45 billion worth of buildings, cooling systems, and chips, all to give Anthropic the raw computing power its AI models need.",
+              "Then the money problems surfaced all at once. Nscale missed a planned deal with Nvidia, the chip company that makes most of the processors AI data centers run on, in which Nvidia would have acted as a financial backstop — essentially a guarantee that helped Nscale borrow money more easily. Nscale also delayed its IPO (initial public offering, the process of selling shares to the public for the first time to raise cash), left some suppliers unpaid, and abandoned a $1.65 billion acquisition it had been planning. Taken together, these were not small hiccups; they were signs that the company couldn't get its hands on money fast enough to keep building at the pace it had promised.",
+              "The stock market reacted immediately and hard. The Dow Jones Industrial Average, which tracks 30 major US companies, dropped about 1,447 points — a 2.9% fall in a single day. The S&P 500, a broader index covering 500 large companies, fell 2.7%, erasing over $1 trillion in combined market value. The Nasdaq, home to most big tech stocks, dropped 2.8%, and shares in Nvidia itself — despite being central to the entire AI boom — fell close to their lowest point of the year.",
+              "Analysts have spent the past two years debating whether the money pouring into AI infrastructure is justified by future profits, or whether it's a bubble inflated by hype. Nscale's trouble matters because it isn't just investors getting nervous about stock prices — it's a real company, building a real facility, that appears to have hit an actual wall in finding the cash to pay for it. That distinction matters: nervousness can pass, but a genuine financing problem suggests the economics of building AI infrastructure at this scale may not work as smoothly as the industry has promised.",
+              "The uncomfortable question now hanging over the AI industry is whether Nscale is an outlier or a preview. Dozens of companies are racing to build similar data centers, often borrowing huge sums against the bet that AI demand will keep growing fast enough to pay it all back. If one of the bigger, better-connected players can run into a cash crunch this severe, investors are right to ask how many others are closer to the edge than their public statements suggest."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you have a pension, a parent with a 401(k), or savings tied up in an index fund, this selloff likely touched money connected to your family without anyone doing anything differently — that's how deeply AI companies are now woven into the stock market. It's also a preview of a bigger question: enormous amounts of real-world investment, electricity, and construction are being bet on AI continuing to grow as fast as its most optimistic backers predict, and this is what it looks like when that bet wobbles, even briefly."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Neocloud"
+              },
+              "def": {
+                "en": "A newer type of company that builds huge computing facilities specifically to rent out AI processing power, rather than general cloud services."
+              }
+            },
+            {
+              "term": {
+                "en": "IPO (Initial Public Offering)"
+              },
+              "def": {
+                "en": "The first time a company sells shares of itself to the public, turning it into a publicly traded company and raising money in the process."
+              }
+            },
+            {
+              "term": {
+                "en": "Credit backstop"
+              },
+              "def": {
+                "en": "A guarantee from another company or institution that makes it easier and cheaper for a company to borrow money, because lenders know there's extra security behind the loan."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is the massive spending on AI data centers mostly a bubble that's due to burst, or a necessary investment in infrastructure the future will depend on?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's a bubble"
+                  },
+                  "points": {
+                    "en": [
+                      "Companies are borrowing and building far faster than there's proven demand or profit to justify it, which is the classic pattern of a speculative bubble.",
+                      "A single company like Nscale hitting a cash crunch this severe suggests the financing behind the whole boom is shakier than public confidence implies.",
+                      "History is full of infrastructure booms — railroads, fiber-optic cables, cryptocurrency mining — where huge sums were spent ahead of real demand and investors lost badly."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's necessary investment"
+                  },
+                  "points": {
+                    "en": [
+                      "Every major technology shift, from electricity grids to the internet, required enormous upfront building before the full payoff arrived, and this is no different.",
+                      "Anthropic and similar companies have genuine, growing demand for computing power that existing facilities simply can't meet.",
+                      "One company's cash-flow trouble is a normal business hiccup in a fast-growing industry, not proof the entire sector is built on nothing."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a company building infrastructure seen as critical to a whole industry runs into serious financial trouble, should anyone else — government, chip suppliers, big investors — step in to help, or should it be left to fail or recover on its own?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Step in to help"
+                  },
+                  "points": {
+                    "en": [
+                      "If AI infrastructure really is as important to the economy and national competitiveness as companies claim, letting a key builder collapse could set back the whole industry and the jobs tied to it.",
+                      "Chip makers like Nvidia already have a deep interest in these projects succeeding, so coordinated support simply reflects how interconnected the industry already is.",
+                      "Sudden failures can cause unpaid workers, abandoned construction sites, and wasted resources that hurt real communities, like the one in West Virginia hosting this project."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Let the market sort it out"
+                  },
+                  "points": {
+                    "en": [
+                      "If a company can't manage its own financing for a $45 billion project, propping it up just rewards poor planning and risky borrowing.",
+                      "Bailing out private companies sets a precedent that private profits are kept private while losses get shared or subsidized by others.",
+                      "Markets correct themselves by letting weaker companies fail, which is how resources end up going to better-managed competitors instead."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "Kevin Warsh, Fed reserve chair, on the rate hike and the Trump email",
+        "publisher": "Fortune",
+        "url": "https://fortune.com/2026/12/09/kevin-warsh-fed-reserve-chair-rate-hike-trump-email-natalie-harp/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Federal Reserve raises interest rates, defying Trump pressure"
+          },
+          "summary": {
+            "en": "Explains the underlying rate decision and the president's public campaign for a cut that the Fed's hike directly rebuffed.\n"
+          },
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/09/inflation-federal-reserve-rates-trump/accd74f2-f391-11f1-86fa-1c77a3d526b5_story.html"
+        },
+        {
+          "title": {
+            "en": "US Federal Reserve raises interest rates in final meeting of the year"
+          },
+          "summary": {
+            "en": "Gives the numbers behind the hike and the Fed's signal of further increases in 2027, useful context for the email controversy.\n"
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Someone at the White House Sent Secret Emails About Money Decisions"
+          },
+          "hook": {
+            "en": "A group called the Federal Reserve decides how expensive it is to borrow money in America. They just raised that cost a little bit, even though President Trump wanted them to lower it. Now people have found out that someone who works for the President sent emails trying to push Fed officials to cut it anyway."
+          },
+          "story": {
+            "en": [
+              "The Federal Reserve is a group of people whose job is to look after the U.S. economy. One big job they have is setting something called an interest rate. Think of it like a fee you pay when you borrow money, say to buy a car or a house.",
+              "A few days ago, the Fed raised that fee a little bit, from about 4% to just over 4%. That might sound small, but it affects almost everyone who borrows money. They did this because prices for things like food and toys have been going up too fast, and raising the rate helps slow that down.",
+              "President Trump wanted the opposite. He has said publicly that he wants the rate lowered. Now it turns out someone who works for him, a White House aide named Natalie Harp, sent emails to Fed officials trying to push them toward a cut.",
+              "The head of the Fed, a man named Kevin Warsh, says he never got one of these emails himself. But people are asking whether other Fed officials did, and whether that was allowed. By law, the Fed is supposed to make these decisions on its own, without the President telling it what to do."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Interest rates change how much it costs when your family borrows money for things like a house or a car, and they even affect how fast prices rise at the grocery store. The Fed is supposed to make these decisions without a president pushing from behind the scenes, kind of like a referee who isn't supposed to take sides in a game."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "interest rate"
+              },
+              "def": {
+                "en": "The extra amount you have to pay back when you borrow money, like a fee for borrowing."
+              }
+            },
+            {
+              "term": {
+                "en": "independent"
+              },
+              "def": {
+                "en": "Able to make your own decisions without someone else telling you what to do."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it okay for a president to try to convince the people who set interest rates, even through emails like this?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's okay"
+                  },
+                  "points": {
+                    "en": [
+                      "A president is elected by everyone, so they should be allowed to share strong opinions about the economy.",
+                      "Sending an email isn't the same as forcing someone to do something; the Fed officials can still say no.",
+                      "Presidents talk to lots of government groups, so talking to the Fed isn't necessarily different or wrong."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not okay"
+                  },
+                  "points": {
+                    "en": [
+                      "The law says the Fed should decide on its own, without pressure from the president's team.",
+                      "If people think the Fed is being pushed around, they might stop trusting its decisions.",
+                      "Sending private emails to individual officials, instead of saying things in public, feels like trying to sneak around the rules."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should Kevin Warsh have to find out and tell everyone exactly who got these emails?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, he should dig deeper"
+                  },
+                  "points": {
+                    "en": [
+                      "People deserve to know if their money decisions were influenced in secret.",
+                      "If other officials did get pressured, the public has a right to know which ones.",
+                      "Finding the truth could help stop this kind of thing from happening again."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not necessary"
+                  },
+                  "points": {
+                    "en": [
+                      "The Fed already voted together and made its decision, so the emails didn't change the outcome.",
+                      "Chasing down every email could distract the Fed from its real job of managing the economy.",
+                      "People are allowed to send opinions; what matters most is that officials didn't act on unfair pressure."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Trump's White House Pressured the Fed by Email — Right After It Raised Rates Anyway"
+          },
+          "hook": {
+            "en": "The Federal Reserve, the US central bank that sets a key interest rate affecting loans and mortgages across the economy, raised that rate again this month — its second increase of 2026 — despite President Trump publicly demanding cuts. Days later, it emerged that a White House aide had sent emails to individual Fed officials urging them toward a rate cut, a move that sits uneasily with the Fed's legal independence from the president on monetary policy. Fed Chair Kevin Warsh says he personally never got one of these emails. It's still unclear whether other officials did."
+          },
+          "story": {
+            "en": [
+              "The Federal Reserve just raised its benchmark interest rate a quarter of a percentage point, to a target range of 4% to 4.25%. That's the rate that ripples outward into what banks charge you for a car loan, a mortgage, or a credit card balance. The Fed's job, by law, is to keep prices stable and unemployment low — and when inflation (prices rising faster than normal) is a worry, raising rates is the standard tool, because it makes borrowing and spending more expensive, which cools the economy down.",
+              "President Trump has been publicly and loudly demanding the opposite: lower rates, which would make borrowing cheaper and could juice economic growth in the short term, something presidents generally like happening on their watch. The Fed's own officials voted unanimously for the hike anyway, and signaled they expect to raise rates two or three more times over the coming year to keep fighting inflation. That's a direct, public rebuff of what the president has been asking for.",
+              "Then came the more unusual part of the story. Reporting surfaced that a White House aide, Natalie Harp, had sent emails directly to individual Fed officials — not through any normal diplomatic or legislative channel, but straight to the people who vote on interest rates — pressuring them toward a rate cut. Fed Chair Kevin Warsh, whom Trump himself appointed, said publicly that he did not personally receive one of these emails. That statement is notable mostly for what it leaves open: it says nothing about whether other officials on the Fed's rate-setting committee got one.",
+              "This matters because the Fed is designed, on purpose, to be insulated from exactly this kind of pressure. The idea, which goes back decades and is shared across most major economies, is that politicians facing re-election have an incentive to want cheap money right now, even if it causes painful inflation later — after they're out of office. Central bank independence is meant to take that temptation out of the equation by giving monetary policy to officials who don't answer to voters on a two- or four-year clock. An email campaign aimed at individual officials, rather than public argument aimed at everyone, tests that wall in a more direct way than a president's tweets or speeches do.",
+              "The facts here are genuinely disputed. The White House has not confirmed what was sent, to whom, or how many officials received something similar to what Warsh says he didn't get. Without that confirmation, it's hard to know whether this was an isolated, perhaps overzealous effort by one aide, or part of something more organized. What's not in dispute is that the Fed, under a chair Trump chose, raised rates over his explicit objection and said it plans to keep doing so — which is itself a kind of answer to the pressure, email or no email."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The interest rate the Fed sets eventually shows up in your family's car payments, credit card interest, and any loan for college — so who actually controls that rate, and how freely, affects your wallet long after this particular news cycle ends. It's also a live test of whether an institution built to resist political pressure can actually hold that line when the pressure comes from the president who appointed its leader."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Federal Reserve (the Fed)"
+              },
+              "def": {
+                "en": "The United States' central bank, which sets a key interest rate that influences borrowing costs across the whole economy."
+              }
+            },
+            {
+              "term": {
+                "en": "Benchmark interest rate"
+              },
+              "def": {
+                "en": "The specific rate the Fed controls directly, which banks then use as a baseline for what they charge on loans, mortgages, and credit cards."
+              }
+            },
+            {
+              "term": {
+                "en": "Central bank independence"
+              },
+              "def": {
+                "en": "The principle that a country's central bank should set monetary policy without being directly controlled by elected politicians, so it can make unpopular but necessary decisions."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a president be allowed to publicly pressure the Fed to cut interest rates, even though he can't actually order it to?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, public pressure is fair game"
+                  },
+                  "points": {
+                    "en": [
+                      "An elected president answers to voters who feel the effects of interest rates directly, so he has a legitimate stake in saying what he thinks.",
+                      "Public pressure is just speech — the Fed's officials still cast their own votes, and nothing forces them to comply.",
+                      "Open, visible pressure lets voters and markets judge the president's arguments for themselves, unlike pressure applied in private."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, even public pressure undermines the system"
+                  },
+                  "points": {
+                    "en": [
+                      "Central bank independence exists specifically to stop elected officials from forcing short-term relief at the cost of long-term inflation.",
+                      "Presidential pressure can quietly intimidate officials who may worry about reappointment, retaliation, or their own political future.",
+                      "If markets believe the Fed might bend to political demands, they may demand higher returns to compensate for that risk, raising borrowing costs anyway."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Does it matter whether the White House emails actually reached other Fed officials, or is the attempt itself the problem?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "The attempt itself is the problem"
+                  },
+                  "points": {
+                    "en": [
+                      "Trying to influence monetary policy through a direct, private channel violates the spirit of Fed independence regardless of whether it worked.",
+                      "Letting this pass without serious scrutiny normalizes future, possibly more aggressive, attempts by this or later administrations.",
+                      "The Fed's authority depends partly on the public believing it's insulated from politics — even an unsuccessful attempt chips away at that belief."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "What actually happened and who was affected is what matters"
+                  },
+                  "points": {
+                    "en": [
+                      "If no official was swayed and only one has confirmed he received nothing, this may be an isolated incident rather than a coordinated campaign.",
+                      "Officials and their staff communicate with the executive branch regularly; without evidence of coercion, this could be ordinary advocacy rather than a scandal.",
+                      "Reacting strongly to an unconfirmed story risks inflaming political tensions before the actual facts — who sent what, to whom — are even established."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
