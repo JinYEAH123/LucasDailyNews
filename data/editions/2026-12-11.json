@@ -1,0 +1,771 @@
+{
+  "date": "2026-12-11",
+  "window": {
+    "start": "2026-12-10T12:00:00-07:00",
+    "end": "2026-12-11T12:00:00-07:00",
+    "label": {
+      "en": "News from Thursday 12:00 PM to Friday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-11T12:16:31-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "GLOBAL",
+      "source": {
+        "title": "Israel's Gadi Eisenkot wins confidence vote, ousting Netanyahu as PM",
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Gadi Eisenkot ousts Netanyahu as Israeli prime minister"
+          },
+          "summary": {
+            "en": "A profile of the former military chief's path from army command to the premiership, explaining who he is and how his coalition came together. Useful for readers who want to know more about the man replacing a 19-year fixture of Israeli politics."
+          },
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "World reacts as Gadi Eisenkot prepares to lead Israel"
+          },
+          "summary": {
+            "en": "Rounds up international reaction to the change in Israeli leadership, including how neighboring governments and allies are responding. Helps readers see the wider consequences beyond Israel's borders."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/11/world-reacts-as-gadi-eisenkot-prepares-to-lead-israel"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Israel Gets a New Leader After 19 Years"
+          },
+          "hook": {
+            "en": "On Thursday, the people in charge of making Israel's laws held a big vote. They picked a new leader named Gadi Eisenkot, a former army chief, to become prime minister. This ended Benjamin Netanyahu's time as leader, which had lasted 19 years in total — probably longer than you've been alive, maybe even twice over."
+          },
+          "story": {
+            "en": [
+              "Israel's law-making group is called the Knesset. It has 120 members, like a very big class with 120 seats. On Thursday, 58 of them voted yes for the new government, and 50 voted no. That was enough to make it official.",
+              "The new prime minister, Gadi Eisenkot, used to be the top boss of Israel's army. Benjamin Netanyahu, who had been prime minister for 19 years longer than anyone else in Israel's history, now sits with the other lawmakers who are not in charge. He is still going through court cases where judges are deciding if he broke rules while in power.",
+              "The President of the United States, Donald Trump, called Eisenkot on the phone. Trump told reporters he thinks the new leader will 'do a great job' and called him 'excellent.'",
+              "Many countries, including the United States, watch closely who leads Israel. This is because Israel is deeply involved in talks to stop fighting in a place called Gaza, and a new leader could change how those talks go."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When a country changes its leader after a very long time, it can change how that country acts toward the rest of the world — including countries far from where you live. Just like a new coach can change how a sports team plays, a new prime minister can change decisions that affect peace and safety for millions of people."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Parliament"
+              },
+              "def": {
+                "en": "A group of people that citizens choose to make laws and decide who leads the country."
+              }
+            },
+            {
+              "term": {
+                "en": "Coalition"
+              },
+              "def": {
+                "en": "When several smaller groups team up together so they have enough votes to run the government."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it better for a country to keep the same leader for a very long time, or to change leaders often?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Keep the same leader"
+                  },
+                  "points": {
+                    "en": [
+                      "A leader who has done the job a long time has learned a lot from experience.",
+                      "Changing leaders too often can make a country feel shaky, like a sports team that keeps switching coaches mid-season.",
+                      "If people keep choosing the same leader again and again, it shows many of them trust that person's choices."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Change leaders often"
+                  },
+                  "points": {
+                    "en": [
+                      "New leaders bring fresh ideas and can fix mistakes the old leader made.",
+                      "Giving others a turn means more people's ideas get a chance to be heard.",
+                      "If one person stays in charge for too long, it becomes harder for others to question their decisions."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should someone who is accused of breaking rules, but hasn't been proven guilty yet, be allowed to stay involved in leading a country?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, let them stay involved"
+                  },
+                  "points": {
+                    "en": [
+                      "Being accused of something is not the same as being proven guilty by a judge.",
+                      "People kept electing him anyway, which shows many still trusted him despite the accusations.",
+                      "Removing someone before a court decides anything could be unfair to that person."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, they should step back"
+                  },
+                  "points": {
+                    "en": [
+                      "Preparing for a big court case could distract a leader from doing their job well.",
+                      "It might feel unfair to other people if someone under serious suspicion keeps holding great power.",
+                      "The public might lose trust in their leader if they worry the leader isn't fully focused on the country."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "After 19 Years, Netanyahu Is Out: Israel's Parliament Installs a Former General as Prime Minister"
+          },
+          "hook": {
+            "en": "On Thursday, Israel's parliament voted 58 to 50 to confirm a new government led by Gadi Eisenkot, a 66-year-old former military chief, ending Benjamin Netanyahu's record run in power. Netanyahu, who led Israel for a total of 19 years across several terms — longer than anyone else in the country's history — now sits in opposition while his corruption trials continue. U.S. President Donald Trump called Eisenkot personally and told reporters he expects the new leader to 'do a great job.'"
+          },
+          "story": {
+            "en": [
+              "Israel doesn't elect its prime minister directly the way the U.S. elects its president. Voters choose a parliament — the Knesset, 120 seats — and then parties negotiate to form a 'coalition,' a group of parties that together control at least 61 seats and agree on who should lead them. For months, no bloc could assemble that majority. This week, Eisenkot announced he'd found enough partners, and Thursday's 58-50 vote made it official: he is now prime minister, and Netanyahu's government is dissolved.",
+              "Eisenkot isn't a career politician in the usual sense. Before entering parliament, he spent decades in the military and eventually became the IDF's chief of general staff — roughly the equivalent of America's top-ranking general — overseeing Israel's armed forces during a period that included conflicts in Gaza and Lebanon. That background is part of why his rise matters: a former top soldier taking the country's top political job, at a moment when the war in Gaza and its fragile ceasefire are the central issues in Israeli politics, sends its own signal about what kind of leadership voters and politicians think the moment demands.",
+              "Netanyahu's exit closes an unusually long chapter. His 19 years in office, spread across multiple terms since the 1990s, make him the longest-serving prime minister in Israeli history — longer than the country's founding leader, David Ben-Gurion. Throughout much of his most recent term, Netanyahu was also standing trial on charges of bribery, fraud, and breach of trust, accusations he has denied. Losing the premiership doesn't end those trials; he moves to the opposition benches as a sitting member of parliament, but the legal proceedings continue regardless of his job title.",
+              "Trump's phone call to Eisenkot, and his public praise of the new prime minister as 'excellent,' is itself a notable move. Israel depends heavily on U.S. military aid, diplomatic backing, and coordination on regional security, so how a new Israeli leader is received in Washington shapes what that leader can actually do in office. Trump's administration has also been directly involved in brokering and maintaining the Gaza ceasefire, which means Eisenkot's relationship with the White House will matter immediately, not just symbolically.",
+              "What happens next in Gaza is the biggest open question. Netanyahu's government oversaw the war and the ceasefire negotiations that followed it; Eisenkot now inherits that process, along with decisions about troop withdrawals, reconstruction, and whether the truce holds. His military background gives him direct experience with the decisions involved, but it doesn't tell outside observers which direction he'll push — toward a harder security posture or toward completing a more lasting peace deal, both of which have support inside Israel."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Israel's government directly shapes whether the Gaza ceasefire holds, which affects hostages, aid deliveries, and the risk of the war restarting — all things that ripple into U.S. foreign policy debates and global news your family already follows. A change at the top after 19 years, confirmed by a parliamentary vote rather than a public election, is also a case study in how democracies other than America's actually work."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Knesset"
+              },
+              "def": {
+                "en": "Israel's parliament, made up of 120 elected members who vote on laws and on who leads the government."
+              }
+            },
+            {
+              "term": {
+                "en": "Coalition government"
+              },
+              "def": {
+                "en": "A government formed when several political parties join together to reach a majority, since no single party controls enough seats on its own."
+              }
+            },
+            {
+              "term": {
+                "en": "Corruption trial"
+              },
+              "def": {
+                "en": "A criminal court case, here involving charges of bribery, fraud, and breach of trust, that continues regardless of whether the person on trial holds political office."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it right for a foreign leader like President Trump to publicly praise and call a newly confirmed prime minister of another country right away?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's normal diplomacy"
+                  },
+                  "points": {
+                    "en": [
+                      "Israel and the U.S. are close security partners, and quick contact helps keep cooperation on the ceasefire and other issues running smoothly.",
+                      "Public praise from a major ally can stabilize a new government's position both at home and internationally.",
+                      "Leaders calling each other after elections or confirmations is standard practice across many countries, not special treatment."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it oversteps"
+                  },
+                  "points": {
+                    "en": [
+                      "Publicly endorsing a specific leader so quickly can look like the U.S. is trying to influence Israeli domestic politics rather than just engaging with whoever is in charge.",
+                      "It may pressure the new prime minister to align with U.S. preferences before he's had time to set his own agenda.",
+                      "Other foreign leaders might reasonably expect similarly enthusiastic treatment, making silence from Washington look like disapproval."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it healthy for a prime minister to be replaced through a parliamentary coalition vote rather than through a new general election?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, that's how the system is supposed to work"
+                  },
+                  "points": {
+                    "en": [
+                      "Parliamentary democracies are built this way on purpose, so that governments can change without the cost and delay of a full national election.",
+                      "The Knesset itself was elected by voters, so a vote within it still reflects the public's choices, just indirectly.",
+                      "Forcing an election every time a coalition reshuffles would make governing far less stable and slower to respond to problems like an active ceasefire."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, voters deserve a direct say"
+                  },
+                  "points": {
+                    "en": [
+                      "A change this significant — ending a 19-year era — arguably deserves a fresh mandate from voters, not just a deal among politicians.",
+                      "Coalition negotiations happen behind closed doors, which can feel less transparent than campaigns and public votes.",
+                      "Citizens who voted for the previous government may feel their choice was overridden without ever getting a chance to respond at the ballot box."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "Stock market sell-off wipes out trillions as Nvidia sinks to November low",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/stock-market-sell-off-wipes-15-trillion-off-wall-street-as-nvidia-sinks-to-november-low-185226768.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Inflation report lands a day after Fed hikes rates"
+          },
+          "summary": {
+            "en": "Breaks down the November inflation numbers that spooked markets the day after the Fed's rate decision, with the specific price categories driving the increase. Explains the data behind the selloff in plain terms."
+          },
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Stock Prices Take a Big One-Day Tumble"
+          },
+          "hook": {
+            "en": "On Thursday, the price of many big American companies' stocks dropped hard, all in a single day. It happened right after a report said that everyday prices are still climbing fast, and right after the people who control U.S. interest rates had just raised them. Investors got nervous and started selling, and the value of hundreds of companies together dropped by close to $1.9 trillion in that one day."
+          },
+          "story": {
+            "en": [
+              "Think of a company like a giant pizza cut into a million tiny slices. When you buy a 'stock,' you're buying one slice of that company. If people believe the company is doing well, more people want slices, and the price per slice goes up. If people get worried, they sell their slices fast, and the price drops.",
+              "On Thursday, almost everyone wanted to sell. Nvidia, a company that makes computer chips used for artificial intelligence, lost about $175 billion in value in a single day — its lowest price in weeks. Apple, Alphabet (which owns Google), and Microsoft each lost more than $100 billion too. Out of the 500 big companies that make up one major stock measurement, fewer than 30 of them actually went up that day.",
+              "Why the panic? A government report said that inflation — the way prices for things like food, toys, and gas keep creeping upward — was still high in November. That came one day after the Federal Reserve, the group in charge of U.S. money and interest rates, had just raised interest rates again. Investors worried this combination meant the Fed might have to keep interest rates high for a long time, which makes borrowing money for houses, cars, and credit cards more expensive for families.",
+              "There's even a number that measures how scared investors are, called the VIX. It jumped by more than 5 points that day, its biggest single-day jump in weeks — a sign that a lot of people were feeling nervous all at once."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When interest rates stay high, it can cost your family more to borrow money for a house, a car, or even things bought on a credit card. It can also affect money set aside for the future, like a parent's retirement savings, since those often include stocks. Days like this are a reminder that the economy connects a report about grocery prices all the way to how much a house loan costs a family across the country."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Interest rate"
+              },
+              "def": {
+                "en": "The extra amount you have to pay back when you borrow money, usually shown as a percentage — higher rates mean borrowing costs more."
+              }
+            },
+            {
+              "term": {
+                "en": "Inflation"
+              },
+              "def": {
+                "en": "How much prices for everyday things, like food and toys, rise over time, so the same dollar buys less than it used to."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the Federal Reserve keep raising interest rates to fight rising prices, even though it makes borrowing more expensive for families?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, keep raising rates"
+                  },
+                  "points": {
+                    "en": [
+                      "If prices keep climbing without being stopped, everyday things become unaffordable for everyone over time.",
+                      "Raising rates slows down spending, which can cool off runaway prices faster.",
+                      "Acting firmly shows people the country is serious about controlling prices, which can build trust in the long run."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, stop raising rates"
+                  },
+                  "points": {
+                    "en": [
+                      "Higher rates mean families pay more for mortgages, car loans, and credit cards right now.",
+                      "Raising rates too much can slow the economy so much that people lose jobs.",
+                      "It can also cause stock prices to crash further, hurting people's savings and retirement money."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should everyday people with savings or retirement accounts in stocks be worried when the market drops this much in one day?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, they should worry"
+                  },
+                  "points": {
+                    "en": [
+                      "A lot of real money — including retirement savings — actually dropped in value that day.",
+                      "Big one-day drops can sometimes be an early sign of bigger economic trouble ahead.",
+                      "Not knowing what the Federal Reserve will do next adds more uncertainty for people's money."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, they shouldn't worry too much"
+                  },
+                  "points": {
+                    "en": [
+                      "Stock markets go up and down often, and historically they tend to recover over many years.",
+                      "One bad day doesn't erase years of growth for people who leave their money invested.",
+                      "People only actually lose money if they sell during the drop — those who wait it out don't lock in the loss."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Wall Street's Worst Day in Weeks Wipes Out Nearly $2 Trillion"
+          },
+          "hook": {
+            "en": "On Thursday, U.S. stock markets had their worst day in nearly a month. A government report showing that inflation hadn't cooled as much as hoped sent investors into a panic, and the S&P 500 index — which tracks 500 of America's biggest companies — lost close to $1.9 trillion in value in a single day. Tech giants took the hardest hits: Nvidia alone lost about $175 billion, while Apple, Alphabet and Microsoft each lost more than $100 billion."
+          },
+          "story": {
+            "en": [
+              "Here's the chain of events. On Wednesday, the Federal Reserve — the U.S. central bank, which controls interest rates for the whole economy — raised interest rates again, part of its ongoing effort to slow down rising prices. The next day, a new government report showed that inflation (the rate at which prices for everyday things like groceries, rent and gas are climbing) was still higher than investors had hoped. That one-two punch spooked the stock market badly.",
+              "When investors get spooked, they sell. On Thursday, fewer than 30 of the 500 companies in the S&P 500 actually rose in value — meaning almost every major American company lost ground at once. That's an unusually lopsided day; normally even bad days see some companies holding steady or gaining while others fall. The Cboe Volatility Index, a number that measures how nervous investors are feeling, jumped by its biggest single-day amount since late November, a sign that this wasn't just an ordinary dip but a genuine scare.",
+              "The size of the losses is what made this day stand out. Nvidia, the chipmaker that's become central to the artificial intelligence boom, closed at its lowest point in weeks after losing about $175 billion in value — roughly the size of a country's entire annual economic output, lost from one company in a single trading day. Apple, Google's parent company Alphabet, and Microsoft each lost over $100 billion too. These are some of the most valuable companies on Earth, and their stock often moves the whole market with it, since they make up such a large chunk of major indexes.",
+              "Why does stubborn inflation scare investors so much? Because it changes what the Fed is likely to do next. The Fed's main tool against inflation is raising interest rates, which makes borrowing money more expensive — for companies taking out loans to expand, and for ordinary people taking out mortgages, car loans or carrying credit card debt. Higher rates tend to slow the economy down on purpose, cooling inflation but also making growth harder and sometimes triggering layoffs. When inflation looks stuck, investors worry the Fed will keep rates high for longer than expected, squeezing company profits and household budgets alike.",
+              "It's worth noting where this $1.9 trillion figure comes from: it's one outlet's calculation of the day's losses, though the broader picture — that the Dow, S&P and Nasdaq all fell sharply — was confirmed independently elsewhere. Numbers like 'trillions lost' sound dramatic, but it mostly reflects how stock prices moved on paper that day; most investors didn't sell at the bottom, and markets can recover ground on other days, just as they can lose it."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If the Fed keeps interest rates high, it eventually touches more than Wall Street — mortgages, car loans, student loans and credit card interest all tend to track those rates, meaning big swings like this one are often an early signal of what borrowing will cost ordinary families next. It's also a reminder of how much modern portfolios, including retirement accounts many families hold, ride on a small number of giant tech companies."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Interest rate"
+              },
+              "def": {
+                "en": "The cost of borrowing money, set in part by the Federal Reserve, which affects everything from mortgages to credit cards."
+              }
+            },
+            {
+              "term": {
+                "en": "Inflation"
+              },
+              "def": {
+                "en": "The rate at which prices for everyday goods and services rise over time, shrinking what the same amount of money can buy."
+              }
+            },
+            {
+              "term": {
+                "en": "Volatility Index (VIX)"
+              },
+              "def": {
+                "en": "A number that tracks how much investors expect stock prices to swing up or down, often nicknamed the market's 'fear gauge.'"
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the Federal Reserve keep raising interest rates to fight inflation, even if it causes stock market pain and risks slowing the economy, or should it ease up to protect jobs and growth?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Keep raising rates"
+                  },
+                  "points": {
+                    "en": [
+                      "Letting inflation stay high erodes savings and wages for everyone, especially people on fixed incomes, so it has to be brought under control decisively.",
+                      "A Fed that backs off at the first sign of market pain loses credibility, which can make inflation harder to fight the next time it fights back.",
+                      "Short-term market losses are recoverable; entrenched inflation that reshapes decades of wage and price expectations is much harder to undo."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Ease up now"
+                  },
+                  "points": {
+                    "en": [
+                      "Interest rate increases act with a long delay, so by the time inflation data shows improvement, the Fed may have already overcorrected and caused unnecessary job losses.",
+                      "Markets falling sharply can itself tighten financial conditions and slow lending, doing some of the Fed's work for it without further rate hikes.",
+                      "Ordinary borrowers — people with mortgages, small business loans, or credit card debt — bear the brunt of high rates long before inflation statistics fully reflect it."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Does it matter that a handful of companies like Nvidia, Apple and Microsoft can lose hundreds of billions of dollars in value in a single day and drag the whole market with them?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, this concentration is a real risk"
+                  },
+                  "points": {
+                    "en": [
+                      "When a few companies make up such a large share of major stock indexes, their swings can distort what looks like a broad market move into something driven by just a handful of boardrooms.",
+                      "Millions of people's retirement savings are tied to index funds that are now unusually dependent on the fortunes of a small number of tech giants.",
+                      "If investor enthusiasm for one technology, like artificial intelligence, turns out to be overblown, the fallout could be sharper and more widespread than if value were spread more evenly."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's just how efficient markets work"
+                  },
+                  "points": {
+                    "en": [
+                      "Those companies are huge because millions of investors have judged them to be the most valuable and productive businesses in the world, which is the market doing its job.",
+                      "Stock prices swinging doesn't necessarily mean anything broke; a single bad day often reverses, and long-term investors who don't panic-sell tend to be fine.",
+                      "Concentration isn't permanent — index composition shifts over decades as new companies rise and old giants fade, so today's leaders aren't guaranteed tomorrow's."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "tech",
+      "region": "GLOBAL",
+      "source": {
+        "title": "Jensen Huang's Nvidia testimony to Congress on intelligence concerns",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Is Alice Huang a spy or not?"
+          },
+          "summary": {
+            "en": "Lays out the competing intelligence assessments and reporting disputes over whether the Nvidia customer executive at the center of the scandal is actually tied to Chinese intelligence. Important context for a story where the central allegation itself is contested."
+          },
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Congress tries to squeeze chip export controls through year-end logjam"
+          },
+          "summary": {
+            "en": "Explains what happens next after the House rejected the defense bill containing AI-chip export curbs on China, and what lawmakers are trying to do to revive them before year's end. Connects the hearing directly to the stalled policy fight."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The Man Who Makes America's Smartest Computer Chips Had to Answer Tricky Questions"
+          },
+          "hook": {
+            "en": "Jensen Huang runs Nvidia, a company that makes super-powerful computer chips used for artificial intelligence. This week he had to go talk to a group of U.S. lawmakers three times in just a few days, because some of his company's chips may have ended up in China when they weren't supposed to."
+          },
+          "story": {
+            "en": [
+              "Nvidia makes some of the best computer chips in the world. These chips help computers think fast, almost like a brain for artificial intelligence, which is when computers do things that normally need a human mind.",
+              "The United States has rules that say some of these powerful chips cannot be sold to China. But a company in Singapore called Megaspeed bought Nvidia chips, and investigators think some of those chips may have secretly gone to China anyway.",
+              "A woman who worked at Megaspeed, named Alice Huang, is at the center of the mystery. Some U.S. officials suspect she might have ties to Chinese spies, though news organizations disagree on how certain the evidence really is. Jensen Huang also knew her personally, which is part of why lawmakers wanted to question him so closely.",
+              "At the same time, lawmakers in Congress were voting on a new law that would have made the chip rules even stricter. That law did not pass. So for now, the rules about selling these powerful chips to China stay the same as before."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips inside Nvidia's computers help power things you might use every day, like video games, phone apps, and even some school tools. When powerful technology like this crosses into the wrong hands, it can change who has the strongest computers and smartest machines in the world, which matters for everyone, not just grown-ups in government."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "testify"
+              },
+              "def": {
+                "en": "To testify means to answer questions and tell what you know, usually in front of important officials like lawmakers."
+              }
+            },
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Export controls are rules that limit which products, like powerful computer chips, a country is allowed to sell to other countries."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If a powerful person like Jensen Huang has a personal relationship with someone under investigation, should people trust him less, even if he did nothing wrong himself?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, trust him less"
+                  },
+                  "points": {
+                    "en": [
+                      "Being close to someone suspected of spying could make it harder for him to see clearly or act fairly.",
+                      "Powerful leaders have a responsibility to avoid situations that even look suspicious.",
+                      "People who lead important companies should be extra careful, because their choices affect many other people."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't trust him less"
+                  },
+                  "points": {
+                    "en": [
+                      "Knowing someone is not the same as doing something wrong yourself.",
+                      "People shouldn't be blamed for who their friends or partners turn out to be.",
+                      "Jumping to conclusions about someone's character before all the facts are known isn't fair."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When news reports disagree about what really happened, like whether Alice Huang was truly a spy, should people wait to decide what to believe, or is it okay to pick the version that sounds most convincing right away?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Wait before deciding"
+                  },
+                  "points": {
+                    "en": [
+                      "Picking a side too early can spread wrong information if the first reports turn out to be mistaken.",
+                      "Waiting shows respect for the complicated and serious nature of spying accusations.",
+                      "More facts usually come out later, and those facts might change the whole story."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's okay to decide now"
+                  },
+                  "points": {
+                    "en": [
+                      "People can't always wait forever, sometimes decisions and opinions are needed quickly.",
+                      "Looking at which source seems more careful or trustworthy can help you choose sensibly.",
+                      "Forming an opinion doesn't mean you can never change your mind later."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Nvidia's CEO Grilled Behind Closed Doors Over a Chip-Smuggling Spy Scandal"
+          },
+          "hook": {
+            "en": "Jensen Huang, the man who runs the world's most valuable chip company, sat through a secret congressional hearing on Wednesday — his third appearance before lawmakers in a matter of days. At the centre of it all is a Nvidia customer executive some officials suspect of working for Chinese intelligence, and a personal relationship between her and Huang that has become part of the investigation."
+          },
+          "story": {
+            "en": [
+              "Nvidia makes the advanced computer chips that power most of the world's artificial intelligence — the systems behind chatbots, self-driving cars, and military technology. Because those chips are also useful for weapons research and surveillance, the US government restricts their sale to China. That makes Nvidia's business a matter of national security as much as commerce, and it's why its CEO, Jensen Huang, found himself testifying in a classified hearing before the House Intelligence Committee, the congressional group responsible for overseeing America's spy agencies.",
+              "The hearing centres on Alice Huang (no relation), an executive at Megaspeed, a Singapore-based company that buys Nvidia chips. The Department of Justice, the US government's law-enforcement agency, is investigating whether Megaspeed illegally funnelled advanced Nvidia chips into China, bypassing export controls. Some US officials go further, suspecting Alice Huang herself has ties to Chinese intelligence services. Jensen Huang has faced separate scrutiny over a personal relationship with her, which lawmakers want to understand given her alleged access to sensitive chip-supply information.",
+              "How serious the spying concern actually is depends on which newsroom you read. The Wall Street Journal reports that a government intelligence memo did not definitively conclude Alice Huang was a Chinese spy — the evidence was suggestive but not conclusive. CNN reports the opposite: that the memo did conclude she was a Chinese intelligence asset, meaning someone recruited or used by a foreign spy agency. China's government has flatly denied the entire characterisation. Because both outlets are apparently describing the same document differently, readers are left without a clean answer — a reminder that even classified intelligence can be read in more than one way by the people briefed on it.",
+              "After the closed-door session, NPR reported that lawmakers described the episode as 'a counterintelligence catastrophe' — counterintelligence being the work of stopping foreign spies from stealing secrets or technology. Their alarm wasn't just about one executive; it was about what her alleged access might say about gaps in how Nvidia and its customers are vetted.",
+              "The scandal broke at an awkward political moment. The House had been considering a defence bill that would have tightened export controls specifically on AI chips sold to China, closing loopholes like the kind Megaspeed is accused of exploiting. That bill was voted down, 197 to 224, leaving the tighter restrictions stalled for now. So even as lawmakers call this a security failure behind closed doors, Congress just declined, in public, to pass the law that would have made the alleged loophole harder to use."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips at the heart of this fight don't just run data centres — they're the same underlying technology pushing forward the AI tools, phones, and games many teenagers use every day, and controlling who gets access to them is becoming one of the defining fights between the US and China. When Congress can't agree on export rules, and even its own intelligence briefings produce contradictory leaks, it's a glimpse of how messy and political 'national security' decisions actually are, not the clean, decisive process it's often imagined to be."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Classified hearing"
+              },
+              "def": {
+                "en": "A congressional meeting held in secret because it involves sensitive national-security information that can't be shared publicly."
+              }
+            },
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules restricting which products — in this case, advanced computer chips — can be sold to certain foreign countries."
+              }
+            },
+            {
+              "term": {
+                "en": "Counterintelligence"
+              },
+              "def": {
+                "en": "The work of detecting and stopping foreign spies from stealing a country's secrets or technology."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a company CEO's personal relationships be investigated by Congress when national security might be involved?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's fair game"
+                  },
+                  "points": {
+                    "en": [
+                      "If a relationship gives someone unusual access to sensitive information, investigators have a duty to examine it regardless of how personal it is.",
+                      "Executives who run companies with national-security implications accept extra scrutiny as part of that responsibility.",
+                      "Ignoring a personal connection just because it's uncomfortable could let a real security gap go unexamined."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it crosses a line"
+                  },
+                  "points": {
+                    "en": [
+                      "Without proof of wrongdoing, turning a private relationship into a public investigation punishes someone for who they're involved with, not what they did.",
+                      "It sets a precedent where any executive's personal life becomes fair territory for political point-scoring.",
+                      "It risks distracting from the actual question — whether chips were illegally diverted — by focusing on something more sensational."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the US tighten export controls on AI chips to China even when American companies lose billions in sales?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, security comes first"
+                  },
+                  "points": {
+                    "en": [
+                      "Advanced AI chips have military and surveillance uses, so restricting them slows a rival power's ability to build those capabilities.",
+                      "Short-term profit losses for one industry are a small price compared to long-term strategic risk.",
+                      "Loopholes like the one alleged here show that loose rules get exploited, which argues for tightening them rather than loosening further."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it undermines American competitiveness"
+                  },
+                  "points": {
+                    "en": [
+                      "If US companies can't sell to China, Chinese buyers will simply get similar chips from competitors elsewhere, so the restriction mainly costs American jobs and revenue.",
+                      "Export bans can push China to invest harder in building its own chip industry, eventually removing US leverage entirely.",
+                      "Overly broad controls can sweep up ordinary commercial uses that have nothing to do with weapons or spying."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
