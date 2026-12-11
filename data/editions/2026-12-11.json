@@ -1,0 +1,818 @@
+{
+  "date": "2026-12-11",
+  "window": {
+    "start": "2026-12-10T12:00:00-07:00",
+    "end": "2026-12-11T12:00:00-07:00",
+    "label": {
+      "en": "News from Thursday 12:00 PM to Friday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-11T12:08:17-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "GLOBAL",
+      "source": {
+        "title": "Israel's Gadi Eisenkot wins confidence vote, ousting Netanyahu as PM",
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Israel's new government takes shape"
+          },
+          "summary": {
+            "en": "NPR lays out how the Eisenkot coalition came together and what it signals about the mood in Israeli politics after years of Netanyahu-led rule. Useful for readers wanting the mechanics of how a parliamentary government actually changes hands."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+        },
+        {
+          "title": {
+            "en": "Netanyahu, Eisenkot and the coalition that replaced United Torah Judaism's old alliance"
+          },
+          "summary": {
+            "en": "CBS News details which parties joined Eisenkot's coalition and why the ultra-Orthodox and far-right blocs that long propped up Netanyahu fell away. It gives names and numbers behind the vote tally."
+          },
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "What an Eisenkot government means for Gaza, the West Bank and Washington"
+          },
+          "summary": {
+            "en": "Foreign Policy examines the likely policy shifts under Eisenkot, a general known for different instincts on the Gaza war than Netanyahu's far-right partners. It's a useful next step for readers asking 'so what changes now?'"
+          },
+          "publisher": "Foreign Policy",
+          "url": "https://foreignpolicy.com/2026/12/10/israel-eisenkot-coalition-government-netanyahu-knesset-vote/"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Netanyahu ousted, rival forms new government",
+          "channel": "Associated Press",
+          "url": "https://www.youtube.com/watch?v=q0Rq_HnMLSk",
+          "summary": {
+            "en": "Footage and reporting from the Knesset vote and reaction in Israel to the change in power."
+          }
+        }
+      ],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Israel Gets a New Leader After 19 Years of Netanyahu"
+          },
+          "hook": {
+            "en": "Israel's parliament voted to pick a new leader for the country. His name is Gadi Eisenkot, and he used to be the top general in Israel's army. The old leader, Benjamin Netanyahu, had been in charge for 19 of the last 30 years - that's longer than most kids' parents have had their jobs."
+          },
+          "story": {
+            "en": [
+              "Israel has a parliament called the Knesset. It works a bit like a giant class vote, but with 120 people instead of 30. They vote on who should run the country.",
+              "This week, 58 people voted yes, 50 voted no, and 11 didn't vote at all. That was enough to say goodbye to Benjamin Netanyahu and say hello to a new prime minister, Gadi Eisenkot.",
+              "Eisenkot used to be the top boss of Israel's army. Just a few days ago, he said he wanted to build a new government. He did it fast - in under two weeks.",
+              "Two of Netanyahu's partners, who held very powerful jobs about safety and money, lost their jobs too. Nobody knows yet exactly what Eisenkot will do differently. Other countries, like the United States, are watching closely to see what happens next."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Israel is a country often in the news because of fighting in a place called Gaza and decisions about land called the West Bank. When a country changes its leader, it can change how it treats its neighbours and how it gets along with friends like the United States - the way a new team captain might play the game differently."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Knesset"
+              },
+              "def": {
+                "en": "The Knesset is Israel's parliament - a big group of people who vote on laws and pick the country's leader."
+              }
+            },
+            {
+              "term": {
+                "en": "coalition government"
+              },
+              "def": {
+                "en": "A coalition government is when several different political groups team up together to have enough votes to run a country."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it better for a country to change leaders quickly when lots of people are unhappy, or to wait until the next planned election?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Change quickly"
+                  },
+                  "points": {
+                    "en": [
+                      "If many people are upset, waiting could mean more unfair decisions get made in the meantime.",
+                      "A government that doesn't have enough support might struggle to get anything done well.",
+                      "Quick change shows that voters' voices really matter, not just once every few years."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait for the planned election"
+                  },
+                  "points": {
+                    "en": [
+                      "Sudden changes can make a country feel unstable, like constantly switching team captains mid-game.",
+                      "Leaders need time to finish plans they started, even unpopular ones, to see if they work.",
+                      "Rushed changes might be driven by a loud few, not what most people actually want."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair for a new leader to remove the old leader's partners from their powerful jobs right away?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, remove them quickly"
+                  },
+                  "points": {
+                    "en": [
+                      "A new team should be free to choose people who agree with its own plans.",
+                      "Keeping people who disagree in powerful jobs could make it hard to get anything done.",
+                      "Voters picked a different direction, so the jobs should reflect that choice."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that's too sudden"
+                  },
+                  "points": {
+                    "en": [
+                      "People who worked hard in a job deserve a fair chance to show what they can still do.",
+                      "Removing people fast can look like punishment rather than fixing problems.",
+                      "It might upset half the country who still liked those people in charge."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Israel's Parliament Removes Netanyahu After 19 Years in Power"
+          },
+          "hook": {
+            "en": "Israel's parliament voted to install a brand-new government this week, ending Benjamin Netanyahu's run as prime minister after he had held the job for 19 of the last 30 years. The new leader is Gadi Eisenkot, a retired general who used to run Israel's army. He pulled the whole thing together in a matter of days."
+          },
+          "story": {
+            "en": [
+              "On a close vote — 58 in favour, 50 against, 11 lawmakers abstaining — Israel's parliament, called the Knesset, confirmed a new government led by Gadi Eisenkot. Eisenkot is a retired general who once served as chief of staff of the Israel Defense Forces (IDF), meaning he was the country's top military officer. He announced on December 6 that he intended to build a governing coalition — a group of political parties that join together to control enough seats in parliament to run the country — and had it approved within days.",
+              "The move ends Benjamin Netanyahu's time as prime minister, a position he has held for 19 of the last 30 years, longer than any other person in Israel's history. Netanyahu now becomes opposition leader, the head of the parties that sit outside government and formally challenge it in parliament. His most recent government has been widely described, including by Israeli commentators across the political spectrum, as the most right-wing in the country's history.",
+              "Two figures from that government lost real power in the change: Itamar Ben-Gvir, who held the national security portfolio, and Bezalel Smotrich, who controlled the finance ministry. Both are associated with hardline positions on Palestinian statehood and the expansion of Jewish settlements in the West Bank, land captured by Israel in 1967 that Palestinians want as part of a future state. Their exit from cabinet is being read by many observers as a signal, intentional or not, about where the new government might steer policy.",
+              "What that policy will actually look like is the open question. Eisenkot's government inherits an active war in Gaza and a tense security situation in the West Bank, along with a relationship with Washington that has been central to how Israel fights and funds its military operations. A change in who holds the prime minister's office does not automatically change troop positions, ceasefire terms, or diplomatic commitments already in motion — those shift only if the new government chooses to shift them, and quickly, or governs much as the last one did while changing its public tone.",
+              "Allies and critics of Israel are watching closely for early signals: appointments, statements, and how Eisenkot handles the first major decision that lands on his desk. A former general taking the country's top political job is itself notable — militaries and elected governments are usually kept institutionally separate, and a figure who spent his career giving and following military orders now has to govern through negotiation, compromise, and public argument instead."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Israel's war in Gaza and its standing with the United States affect oil markets, refugee movements, and diplomatic alignments well beyond the Middle East, so a change in who runs the country can ripple into decisions far from Jerusalem. It's also a vivid example of how parliamentary systems work differently from presidential ones like America's — a government can fall and be rebuilt in days, without anyone casting a new vote in a national election."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Knesset"
+              },
+              "def": {
+                "en": "Israel's parliament, the body of elected lawmakers that passes laws and decides who leads the government."
+              }
+            },
+            {
+              "term": {
+                "en": "Coalition government"
+              },
+              "def": {
+                "en": "A government formed by several political parties joining together because no single party won enough seats to govern alone."
+              }
+            },
+            {
+              "term": {
+                "en": "Opposition leader"
+              },
+              "def": {
+                "en": "The head of the political parties that are not part of the government and whose job is to formally challenge and question it."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When a government can be toppled and rebuilt in days, is that a sign a democracy is working well, or a sign it's unstable?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Sign of a healthy system"
+                  },
+                  "points": {
+                    "en": [
+                      "It shows no leader is untouchable, no matter how long they've held power.",
+                      "Quick accountability means a government that loses support doesn't get to coast for years regardless.",
+                      "The system responded to shifting political reality instead of freezing in place."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Sign of fragility"
+                  },
+                  "points": {
+                    "en": [
+                      "Rapid swings make it hard for allies, markets, and citizens to plan around consistent policy.",
+                      "Leaders who might be removed within days have little room to pursue long-term strategies.",
+                      "Instability at the top can be read by rivals and adversaries as weakness or distraction."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should former top military commanders take the country's top political job, especially during an active war?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, the experience matters"
+                  },
+                  "points": {
+                    "en": [
+                      "Someone who has run military operations understands the real consequences of security decisions in a way career politicians may not.",
+                      "Generals are often seen as less tied to party politics, which can make them trusted figures during a crisis.",
+                      "The discipline and decisiveness required to lead an army can translate into effective crisis leadership."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, the roles should stay separate"
+                  },
+                  "points": {
+                    "en": [
+                      "Military leaders are trained to give and follow orders, not to govern through the slow compromise democracy requires.",
+                      "Blurring the line between military authority and political power sets an uncomfortable precedent, even when it happens through a legitimate vote.",
+                      "Running a country well requires skills — diplomacy, economic management, coalition-building — that a military career doesn't necessarily teach."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "tech",
+      "region": "CN",
+      "source": {
+        "title": "Nvidia's Jensen Huang faces classified Capitol Hill briefing",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Jensen Huang's Senate testimony on chips reaching China"
+          },
+          "summary": {
+            "en": "CNBC's report on Huang's December 2 Senate testimony, where he first acknowledged chip diversion to China — the admission that triggered the current crisis. Essential for understanding how we got from one hearing to three in ten days."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+        },
+        {
+          "title": {
+            "en": "Takeaways from Huang's Senate testimony"
+          },
+          "summary": {
+            "en": "NPR breaks down what Huang actually said under oath and where his account conflicted with Nvidia's prior public statements. Good primer on the specific claims now under dispute."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Inside Nvidia's lobbying push as Congress weighs new AI chip rules"
+          },
+          "summary": {
+            "en": "NPR reports on how Nvidia has ramped up its Washington lobbying operation during the controversy, offering a look at the company's strategy to shape regulation rather than just respond to it."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Full Senate hearing: Jensen Huang testifies on AI chips and China",
+          "channel": "C-SPAN",
+          "url": "https://www.youtube.com/watch?v=r5yzK63EIBc",
+          "summary": {
+            "en": "Complete video of Huang's earlier public Senate testimony, including his admission that chips reached China."
+          }
+        }
+      ],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The Computer-Chip Boss Gets Grilled by Congress"
+          },
+          "hook": {
+            "en": "Jensen Huang runs Nvidia, a company that makes super-powerful computer chips used for artificial intelligence. He went to a secret meeting with U.S. lawmakers to answer hard questions about whether his most advanced chips ended up in China, even though rules say that shouldn't happen. It was his third trip to Capitol Hill in just ten days, and some lawmakers walked out angry."
+          },
+          "story": {
+            "en": [
+              "Nvidia makes special chips that help computers 'think' very fast. These chips power things like AI chatbots, video game graphics, and even self-driving cars.",
+              "The U.S. government has a rule: China should not get Nvidia's most advanced chips. The worry is that China's military could use them for weapons or spying.",
+              "Ten days before this, Huang told the Senate something surprising. He admitted that some of these banned chips actually did reach China, even though he and Nvidia had said earlier that this wasn't happening.",
+              "Then, on December 10th, Huang went into a closed-door meeting with the House Intelligence Committee. This is the group of lawmakers who handle secret spy information. They asked him about the chip leaks, and also about his contact with a person accused of spying for China. When the meeting ended, some lawmakers were furious. One said publicly that Huang should no longer be Nvidia's boss."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips in this story power things you might use without even knowing it, like voice assistants, video games, or AI tools at school. Rules about who gets these chips can shape how fast AI grows in different countries, and that could affect the technology you grow up using."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Rules a government makes to stop certain powerful products, like advanced computer chips, from being sold to certain countries."
+              }
+            },
+            {
+              "term": {
+                "en": "classified briefing"
+              },
+              "def": {
+                "en": "A private meeting where people share secret information that isn't allowed to be told to the public."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should Jensen Huang still be allowed to run Nvidia after this?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "He should stay"
+                  },
+                  "points": {
+                    "en": [
+                      "He eventually told the truth and admitted the chips were diverted.",
+                      "Running a giant company means some things happen that the boss can't fully control.",
+                      "There's no proof yet that he personally broke the law on purpose."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "He should go"
+                  },
+                  "points": {
+                    "en": [
+                      "His own company's chips ended up breaking an important safety rule.",
+                      "Having contact with someone accused of spying is extremely serious.",
+                      "Lawmakers who saw all the secret evidence said publicly he should resign, and they know more than the rest of us do."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should companies be allowed to sell powerful new technology to any country that wants to buy it?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, let trade be free"
+                  },
+                  "points": {
+                    "en": [
+                      "Selling to more countries helps companies grow and invent things faster.",
+                      "Banning sales can hurt ordinary scientists and businesses who just want to use the technology peacefully.",
+                      "Powerful technology usually spreads eventually anyway, so bans might not even work."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, some technology should be restricted"
+                  },
+                  "points": {
+                    "en": [
+                      "The most powerful chips could be used to build weapons or spying tools.",
+                      "Governments are responsible for keeping their country safe, even if it costs businesses money.",
+                      "Once dangerous technology reaches the wrong hands, there's no way to take it back."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Nvidia's CEO Is Called Before Congress Three Times in Ten Days Over China Chip Claims"
+          },
+          "hook": {
+            "en": "Jensen Huang, the head of Nvidia, the company that makes the computer chips powering most of the world's artificial intelligence, has now appeared before Congress three times in ten days. The latest session, on December 10, was closed to the public and classified, meaning only lawmakers with security clearance could hear what was said. It followed Huang admitting, at an earlier public hearing, that some of Nvidia's advanced AI chips had ended up in China despite rules designed to stop that."
+          },
+          "story": {
+            "en": [
+              "The United States restricts the sale of its most advanced AI chips to China. The reasoning is straightforward: these chips are extremely good at the kind of computing that trains powerful AI systems, and the US government worries that if China's military or surveillance agencies get enough of them, they could close a technology gap that currently favours the US. Nvidia makes the chips most countries want for this work, which puts the company at the exact centre of this policy fight whether it wants to be there or not.",
+              "For months, Nvidia and Huang publicly denied that meaningful numbers of these restricted chips were reaching China through back channels. Then, at a Senate hearing on December 2, Huang said something different: yes, some chips had in fact been diverted. Diversion here means chips sold to one buyer, who is allowed to have them, secretly end up with a different buyer who is not. That admission mattered because it contradicted what Huang and his company had said before, and because it raised an obvious question: how did a company that tracks its products closely enough to invoice every sale not know where thousands of expensive chips were going?",
+              "The story then grew more serious. Reports emerged that Huang had been in contact with a person accused of acting as an intelligence asset for China — someone allegedly recruited to gather information or influence on China's behalf. That is a different category of problem than a sales loophole. It is why the House Intelligence Committee, which oversees US spy agencies and handles genuinely sensitive material, called Huang in for a closed-door briefing rather than another public hearing. Classified sessions like this are used when the information discussed could expose intelligence sources or methods if said in public.",
+              "When the briefing ended, several committee members did not hide their reaction. They were visibly critical leaving the room, and at least one said openly that Huang should no longer be running Nvidia at all — an unusually blunt statement from a lawmaker about a sitting CEO of one of the most valuable companies in the world. Nvidia, for its part, has not conceded that any wrongdoing occurred, and no charges have been filed against Huang.",
+              "At the same time, separate reporting from NPR found that Nvidia has sharply increased its lobbying of Congress during this exact period — spending more and meeting more lawmakers to try to shape how any new rules get written. That is not illegal or even unusual for a large company facing regulation, but it adds a layer to the story: while some lawmakers are questioning whether Nvidia can be trusted to police itself, the company is simultaneously working to influence the people writing the rules it would have to follow."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips at the centre of this fight are the same ones behind the AI tools you may already use — chatbots, image generators, recommendation systems — so decisions about who gets to buy them shape how fast those tools improve and who builds the most powerful ones. It is also a case study in a tension that shows up across tech and politics: a company can be both the subject of a government investigation and one of the loudest voices trying to influence what that government decides."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict selling certain goods, like advanced computer chips, to specific countries for national security reasons."
+              }
+            },
+            {
+              "term": {
+                "en": "Diversion"
+              },
+              "def": {
+                "en": "When a product sold to an approved buyer is secretly redirected to a buyer who was never allowed to have it."
+              }
+            },
+            {
+              "term": {
+                "en": "Classified briefing"
+              },
+              "def": {
+                "en": "A closed-door meeting where sensitive information is shared only with people who have security clearance, so it can't be reported publicly."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Based on what's known so far, should Jensen Huang step down as Nvidia's CEO?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "He should step down"
+                  },
+                  "points": {
+                    "en": [
+                      "He publicly denied diversion was happening and then had to admit it was, which damages trust in his leadership.",
+                      "His contact with someone accused of being a foreign intelligence asset raises serious questions about his judgment at the head of a company with access to sensitive technology.",
+                      "Lawmakers who saw classified evidence the public hasn't seen concluded he shouldn't keep the job, and they know more than outside observers do."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "He shouldn't have to resign"
+                  },
+                  "points": {
+                    "en": [
+                      "No charges have been filed, and chip diversion often happens through distributors and resellers a CEO can't fully control."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the US tighten its export controls on AI chips to China even further?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, tighten them"
+                  },
+                  "points": {
+                    "en": [
+                      "If chips are already slipping through under current rules, that's evidence the rules aren't strict enough to do their job.",
+                      "Advanced AI chips could speed up China's military and surveillance technology, a risk serious enough to accept some economic cost.",
+                      "Letting an admitted violation pass without a stronger response undermines the credibility of the whole policy."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't tighten them further"
+                  },
+                  "points": {
+                    "en": [
+                      "Stricter bans could push China to build its own chip industry faster, reducing the leverage the US currently has.",
+                      "Nvidia's global dominance depends partly on international sales; shrinking its market could weaken the very company the US wants to stay ahead.",
+                      "Better tracking and enforcement of existing rules might fix the problem without the wider damage broader bans would cause."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "business",
+      "region": "CN",
+      "source": {
+        "title": "Trump Says US Will Extend Its Trade Truce With China",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-10/trump-says-us-will-extend-its-trade-truce-with-china"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Trump says US will extend trade truce with China"
+          },
+          "summary": {
+            "en": "Al Jazeera's independent account of the same announcement, giving international context on how the truce extension is being read outside the US. Useful as a second, non-US-owned source on the same news."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Trump says US, China to extend trade agreement"
+          },
+          "summary": {
+            "en": "The Associated Press version (via Yahoo Finance) adds detail on market reaction and the specific items — tariffs, minerals, AI chips — covered under the extended truce."
+          },
+          "publisher": "Yahoo Finance (AP)",
+          "url": "https://ca.finance.yahoo.com/news/trump-says-us-china-extend-145118839.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "America and China Agree to Keep Their Trade Truce Going"
+          },
+          "hook": {
+            "en": "The United States and China are the two biggest economies on Earth. Earlier this year they had a big disagreement about trade that was about to boil over again. But on December 10, President Trump said the two countries would keep their peace deal going instead of letting it end."
+          },
+          "story": {
+            "en": [
+              "The US and China buy and sell huge amounts of stuff to each other every day — things like phones, toys, car parts, and special metals used in batteries and computer chips.",
+              "Earlier this year, the two countries almost got into a trade fight. One tool in that fight is called a tariff — extra money added onto the price of something when it crosses a border, kind of like a toll you pay to cross a bridge. If tariffs go up a lot, things get more expensive for everyone.",
+              "To avoid a bigger fight, the US and China made a truce — a kind of pause-and-be-nice agreement — covering tariffs and also the trade of rare metals and AI computer chips. That truce was due to run out on January 10.",
+              "Instead of letting it expire, Trump told reporters, 'We'll extend it, yeah, we'll do better.' He didn't say exactly what the new terms would be. The announcement comes just before Trump is expected to meet China's leader, Xi Jinping, at a big world meeting called the G20 — their fourth meeting this year."
+            ]
+          },
+          "why_it_matters": {
+            "en": "A lot of the things you use — phones, toys, batteries, even parts in your family's car — are made using materials and parts that travel between the US and China. When these two countries argue about trade, prices on ordinary things can go up. When they keep the peace instead, it helps keep prices more stable for families everywhere."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "tariff"
+              },
+              "def": {
+                "en": "Extra money added to the price of something when it crosses into another country, like a toll for crossing a bridge."
+              }
+            },
+            {
+              "term": {
+                "en": "critical minerals"
+              },
+              "def": {
+                "en": "Special metals found in the ground that are needed to make things like batteries, phones, and computer chips."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When two sides are arguing, is it better to quickly agree to keep the peace, or take more time to work out every detail first?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Quick peace is better"
+                  },
+                  "points": {
+                    "en": [
+                      "A fast deal stops people from worrying about prices going up right away.",
+                      "Trade can keep flowing smoothly instead of stopping while people argue.",
+                      "You can always work out small details later, once the bigger fight is avoided."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Careful deals are better"
+                  },
+                  "points": {
+                    "en": [
+                      "If you rush and skip the details, the same argument might come back later.",
+                      "Both sides might think they agreed to different things, causing confusion.",
+                      "A deal made in a hurry might not really fix the real problem underneath."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair that decisions made by just two huge countries can affect prices for people in every other country too?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's fair"
+                  },
+                  "points": {
+                    "en": [
+                      "These two countries make and buy so much that their choices naturally affect trade everywhere.",
+                      "Someone has to make big decisions quickly, and these are the two biggest trading nations.",
+                      "Other countries still get to make their own separate trade deals too."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "People in smaller countries never got a vote or a say in this deal.",
+                      "Prices can rise or fall for families who had nothing to do with the agreement.",
+                      "Big countries deciding alone can leave everyone else just watching and hoping for the best."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Trump Says US Will Extend Trade Truce With China Rather Than Let It Expire"
+          },
+          "hook": {
+            "en": "President Trump announced on December 10 that the United States will extend its trade truce with China past its scheduled expiration on January 10. The truce currently keeps a lid on tariffs — taxes on imported goods — and governs how the two countries trade critical minerals and AI chips. Trump gave no details on new terms, just a loose promise that 'we'll do better,' ahead of a planned meeting with Chinese leader Xi Jinping."
+          },
+          "story": {
+            "en": [
+              "For months, the world's two largest economies have been operating under an informal ceasefire. Earlier this year, the US and China were locked in an escalating tariff fight — each country taxing the other's exports more heavily, in a cycle that threatened to raise prices on everything from electronics to clothing. To stop the spiral, the two sides struck a truce: the US would ease off on new tariffs, and China would ease restrictions on exporting critical minerals, a group of raw materials essential for making batteries, magnets, and semiconductors, almost all of which China controls the global supply of.",
+              "That truce was due to expire on January 10, which made it a natural flashpoint. If nothing changed, tariffs could have snapped back up, and China could have tightened mineral exports again — exactly the kind of disruption that rattles stock markets and squeezes manufacturers who depend on steady, predictable supply chains. Trump's announcement removes that immediate deadline pressure, at least for now, by committing to extend the arrangement rather than let it lapse.",
+              "What he has not done is specify what the extended deal actually looks like. 'We'll extend it, yeah, we'll do better' is a promise of direction, not a contract. That vagueness is notable given the announcement comes just before Trump is expected to meet Xi Jinping face-to-face at the G20 summit, a gathering of the world's largest economies. It would be their fourth meeting this year, suggesting that managing this relationship has become something the two leaders handle personally and repeatedly, rather than through a single settled agreement.",
+              "That pattern — truce, tension, renewed talks, another truce — has defined US-China trade policy under Trump. Supporters of this approach argue it gives Washington leverage it would lose by locking in fixed terms, since each renewal is a chance to extract new concessions. Critics counter that governing a relationship this consequential through a series of short-term patches, announced in offhand remarks to reporters, leaves businesses and workers on both sides unable to plan more than a few months ahead.",
+              "The stakes extend well beyond the two governments. Rare-earth minerals and AI chips sit at the center of industries building electric vehicles, smartphones, wind turbines, and military hardware. A breakdown in this truce would not just be a diplomatic story — it would ripple into factory floors, hiring decisions, and prices paid by ordinary consumers in both countries and well beyond them."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The phone or laptop you use likely contains parts built with materials or chips caught up in this exact dispute, so a tariff spike or mineral shortage shows up eventually as a higher price tag or a delayed product. It's also a clear example of how much global economic stability can hinge on decisions made in a single conversation between two leaders, rather than through laws or treaties voted on by anyone else."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "tariff"
+              },
+              "def": {
+                "en": "A tax a government charges on goods imported from another country, usually making those goods more expensive for buyers at home."
+              }
+            },
+            {
+              "term": {
+                "en": "critical minerals"
+              },
+              "def": {
+                "en": "Raw materials like rare earths that are essential for building batteries, magnets, and electronics, and which only a few countries produce in large quantities."
+              }
+            },
+            {
+              "term": {
+                "en": "trade truce"
+              },
+              "def": {
+                "en": "A temporary agreement between countries to pause or ease trade conflicts, such as tariffs, without necessarily resolving the underlying disagreement."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the US keep extending short-term truces with China, or push harder for one permanent, detailed trade agreement?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Keep extending as needed"
+                  },
+                  "points": {
+                    "en": [
+                      "Short-term truces let the US adjust terms as circumstances change, rather than being locked into a deal that might become outdated.",
+                      "Repeated renewals give American negotiators leverage, since China also wants to avoid the disruption of a collapsed truce.",
+                      "Rushing a permanent deal risks locking in terms that favor whichever side has more pressure to settle quickly."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Push for a permanent deal"
+                  },
+                  "points": {
+                    "en": [
+                      "Businesses on both sides need years of predictability to plan factories, hiring, and investment, which short truces don't provide.",
+                      "Vague, repeatedly renewed arrangements leave room for sudden reversals that can shock markets with little warning.",
+                      "A detailed permanent agreement can be debated and reviewed by lawmakers, rather than depending on the judgment of whoever is in office at the time."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it a good thing that major economic decisions affecting millions of jobs depend on personal meetings between leaders like Trump and Xi, rather than fixed laws or treaties?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Personal diplomacy works"
+                  },
+                  "points": {
+                    "en": [
+                      "Face-to-face meetings allow quick, flexible responses to problems that a rigid treaty might not anticipate.",
+                      "Leaders with direct relationships can defuse tensions faster than formal institutions bogged down in procedure.",
+                      "Frequent meetings, like the planned fourth one this year, signal ongoing engagement rather than letting disputes fester."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's too unpredictable"
+                  },
+                  "points": {
+                    "en": [
+                      "Economic policy affecting entire industries shouldn't hinge on the mood or priorities of two individuals.",
+                      "Deals made informally can be reversed just as informally, with little accountability to the public or to legislatures.",
+                      "Relying on personal rapport between leaders means the relationship can deteriorate quickly if either leader changes approach or leaves office."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
