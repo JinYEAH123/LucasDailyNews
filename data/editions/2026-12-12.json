@@ -1,0 +1,800 @@
+{
+  "date": "2026-12-12",
+  "window": {
+    "start": "2026-12-11T12:00:00-07:00",
+    "end": "2026-12-12T12:00:00-07:00",
+    "label": {
+      "en": "News from Friday 12:00 PM to Saturday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-12T12:10:10-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "Senate Passes Funding Bill Hours Before Deadline, Averting Shutdown",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Senate Approves Short-Term Government Funding Deal"
+          },
+          "summary": {
+            "en": "CNBC's account adds detail on the final negotiations and vote count behind the Senate's last-minute deal. It helps explain how close Congress came to a lapse in funding."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html"
+        },
+        {
+          "title": {
+            "en": "Trump, Senate, Government Shutdown: Live Updates"
+          },
+          "summary": {
+            "en": "NBC News' live coverage tracks the hour-by-hour maneuvering in the Senate as the deadline approached. It gives a fuller picture of the political pressure that shaped the final vote."
+          },
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-senate-government-shutdown-congress-nvidia-live-updates-rcna614013"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Senate Passes 3-Month Funding Bill"
+          },
+          "summary": {
+            "en": "This piece lays out the specific three-month duration of the extension and what it means for the next funding deadline. Useful for readers wanting to know when this fight resumes."
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/senate-passes-3-month-funding-015539017.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Congress Races the Clock to Keep the Government Open"
+          },
+          "hook": {
+            "en": "Late on December 11, lawmakers in Washington, D.C. passed a bill to keep paying for the government — just hours before the money was set to run out at midnight. If they had missed the deadline, millions of workers who do jobs like checking airplanes, running national parks, and helping sick people could have stopped getting paid. The bill only buys three more months, so this same scramble could happen again early next year."
+          },
+          "story": {
+            "en": [
+              "Imagine you had to ask your parents for allowance money every few months, and sometimes they waited until the very last minute to decide. That is kind of like how the U.S. government works right now.",
+              "The government needs money to pay millions of workers and run programs, like helping people find jobs or keeping food safe to eat. But Congress — the group of elected lawmakers who control that money — has to vote again and again to keep approving it.",
+              "This time, the Senate (one part of Congress) voted to approve the money just hours before a deadline. The other part, called the House, had already said yes earlier. Now the bill goes to President Trump to sign it into law.",
+              "Hidden inside this same bill was something else: new rules giving the president's office more control over the U.S. Copyright Office, which protects things people create — like songs, books, or artwork — from being copied without permission. Some of this is connected to big arguments about computer programs called AI copying people's creative work."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When the government runs out of money, it is called a shutdown, and it can mean your local national park closes or someone's relative who works for the government stops getting a paycheck for a while. This bill stopped that from happening right now, but only for three months — so grown-ups will likely be arguing about this exact same problem again soon."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "shutdown"
+              },
+              "def": {
+                "en": "A shutdown happens when the government runs out of approved money and has to stop paying many of its workers and close some services."
+              }
+            },
+            {
+              "term": {
+                "en": "Congress"
+              },
+              "def": {
+                "en": "Congress is the group of elected people in the U.S. government who make laws and decide how money gets spent, split into two parts called the Senate and the House."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it okay for Congress to wait until the very last minute to decide on funding, or should they always plan ahead?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Last-minute is fine"
+                  },
+                  "points": {
+                    "en": [
+                      "Waiting lets lawmakers keep negotiating and get a better deal for everyone.",
+                      "Big decisions are hard, and sometimes people need all the time they can get before agreeing.",
+                      "In the end, they still got it done before anything bad happened."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "They should plan ahead"
+                  },
+                  "points": {
+                    "en": [
+                      "Waiting until the last second is scary for workers who don't know if they'll get paid.",
+                      "If something goes wrong at the last minute, there's no time left to fix it.",
+                      "Planning early would be calmer and fairer to everyone who depends on the government."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair to add an unrelated rule, like the copyright change, into a big must-pass bill instead of voting on it separately?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's fine to combine them"
+                  },
+                  "points": {
+                    "en": [
+                      "It saves time, since lawmakers are already voting anyway."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "People might not notice or get to properly debate a rule hidden inside a giant bill.",
+                      "Voters may support the funding part but disagree with the hidden rule, and now they have no choice but to accept both.",
+                      "Important rules should get their own clear vote so everyone understands what they're deciding."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Congress Dodges a Shutdown at the Last Minute — But Only Bought Three Months"
+          },
+          "hook": {
+            "en": "With hours to spare before a midnight deadline, the U.S. Senate passed a bill on December 11 to keep the federal government funded and running. The House had already approved it, so it now just needs President Trump's signature. Buried inside the same bill was a surprise: new power for the executive branch over the agency that handles copyright law, in the middle of growing fights over AI and copyrighted material."
+          },
+          "story": {
+            "en": [
+              "For the last several weeks, millions of federal workers — people who process Social Security checks, staff national parks, inspect food, run air traffic control — didn't know whether their paychecks would keep coming. That's because Congress had not passed the laws needed to fund the government past a deadline. On December 11, just hours before that deadline hit at midnight, the Senate voted to pass a temporary funding bill, following the House's earlier approval. It now heads to President Trump's desk to be signed into law.",
+              "This is called a stopgap bill, or more formally a continuing resolution, because it doesn't set a real budget — it just extends the current funding levels for a few more months, buying time. In this case, that's roughly three months, which means the government avoids running out of money now but faces almost the exact same cliff again early next year. If Congress fails to pass funding of some kind before a deadline, a shutdown happens: large parts of the federal government stop operating, nonessential workers get sent home without pay, and many public services pause until lawmakers agree on money again.",
+              "This isn't a one-time crisis — it's a recurring structural problem. Congress is supposed to pass twelve separate appropriations bills each year to fund different parts of government, but in practice it almost never finishes that work on time. Instead, lawmakers patch things together with stopgap bills, often racing the clock at the last possible hour, because a full shutdown would be disruptive and politically costly for everyone involved. Critics call this governing by crisis; defenders say it's simply how a divided Congress, split between parties with very different priorities, manages to keep functioning at all.",
+              "Tucked inside this particular funding bill was something that had nothing to do with keeping agencies open: a provision expanding the executive branch's authority over the U.S. Copyright Office, the government agency that registers copyrights and sets rules about who owns creative and intellectual work. Multiple news outlets reported that this change is connected to disputes over AI companies and copyright — specifically, questions about whether AI systems can legally be trained on copyrighted books, art, music, and other material without permission or payment. Attaching this kind of unrelated policy to a must-pass funding bill is a common tactic in Congress; such additions are known as riders, because lawmakers can hitch them to a bill that's virtually guaranteed to pass rather than risk them failing on their own.",
+              "Because the stopgap only lasts about three months, this entire fight — the funding brinkmanship, the risk of a shutdown, the pressure to attach unrelated provisions — is set to repeat itself again early next year. Nothing structural has actually been resolved; Congress has simply postponed the harder decisions about long-term spending priorities."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you have a parent who works for the federal government, serves in the military, relies on federal student loans, or depends on programs like food assistance or Social Security, a shutdown directly threatens your household's income and stability. And the copyright change buried in this bill could shape the rules around AI tools you already use for schoolwork or creativity — including whether companies can use copyrighted books, art, or music to train AI without paying creators."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Continuing resolution"
+              },
+              "def": {
+                "en": "A temporary law that keeps federal agencies funded at their current levels for a set period, used when Congress hasn't passed a full annual budget."
+              }
+            },
+            {
+              "term": {
+                "en": "Rider"
+              },
+              "def": {
+                "en": "A provision added to a bill that has little or nothing to do with the bill's main purpose, often attached because the main bill is almost certain to pass."
+              }
+            },
+            {
+              "term": {
+                "en": "Government shutdown"
+              },
+              "def": {
+                "en": "What happens when Congress fails to approve funding in time, forcing many federal operations to pause and nonessential workers to be sent home without pay until money is restored."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should lawmakers be allowed to attach unrelated policy riders, like the Copyright Office provision, to must-pass funding bills?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Allow it"
+                  },
+                  "points": {
+                    "en": [
+                      "It's often the only realistic way to get important but less urgent policy changes passed, since standalone bills can get stuck for years.",
+                      "Must-pass bills force compromise and action, which can break logjams on issues both parties actually agree need fixing.",
+                      "Riders are publicly debated and voted on by elected representatives, so there's still democratic accountability, even if it's imperfect."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Ban it"
+                  },
+                  "points": {
+                    "en": [
+                      "It lets lawmakers sneak in major policy changes that would never survive a vote on their own merits, with little public debate.",
+                      "It forces legislators into an unfair choice: accept unrelated provisions they dislike or risk a shutdown that hurts millions of people.",
+                      "It makes government harder for ordinary citizens to follow, since consequential changes get buried inside unrelated, often thousand-page bills."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the executive branch have expanded authority over the U.S. Copyright Office, given the ongoing fights over AI and copyrighted material?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Expand executive authority"
+                  },
+                  "points": {
+                    "en": [
+                      "AI copyright disputes are moving fast, and a more centralized, decisive authority can respond to new problems more quickly than a slower, more independent agency.",
+                      "Clear executive oversight could create more consistent, predictable rules for AI companies and creators across the whole country.",
+                      "Elected officials bear ultimate responsibility for major economic decisions, including who benefits from and is protected by copyright law."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Keep the Copyright Office independent"
+                  },
+                  "points": {
+                    "en": [
+                      "Copyright decisions affect enormous amounts of money for both tech companies and individual creators, and an independent agency is less vulnerable to political or industry pressure.",
+                      "Giving the executive branch more control over copyright rules could let whichever administration is in power tilt the rules to favor allies or donors in the AI industry.",
+                      "Legal and technical copyright expertise has traditionally been kept somewhat insulated from shifting political winds specifically to protect long-term consistency in the law."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "tech",
+      "region": "CN",
+      "source": {
+        "title": "Commerce Officials Say Nvidia CEO Jensen Huang's Clout With Trump Slowed Export-Control Probes",
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Chip Export Controls Added to Defense Bill Amid Congress Push"
+          },
+          "summary": {
+            "en": "CNBC details how lawmakers are using the defense policy bill to impose stricter chip export rules, independent of the Commerce Department's own enforcement choices. It explains the legislative mechanism driving the parallel push in Congress."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
+        },
+        {
+          "title": {
+            "en": "Congress Includes AI Export Controls in Defense Bill"
+          },
+          "summary": {
+            "en": "Semafor's reporting outlines which specific AI chip restrictions lawmakers are seeking and the timeline for getting them into law. It offers useful detail on what change in policy is actually being proposed."
+          },
+          "publisher": "Semafor",
+          "url": "https://www.semafor.com/article/12/09/2026/congress-includes-ai-export-controls-in-defense-bill"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Nvidia, Chips, China: What the Trump Administration Knew"
+          },
+          "summary": {
+            "en": "This analysis digs into what officials reportedly knew about chip diversion risks and when, going beyond the daily news account. It's useful for readers wanting the deeper policy and legal context behind the allegations."
+          },
+          "publisher": "Just Security",
+          "url": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Chip Maker's Boss Is Friends With the President. Is That a Problem?"
+          },
+          "hook": {
+            "en": "The man who runs Nvidia, a company that makes powerful computer chips, is friendly with President Trump. Now some government workers say that friendship may have made officials go easier on checking whether Nvidia's chips were safely sold to China. Lawmakers in Congress are racing to write stricter rules before a big yearly defense bill gets finished."
+          },
+          "story": {
+            "en": [
+              "Nvidia makes some of the best computer chips in the world. These chips are tiny, but they are so powerful they can run artificial intelligence, or AI, the kind of computer thinking that can recognize pictures, write text, or even help guide weapons.",
+              "Because these chips are so powerful, the US government limits which countries can buy them. China is one country the US worries about, since the same chips that help write homework essays could also help build better missiles or fighter jets.",
+              "Jensen Huang, the boss of Nvidia, knows President Trump personally. Some Commerce Department workers, the people whose job is to check these chip sales, say that friendship may have made them look less closely at Nvidia's sales to China. Nvidia and the White House say that is not true.",
+              "Now Congress wants to add stricter chip-selling rules into a big law about defense, which is money and rules for the military. They want to make sure no company, friendly with the president or not, gets to skip important safety checks."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips inside your tablet or game console are tiny, but the biggest ones can help build super-smart computer brains used in cars, hospitals, or even weapons. If a company's friendship with powerful people changes which rules get enforced, it means the rules might not be fair to everyone, and that could affect how safe new technology is for the whole world."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "AI chip"
+              },
+              "def": {
+                "en": "A special computer chip built to be very fast at artificial intelligence tasks, like recognizing speech or playing strategy games."
+              }
+            },
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Government rules that limit which products, like powerful chips, can be sold to certain other countries."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should it be allowed for a company boss to be close personal friends with the president?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, friendships shouldn't be banned"
+                  },
+                  "points": {
+                    "en": [
+                      "People in business and government naturally meet and become friends over time.",
+                      "A friendship doesn't automatically mean someone is doing something wrong.",
+                      "Stopping leaders from having any friends in business could make government lonelier and less informed."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it creates unfair advantages"
+                  },
+                  "points": {
+                    "en": [
+                      "Other companies without a friendship with the president might not get the same treatment.",
+                      "Even if nothing wrong happens, people lose trust when friends of powerful leaders get special treatment.",
+                      "Rules meant to protect everyone should be enforced the same way no matter who you know."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the government stop selling powerful AI chips to other countries, even if it costs American companies money?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, safety comes first"
+                  },
+                  "points": {
+                    "en": [
+                      "Powerful AI chips could help build dangerous weapons if misused.",
+                      "Letting rival countries get ahead in AI could threaten national security for years to come.",
+                      "Money lost today is worth less than losing control over powerful future technology."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, strict limits can backfire"
+                  },
+                  "points": {
+                    "en": [
+                      "If the US won't sell, other countries might just build their own chips, cutting America out of future deals entirely.",
+                      "Trade between countries can help companies grow and create more jobs at home.",
+                      "Too many restrictions could slow down helpful uses of AI, like medicine or science, not just risky ones."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Did a CEO's Friendship with Trump Soften America's China Chip Rules?"
+          },
+          "hook": {
+            "en": "Officials inside the US Commerce Department say Nvidia CEO Jensen Huang's personal relationship with President Trump slowed down government scrutiny of his company's chip sales to China. Nvidia makes the advanced computer chips that power most of the world's AI systems, and controlling who gets them has become one of America's main tools for keeping China behind in the AI race. Now Congress is trying to write tougher export rules into law before the year is out, while Nvidia and the White House insist personal ties had nothing to do with it."
+          },
+          "story": {
+            "en": [
+              "For the past few years, the US government has treated advanced AI chips the way it once treated nuclear technology: as something too powerful to let a rival superpower access freely. Nvidia's chips are the best in the world at training AI models, and the Commerce Department has the power to block their sale to China on national-security grounds. That system only works if the people enforcing it are seen as neutral referees, not players with a stake in the outcome.",
+              "That's what makes this new reporting uncomfortable. Commerce Department officials told CBS News that Jensen Huang's personal access to President Trump — he has met with him repeatedly and publicly praised him — made officials inside the department more hesitant to scrutinize Nvidia's China sales as closely as they otherwise might have. This doesn't mean a rule was broken; there's no claim of bribery or an explicit deal. The concern is subtler and, in some ways, harder to fix: that proximity to power can quietly change how carefully an agency does its job, even without anyone asking it to.",
+              "Nvidia and the administration reject the premise entirely, saying policy decisions were made on the merits and that Huang's relationship with Trump is irrelevant to how chip exports are reviewed. That's a real possibility too — CEOs of major companies routinely meet with presidents, and meetings alone don't prove influence. The disagreement is less about whether the meetings happened and more about what effect, if any, they had on the people doing the actual oversight work.",
+              "While that argument plays out, Congress isn't waiting around. Lawmakers are trying to attach stricter AI-chip export control rules to the National Defense Authorization Act, the annual bill that funds the military and is one of the few pieces of legislation almost guaranteed to pass each year. Attaching the chip rules to it is a strategic move: it's a way to force tighter restrictions into law even if the Commerce Department's own enforcement has been inconsistent. Some lawmakers argue plainly that loosened scrutiny of Nvidia is a national-security risk, given that AI chips increasingly matter for military applications like drone targeting and intelligence analysis, not just chatbots.",
+              "This fits into the bigger picture of the US-China tech rivalry, where chip export rules are one of Washington's sharpest levers. China can't easily manufacture chips at Nvidia's level itself, so controlling the flow of hardware matters more than controlling the software or the AI models built on top of it. Earlier this year, Huang testified before Congress about chip security generally; this reporting goes further, suggesting the story isn't just about what the rules say on paper, but about who gets listened to while those rules are being enforced."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This is a story about whether the people a government trusts to make impartial decisions can stay impartial when a powerful individual has personal access to the top of government. It also shapes how fast China can catch up in AI, which affects everything from military technology to the jobs and economy you'll grow up into."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict which countries, companies, or people are allowed to buy certain sensitive products, like advanced computer chips."
+              }
+            },
+            {
+              "term": {
+                "en": "Commerce Department"
+              },
+              "def": {
+                "en": "The US federal agency responsible for enforcing export rules on technology that could affect national security."
+              }
+            },
+            {
+              "term": {
+                "en": "National Defense Authorization Act (NDAA)"
+              },
+              "def": {
+                "en": "The annual US law that funds the military, which lawmakers often use to attach other unrelated policy changes because it almost always passes."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should CEOs of companies affected by national-security rules be allowed close personal access to the president?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Limit the access"
+                  },
+                  "points": {
+                    "en": [
+                      "Even if no rule is broken, personal closeness can unconsciously soften how strictly officials enforce oversight.",
+                      "The public can't verify what happens in private meetings, so the appearance of influence erodes trust in the whole system.",
+                      "National-security decisions should be insulated from personal relationships precisely because so much is at stake."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Access isn't the problem"
+                  },
+                  "points": {
+                    "en": [
+                      "Business leaders meeting with presidents is normal and has always happened across industries.",
+                      "Blocking access assumes influence without proving it actually changed any decision.",
+                      "Punishing proximity to power rather than actual misconduct sets a troubling precedent for how officials are judged."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should Congress override an agency's enforcement decisions by writing stricter rules directly into law?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, write it into law"
+                  },
+                  "points": {
+                    "en": [
+                      "Laws passed by Congress are harder to quietly soften than rules enforced day-to-day by an agency.",
+                      "When there's doubt about an agency's independence, legislation is a check that restores public accountability.",
+                      "Attaching it to a bill that reliably passes ensures the protection actually takes effect."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let the agency handle it"
+                  },
+                  "points": {
+                    "en": [
+                      "Agencies have technical expertise and can adjust rules faster than Congress as technology changes.",
+                      "Rigid laws can't easily respond to fast-moving AI developments the way agency guidance can.",
+                      "Using a must-pass defense bill to force through unrelated policy can bypass the normal debate such rules deserve."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "science",
+      "region": "US",
+      "source": {
+        "title": "US Lawmakers Block Controversial White House Science Overhaul",
+        "publisher": "Nature",
+        "url": "https://www.nature.com/articles/d41586-026-04068-x"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "White House Plan to Overhaul US Science Funding Faces Congressional Pushback"
+          },
+          "summary": {
+            "en": "This earlier Nature piece covers the original proposal and the first wave of opposition from lawmakers and scientists. It gives the history needed to understand why the final blocking vote mattered so much."
+          },
+          "publisher": "Nature",
+          "url": "https://www.nature.com/articles/d41586-026-02436-1"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "NIH Grant Delays Continue Despite Congressional Funding"
+          },
+          "summary": {
+            "en": "This follow-up shows that even with the overhaul blocked, researchers are still facing slow grant processing at NIH. It's a useful reality check on how much the legislative win actually changed day-to-day science funding."
+          },
+          "publisher": "Nature",
+          "url": "https://nature.com/articles/d41586-026-04062-3"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Congress Says No to Changing How Science Gets Paid For"
+          },
+          "hook": {
+            "en": "The White House wanted to change how the US government hands out money for science research. Lawmakers in Congress said no. So the old system stays the same, at least for now."
+          },
+          "story": {
+            "en": [
+              "Every year, the US government gives out huge piles of money to scientists. This money helps pay for research on diseases, space, computers, and more.",
+              "Two big agencies that hand out this money are called the NIH and the NSF. Scientists apply for a chunk of money, called a grant, to do their experiments.",
+              "The White House wanted to reorganize how this money gets decided and given out. Many scientists worried this could let political appointees, people picked by the President rather than elected, have more control over which research gets funded instead of other scientists deciding.",
+              "Congress blocked the plan. This means the way grants get approved stays the same as before. But even with the fight over, some scientists say their grant paperwork is still moving slowly."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The medicines your doctor uses, and the technology in your home, often started as a grant like this. If the rules about who decides change, it could change which cures and inventions get made first, and which ones might never happen at all."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "grant"
+              },
+              "def": {
+                "en": "A grant is money the government gives to a scientist so they can do their research."
+              }
+            },
+            {
+              "term": {
+                "en": "political appointee"
+              },
+              "def": {
+                "en": "A political appointee is a person chosen for their job by a leader like the President, instead of being elected or hired through the usual process."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should elected leaders get more say over which science projects receive money, or should scientists decide that among themselves?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Leaders should have more say"
+                  },
+                  "points": {
+                    "en": [
+                      "Leaders are chosen by voters, so they represent what the public wants studied.",
+                      "Leaders can see the big picture across the whole country, not just one lab.",
+                      "If something goes wrong with how money is spent, voters can remove the leaders who allowed it."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Scientists should decide"
+                  },
+                  "points": {
+                    "en": [
+                      "Scientists understand which questions are most important to study and which ideas will actually work.",
+                      "If leaders choose, they might pick projects that sound good for politics rather than the ones that help people most.",
+                      "Science often takes a long time, and leaders change jobs too often to guide it well."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair for Congress to block a plan made by the White House, even though people voted for the President too?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, Congress should be able to block it"
+                  },
+                  "points": {
+                    "en": [
+                      "Congress is also elected by the people, so they represent voters just as much as the President does.",
+                      "Having two groups check each other's plans can stop one leader from making a mistake that affects millions of people.",
+                      "If many scientists and experts warned the plan was risky, it makes sense for someone to be able to stop it."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, the President's plan should go forward"
+                  },
+                  "points": {
+                    "en": [
+                      "The President was elected to lead the country and should be able to make changes they promised.",
+                      "When Congress blocks plans, it can slow down decisions that might actually help science move faster.",
+                      "Too much blocking can mean nothing ever changes, even when change is needed."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Congress Says No to White House Plan to Reshape How Science Gets Funded"
+          },
+          "hook": {
+            "en": "The White House wanted to restructure how the US government decides which scientific research gets paid for. Lawmakers in Congress blocked it, keeping the current system at agencies like the National Institutes of Health and the National Science Foundation in place. It was the end of a fight that had been running for months."
+          },
+          "story": {
+            "en": [
+              "Every year, the US government hands out tens of billions of dollars to scientists — money for cancer research, climate studies, vaccine development, basic physics, and thousands of other projects. That money flows through agencies like the National Institutes of Health (NIH), which funds medical research, and the National Science Foundation (NSF), which funds a broader range of science and engineering. Decisions about which specific projects get funded are usually made through peer review: panels of scientists evaluate proposals and recommend which ones are worth the money.",
+              "Earlier this year, the White House proposed changing how this whole system works. The exact details varied as the plan evolved, but the core worry among scientists and science advocacy groups was consistent: the overhaul could have pulled funding decisions away from the agencies and scientific review panels that currently make them, and given more control to political appointees — officials chosen by the President rather than career scientists or civil servants. Critics argued this could let politics, rather than scientific merit, decide which research gets money.",
+              "Congress has now rejected that plan. Because federal agencies run on budgets that Congress itself approves each year, lawmakers can refuse to fund a restructuring even if the White House wants it — and that is effectively what happened here. The existing funding framework at NIH, NSF, and related agencies stays in place for now, meaning the system of scientist-led review panels deciding which research gets funded continues largely as it has for decades.",
+              "This outcome is reported here through Nature, a leading science journal that has been tracking this fight closely since it began. No other independently owned outlet has yet reported on this specific result, so this account rests on a single newsroom's reporting — a point worth keeping in mind, even though Nature is considered a serious, primary source on science policy rather than a tabloid chasing a headline.",
+              "Blocking the overhaul did not fix everything. A related Nature report notes that NIH grant-processing delays — the time between a scientist applying for funding and actually receiving it — have continued even after this legislative fight was resolved. That suggests some of the disruption scientists worried about was already happening on the ground, separate from the bigger structural battle in Washington, and that winning the political fight doesn't automatically restore smooth day-to-day operations."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Federal science funding shapes which new medicines, technologies, and basic discoveries eventually reach the public — the vaccines, phone cameras, and GPS systems you use trace back to this kind of research. This fight was really about a bigger question: should decisions about what counts as good science be made mainly by scientists, or should elected officials and their appointees have more direct say?"
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "NIH / NSF"
+              },
+              "def": {
+                "en": "The National Institutes of Health and National Science Foundation are the two biggest US government agencies that give out money for scientific research."
+              }
+            },
+            {
+              "term": {
+                "en": "Political appointee"
+              },
+              "def": {
+                "en": "A government official chosen directly by the President or other elected leaders, rather than a career scientist or civil servant hired through normal job processes."
+              }
+            },
+            {
+              "term": {
+                "en": "Overhaul"
+              },
+              "def": {
+                "en": "A major restructuring or redesign of how something works, in this case how federal science funding decisions get made."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should decisions about which scientific research gets funded rest mainly with independent scientists, or should elected officials have more direct influence?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Keep it with scientists"
+                  },
+                  "points": {
+                    "en": [
+                      "Scientists on review panels have the expertise to judge which research is actually likely to produce useful, accurate results.",
+                      "Political control risks funding research for popularity or ideology rather than scientific merit.",
+                      "Independence from politics protects long-term projects, like decades-long disease studies, from being cut when administrations change."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Give elected officials more say"
+                  },
+                  "points": {
+                    "en": [
+                      "Elected officials are accountable to voters in a way that unelected scientific panels are not, and public money arguably deserves public accountability.",
+                      "Scientific communities can develop their own blind spots or orthodoxies that outside oversight might catch.",
+                      "Taxpayer priorities — like funding research on specific diseases or technologies the public cares about — might get overlooked by panels focused purely on scientific interest."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should Congress be able to block a President's plan to reorganize federal agencies, even when that President was elected on promises to change how government works?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Congress should be able to block it"
+                  },
+                  "points": {
+                    "en": [
+                      "Congress controls the budget specifically so that no single branch of government can unilaterally reshape how public money is spent.",
+                      "Major structural changes to institutions like NIH affect research for decades, so they deserve broader debate than one administration's preference.",
+                      "Checks like this prevent any President from concentrating too much control over something as consequential as scientific funding."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "The President should have more freedom to act"
+                  },
+                  "points": {
+                    "en": [
+                      "Voters elected the President partly on promises about how government should be run, including reforming slow or bureaucratic systems.",
+                      "Congressional gridlock can block needed modernization simply because change is unpopular with entrenched interests.",
+                      "A President who can't follow through on structural promises may struggle to actually deliver the platform voters chose."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
