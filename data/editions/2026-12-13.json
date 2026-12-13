@@ -1,0 +1,797 @@
+{
+  "date": "2026-12-13",
+  "window": {
+    "start": "2026-12-12T12:00:00-07:00",
+    "end": "2026-12-13T12:00:00-07:00",
+    "label": {
+      "en": "News from Saturday 12:00 PM to Sunday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-13T12:19:14-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "Government shutdown averted as Trump signs funding bill",
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/government-shutdown-senate-house/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Trump signs funding bill to avoid government shutdown"
+          },
+          "summary": {
+            "en": "CNBC's account confirms the signing and timeline, filling in details on which agencies get full-year funding versus a stopgap.\n\nUseful for readers who want the signing ceremony details rather than just the vote tallies."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html"
+        },
+        {
+          "title": {
+            "en": "Trump signs temporary spending bill to avert government shutdown"
+          },
+          "summary": {
+            "en": "Bloomberg's report adds market and agency-by-agency context on what the stopgap funding actually covers through March 2027.\n\nIt's useful for understanding what happens next when this stopgap expires."
+          },
+          "publisher": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-12/trump-signs-temporary-spending-bill-to-avert-government-shutdown"
+        },
+        {
+          "title": {
+            "en": "14 senators vote no on funding bill"
+          },
+          "summary": {
+            "en": "The Hill breaks down exactly which senators voted against the bill and why, including the Iran-war objections from Democrats and spending objections from Republicans.\n\nUseful for readers who want the specific names and reasons behind the dissenting votes."
+          },
+          "publisher": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6276626-14-senators-vote-no-funding-bill/"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Congress Keeps the Government Running — But Only Until Spring"
+          },
+          "hook": {
+            "en": "On Saturday, President Trump signed a bill so the U.S. government would not have to shut down. Lawmakers in Congress had been arguing for months about how to spend money. The new bill fixes some of that money problem for years, but other parts are only fixed until March — so the argument isn't really over."
+          },
+          "story": {
+            "en": [
+              "Imagine your family argues about allowance money for so long that nobody gets paid. That's close to what a 'government shutdown' means — when Congress can't agree on a budget, parts of the government stop working and workers don't get paid.",
+              "This time, Congress agreed just in time. On Friday night, the Senate voted 82 to 14 to pass the bill — like 82 kids in a class raising their hands yes, and only 14 saying no. The House of Representatives had already voted yes earlier that week, by an even bigger margin.",
+              "The bill pays for the military, veterans' programs, and Congress itself all the way through 2027. But most other parts of the government — things like parks, science agencies, and other departments — are only paid for until March 19. After that, lawmakers have to agree all over again.",
+              "Not everyone was happy. Some lawmakers voted no because they were upset about how the government has handled a conflict involving Iran. Others voted no because they think the government is spending too much money overall."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When the government shuts down, things you might not even notice stop working — national parks close, some workers don't get paid, and services slow down. This bill means that won't happen right now, but the same fight is going to happen again in just a few months, around March."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "government shutdown"
+              },
+              "def": {
+                "en": "When Congress can't agree on a budget, so parts of the government have to stop working until they do."
+              }
+            },
+            {
+              "term": {
+                "en": "Congress"
+              },
+              "def": {
+                "en": "The group of elected lawmakers — made up of the Senate and the House of Representatives — who decide how the U.S. government spends its money."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If you mostly like a plan but disagree with one part of it, should you vote against the whole thing to make a point?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, vote no"
+                  },
+                  "points": {
+                    "en": [
+                      "Voting no sends a strong message that you won't just go along with something you think is wrong.",
+                      "If nobody ever says no to the parts they dislike, those parts might never get fixed.",
+                      "Standing firm on your beliefs, even when it's inconvenient, shows other people you mean it."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, vote yes anyway"
+                  },
+                  "points": {
+                    "en": [
+                      "Voting no on the whole plan means you also lose the good parts that help lots of people.",
+                      "It's often better to fix the one bad part separately instead of blocking everything.",
+                      "Keeping important things running for everyone matters more than making a single point."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it better to fix a big problem for just a little while now, or wait longer and try to fix the whole thing at once?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Fix it now, even if it's short"
+                  },
+                  "points": {
+                    "en": [
+                      "A short fix stops immediate trouble right away, like paying workers so they're not left without money.",
+                      "It buys time to think carefully instead of rushing a decision that affects millions of people.",
+                      "Something is better than nothing — a partial answer still helps today."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait and solve it all at once"
+                  },
+                  "points": {
+                    "en": [
+                      "Fixing it only partway means everyone has to go through the same stressful argument again soon.",
+                      "Short fixes can make people feel unsure about the future, since nothing is really settled.",
+                      "Solving the whole problem at once saves time and energy instead of repeating the fight."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Congress Averts a Shutdown — But Only Until Spring"
+          },
+          "hook": {
+            "en": "After months of gridlock, President Trump signed a government funding bill on Saturday that keeps federal agencies open and paid. The Senate passed it 82-14 the night before, and the House had approved it 344-74 earlier in the week. But the deal only fully settles about two-thirds of the federal budget — the rest is funded on a temporary basis that expires in March, meaning this fight isn't over, just paused."
+          },
+          "story": {
+            "en": [
+              "The United States government runs on money that Congress has to approve every year, agency by agency, in what's called the appropriations process. If lawmakers miss the deadline and don't pass new funding, a shutdown happens: federal agencies have to stop anything that isn't considered essential, hundreds of thousands of federal workers go without pay until it's resolved, and things people rely on — from national parks to food safety inspections to passport processing — slow down or stop. That was the threat hanging over Washington for months, until this bill passed on Friday and Trump signed it into law Saturday.",
+              "The deal isn't one clean solution, though — it's a patchwork. Three parts of the government got a real, full-year settlement through fiscal year 2027: Congress's own operations, military construction projects, and the Department of Veterans Affairs, which runs healthcare and benefits for military veterans. Everything else — the much larger remaining chunk of federal spending, covering agencies like the ones that handle education, housing, and most domestic programs — only got what's called a stopgap or continuing resolution. That's a temporary patch that keeps money flowing at existing levels without Congress actually deciding on a new budget. This one runs out on March 19, 2027.",
+              "That distinction matters because it means roughly a third of all federal spending is still unresolved. Nothing was permanently fixed for those agencies; lawmakers just agreed not to fight about it for a few more months. That buys time, but it also guarantees a near-identical standoff will resurface in the spring, with the same pressure to strike a deal before funding runs out again — or risk the shutdown everyone just avoided.",
+              "The vote split in an unusual way. Ten Democrats voted no, but not over the money itself — they objected to how the Trump administration has handled a military conflict involving Iran, and used this funding vote as a chance to register that objection, since enough other votes meant the bill would pass regardless. Four Republicans voted no for the opposite kind of reason: they thought the bill spent too much money overall and wanted deeper cuts. Both groups were willing to vote against a bill that most of Congress, including their own parties, ultimately supported.",
+              "This whole episode caps months of negotiation that had repeatedly threatened to end in a shutdown — the kind of standoff that's become increasingly common in recent years as the two parties disagree over spending priorities. The bill signed Saturday removes that immediate danger, but it doesn't settle the deeper disagreement over how much the federal government should spend and on what. That argument simply moves to March."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When Congress can't agree on a budget, the effects aren't abstract — federal employees miss paychecks, government offices and services people depend on can close, and uncertainty ripples through the economy. This bill avoids that for now, but because only part of the budget is settled, the same anxiety about a possible shutdown will return by spring, affecting plans that depend on federal programs running smoothly, from financial aid processing to park visits to veterans' services."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Shutdown"
+              },
+              "def": {
+                "en": "When Congress fails to approve funding in time, forcing many federal agencies to stop non-essential work and leaving many federal employees unpaid until it's resolved."
+              }
+            },
+            {
+              "term": {
+                "en": "Continuing resolution (stopgap bill)"
+              },
+              "def": {
+                "en": "A temporary funding measure that keeps government agencies running at current spending levels without Congress passing a full, new annual budget."
+              }
+            },
+            {
+              "term": {
+                "en": "Appropriations"
+              },
+              "def": {
+                "en": "The formal process by which Congress decides exactly how much money each federal agency gets for the year."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it better for Congress to keep passing short-term funding patches rather than holding out for a full, final budget deal?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes — pragmatic compromise"
+                  },
+                  "points": {
+                    "en": [
+                      "It avoids the real, immediate harm of a shutdown, like unpaid workers and halted services, while talks continue.",
+                      "It lets parts of government that need long-term certainty, like veterans' healthcare, get settled even while bigger disputes continue elsewhere.",
+                      "Buying time without forcing an artificial crisis gives negotiators room to find an actual compromise instead of a rushed one."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No — it's poor governance"
+                  },
+                  "points": {
+                    "en": [
+                      "Agencies funded only a few months at a time can't plan budgets, hire staff, or commit to projects with any confidence.",
+                      "Repeated stopgaps don't resolve anything; they just delay the same political fight to a new deadline, over and over.",
+                      "Last-minute stopgap deals get negotiated by a handful of leaders under time pressure, cutting out the normal, more careful committee process."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Was it reasonable for lawmakers to vote against this funding bill over an unrelated issue, like the Iran conflict, rather than the funding itself?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes — a legitimate protest vote"
+                  },
+                  "points": {
+                    "en": [
+                      "A vote is one of the few tools an individual lawmaker has to publicly register serious disagreement on matters like the use of military force."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No — it muddies accountability"
+                  },
+                  "points": {
+                    "en": [
+                      "Funding votes should be about funding; mixing in unrelated foreign policy disputes makes it unclear what voters are actually being told.",
+                      "It risks making it look like a lawmaker opposes keeping the government open, when the real objection is about something else entirely.",
+                      "Treating routine funding votes as leverage for unrelated grievances sets a precedent that could make future shutdowns more likely, not less."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "business",
+      "region": "CN",
+      "source": {
+        "title": "AI Bust Threat Gets Xi's Attention as China Faces Off Against US",
+        "publisher": "Bloomberg News (via Yahoo Finance)",
+        "url": "https://finance.yahoo.com/economy/policy/articles/ai-bust-threat-gets-xi-050001762.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Chip export controls folded into defense bill"
+          },
+          "summary": {
+            "en": "CNBC's independent reporting explains the US side of the standoff -- how new AI-chip export controls ended up inside the defense policy bill after the Nvidia scrutiny.\n\nIt gives readers the policy mechanics behind China's threatened countermeasures."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/chip-export-controls-defense-bill-congress.html"
+        },
+        {
+          "title": {
+            "en": "China threatens countermeasures if US passes sweeping new tech controls"
+          },
+          "summary": {
+            "en": "This is Beijing's own framing of the dispute, reported by a Hong Kong outlet owned by China's Alibaba Group, so it should be read as how that side presents its case rather than a neutral account.\n\nIt's useful for seeing the Chinese government's stated justification directly."
+          },
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/economy/china-economy/article/3377635/china-threatens-countermeasures-if-us-passes-sweeping-new-tech-controls"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "China's Leaders Get Nervous About Their Big Bet on AI"
+          },
+          "hook": {
+            "en": "China has been spending huge amounts of money trying to build the smartest computers in the world, called AI. But lately, the value of China's AI companies has dropped by an enormous amount, and even China's leader, Xi Jinping, is said to be worried. At the same time, the United States is making new rules that could stop American companies from selling China the special computer chips that power AI."
+          },
+          "story": {
+            "en": [
+              "China has been racing to build artificial intelligence, or AI — computer programs smart enough to write, draw, or make decisions almost like a person. Chinese companies and the government have poured money into this race, hoping to catch up with the United States.",
+              "But something has gone wrong. Since June, the value of China's AI and tech companies has dropped by about $1.7 trillion. That's such a huge number it's hard to picture — if you spent one million dollars every single day, it would take you almost 5,000 years to spend that much. Tencent, one of China's biggest tech companies, has now lost money two quarters (three-month periods) in a row.",
+              "Meanwhile, the U.S. Congress has been writing new rules that would make it harder for American companies to sell China the special computer chips AI needs to run. These rules came together after questions were raised about Nvidia, a major American chip company, and its dealings with China. China's government has warned it might fight back if these rules become law.",
+              "Nobody knows for sure if China's AI slowdown is just a bump in the road, or the start of a bigger problem. This story comes from one news organization, Bloomberg, so it's one account of what's happening — not yet confirmed by everyone."
+            ]
+          },
+          "why_it_matters": {
+            "en": "AI is already showing up in things kids use, like video game characters, translation apps, and voice assistants. If two of the world's biggest countries slow down or fight over AI and the computer chips that power it, it could change how fast new technology reaches your phone, your games, or even your school."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "AI chip"
+              },
+              "def": {
+                "en": "A special, powerful computer chip built to run artificial intelligence programs, kind of like a super-strong brain for a computer."
+              }
+            },
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Rules a government makes that stop certain products, like powerful computer chips, from being sold to another country."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a country be allowed to stop selling its best inventions to another country it doesn't fully trust?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's fair to protect your own ideas"
+                  },
+                  "points": {
+                    "en": [
+                      "If you built something amazing, you get to choose who you share it with, just like a toy you made yourself.",
+                      "A country might worry the other country could use the invention in ways that hurt people.",
+                      "Keeping your best ideas to yourself for a while can help you stay ahead and keep inventing more."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, sharing and trading should stay open"
+                  },
+                  "points": {
+                    "en": [
+                      "Blocking trade can make both countries poorer and slow down good inventions for everyone.",
+                      "It can feel unfair to punish an entire country for the actions of its leaders.",
+                      "When countries stop trading and talking, it can make them more like rivals than friends, which isn't good for anyone."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it okay for a country to spend enormous amounts of money on something risky, like a new technology, even if it might not pay off?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, big risks can lead to big rewards"
+                  },
+                  "points": {
+                    "en": [
+                      "Many great inventions, like airplanes or the internet, needed huge investment before anyone knew if they'd work.",
+                      "If a country waits until something is 100% safe to try, it might fall behind everyone else.",
+                      "Even if some money is lost, what's learned along the way can still be useful later."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that's too much to risk"
+                  },
+                  "points": {
+                    "en": [
+                      "That money could have been spent on things people need right now, like schools or hospitals.",
+                      "If the investment fails, many workers and companies could be hurt all at once.",
+                      "Spending so much on one big bet means other good ideas might not get a chance."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "China's Leaders Get Nervous Their AI Spending Boom Could Go Bust"
+          },
+          "hook": {
+            "en": "Chinese tech and AI-related stocks have lost about $1.7 trillion in value since June, and the giant company Tencent has now posted a second straight quarter of negative free cash flow — meaning it's burning through more money than it's bringing in. Bloomberg News reports that Xi Jinping and other top Chinese officials are increasingly worried their country's huge bet on artificial intelligence might be cracking. The worry lands just as the US Congress moves to tighten rules on selling advanced AI chips to China."
+          },
+          "story": {
+            "en": [
+              "For the past few years, China's biggest tech companies have poured enormous sums into artificial intelligence — building data centers, training AI models, and buying as many advanced computer chips as they could get their hands on, despite US restrictions. That spending helped drive Chinese tech stocks to huge valuations. Since June, though, those same stocks have shed roughly $1.7 trillion in combined value — a number close to the entire economy of a country like Australia disappearing from the market in a few months.",
+              "One sign of the strain: Tencent, one of China's largest and most powerful tech companies, has now reported negative free cash flow for two quarters running. Free cash flow is the money a company has left over after paying for its operations and investments — it's the cash a business could actually spend, save, or return to shareholders. When that number goes negative for a company as large and established as Tencent, it means the firm is spending far more on things like AI infrastructure than it's earning back, at least for now. According to Bloomberg's reporting, this kind of pressure is part of why Chinese leadership is watching the AI sector nervously — a boom built on heavy borrowing and spending can turn into a bust if the payoff doesn't arrive fast enough to cover the bills.",
+              "The timing makes things more complicated. In the United States, Congress has combined four separate pieces of legislation — the AI Overwatch Act, the Chip Security Act, the MATCH Act, and the Remote Access Security Act — into the annual defense policy bill, a massive piece of legislation that funds the US military and often carries other unrelated measures along with it because it's considered must-pass. Together, these four measures would tighten controls on exporting advanced AI chips to China and increase scrutiny of US chip companies' dealings there. The push follows scrutiny of Nvidia CEO Jensen Huang, whose company makes the advanced chips most prized for AI, over his business relationships with Chinese firms.",
+              "China's commerce ministry has responded by threatening unspecified \"countermeasures\" if these export controls become law — language that typically signals possible retaliation through trade restrictions, but without saying what exactly that would involve. Vague threats like this are often deliberate: they keep options open and pressure the other side without committing to a specific fight. It's worth noting that essentially all of this reporting traces back to a single Bloomberg News story, which has then been republished or summarized by outlets including Yahoo Finance and the Japan Times. That doesn't make it untrue, but it means there isn't yet independent confirmation from a separate newsroom — readers should treat it as one organization's account of events inside Chinese leadership circles, which are notoriously hard for any outside reporter to access directly.",
+              "At the center of all this sits a genuine disagreement among people who follow the AI industry closely. One reading is that China's AI spending slowdown is simply a correction — markets overheated, and now they're cooling to a more sustainable level before growth resumes. The other reading is that this is the start of something more structural: a sign that heavy AI spending in China can't keep pace with the US, especially if chip export controls tighten further, and that the retreat will continue rather than reverse. Nobody outside the room where Xi Jinping and his advisers are having these conversations knows for certain which it is yet."
+            ]
+          },
+          "why_it_matters": {
+            "en": "AI chips and the companies that make them sit at the center of a competition between the US and China that affects everything from your phone's apps to future jobs in tech and science. Whether China's AI spending keeps slowing or bounces back — and whether the US tightens chip exports further — will shape which country's companies build the AI tools the rest of the world ends up using."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "free cash flow"
+              },
+              "def": {
+                "en": "The money a company has left over after paying for its day-to-day operations and investments — essentially the cash it could actually spend, save, or give back to shareholders."
+              }
+            },
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict selling certain goods, like advanced computer chips, to other countries, usually for national security reasons."
+              }
+            },
+            {
+              "term": {
+                "en": "defense policy bill"
+              },
+              "def": {
+                "en": "A major annual US law that funds the military but often has unrelated measures attached to it, because it's considered too important for Congress not to pass."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is China's AI stock slide a warning sign of a real bubble popping, or just a normal correction after a period of overexcitement?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "This is a real bubble bursting"
+                  },
+                  "points": {
+                    "en": [
+                      "A company as large and established as Tencent posting negative free cash flow for two straight quarters suggests spending has outrun actual returns.",
+                      "A $1.7 trillion drop in value across an entire sector is a scale of loss that doesn't usually happen in a healthy, temporary dip.",
+                      "AI infrastructure requires years of expensive investment before it pays off, and leadership-level anxiety suggests insiders see the math not working."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "This is a normal market correction"
+                  },
+                  "points": {
+                    "en": [
+                      "Fast-growing tech sectors routinely overshoot and then settle back to more realistic valuations without the underlying technology being a failure.",
+                      "One or two bad quarters of cash flow at a single company doesn't prove an entire industry's business model is broken.",
+                      "Heavy early investment followed by a slowdown is a common pattern in major technology shifts, from railroads to the internet, and most of those technologies still succeeded long-term."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the US tighten export controls on AI chips to China, even if doing so pushes China to build its own chip industry faster?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, tighten the controls"
+                  },
+                  "points": {
+                    "en": [
+                      "Advanced AI chips have military and security applications, and slowing China's access limits how fast it can build those capabilities.",
+                      "Keeping the most powerful chips out of Chinese hands preserves a US technological edge while that edge still exists.",
+                      "Clear legal rules, rather than ad hoc deals, give US companies certainty about what they are and aren't allowed to sell."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, or at least not this aggressively"
+                  },
+                  "points": {
+                    "en": [
+                      "Export controls can accelerate the very outcome they're meant to prevent, by forcing China to invest heavily in building chips domestically rather than depending on others.",
+                      "Restricting sales costs US chip companies, like Nvidia, significant revenue and market share in one of the world's largest tech markets.",
+                      "Once China achieves chip self-sufficiency, which tighter controls encourage, the US loses the leverage that export dependence currently gives it."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "society",
+      "region": "US",
+      "source": {
+        "title": "Milwaukee shooting at Islamic Dawa Center leaves one dead",
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/milwaukee-shooting-islamic-dawa-center-police/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Milwaukee Muslim community honors 21-year volunteer security guard"
+          },
+          "summary": {
+            "en": "ABC News covers the vigil for the victim and includes President Trump's reaction, giving the human and political aftermath of the attack.\n\nUseful for understanding how the community is responding and processing the loss."
+          },
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/milwaukee-muslim-community-honors-21-year-volunteer-security/story?id=138876098"
+        },
+        {
+          "title": {
+            "en": "What we know about the deadly Milwaukee Islamic Dawa Center shooting"
+          },
+          "summary": {
+            "en": "NBC News lays out a clear timeline and known facts about the shooter, the victims, and police response in one roundup.\n\nIt's a useful single reference for readers who want the full sequence of events."
+          },
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/know-deadly-milwaukee-islamic-dawa-center-shooting-rcna614164"
+        },
+        {
+          "title": {
+            "en": "Trump says Milwaukee mosque shooting 'terrible thing'"
+          },
+          "summary": {
+            "en": "This Qatar state-funded outlet's report adds the president's direct quote and international framing of the attack, though it should be read knowing the outlet's government ownership.\n\nIt's included for the added detail on Trump's specific remarks, not as the primary account."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/13/trump-says-milwaukee-mosque-shooting-terrible-thing"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Longtime Mosque Guard Was Killed Protecting His Community"
+          },
+          "hook": {
+            "en": "On Friday, December 11, a 19-year-old man opened fire at a mosque in Milwaukee, Wisconsin. He wore body armor and had swastikas, a Nazi symbol, on his clothes. He killed one man and wounded another before a bystander with a gun stopped him. The man who died had guarded that mosque as a volunteer for 21 years."
+          },
+          "story": {
+            "en": [
+              "The attack happened at the Islamic Dawah Center, a mosque where Muslims gather to pray. Police say the attacker picked this place on purpose because he hated Muslims. He had written things online that showed he followed neo-Nazi beliefs, a kind of hatred linked to the Nazis, a group that killed millions of people during World War II.",
+              "A bystander carrying a gun shot the attacker before he could hurt anyone else. The man who was killed had worked as a volunteer security guard at the mosque for 21 years, longer than most kids have been alive. He had kept the building and the people inside it safe for two decades.",
+              "A few days later, the Milwaukee Muslim community held a vigil, a quiet gathering with candles, to remember him. They reopened the mosque's doors so people could pray together again. President Trump called the attack \"a terrible thing.\"",
+              "Police are still investigating whether the shooter acted completely alone, or whether other people online shared his hateful ideas and helped shape his plans."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Places like mosques, churches, and synagogues are supposed to feel as safe as your own school or home. This story shows both how fragile that safety can be and how a community pulls together to protect it anyway, the way a volunteer guard did for 21 years without anyone making him."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "neo-Nazi"
+              },
+              "def": {
+                "en": "Someone who follows the same hateful beliefs as the Nazis, a group from the 1930s and 40s that tried to wipe out entire groups of people."
+              }
+            },
+            {
+              "term": {
+                "en": "vigil"
+              },
+              "def": {
+                "en": "A quiet gathering, often with candles, where people come together to remember someone who died or something sad that happened."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Was it right that an ordinary person carrying a gun was the one who stopped the attacker?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it was right"
+                  },
+                  "points": {
+                    "en": [
+                      "The bystander likely saved more lives by stopping the shooter quickly.",
+                      "Police cannot be everywhere at once, so someone nearby had to act.",
+                      "Many people believe protecting your community yourself is a brave and responsible thing to do."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it was risky"
+                  },
+                  "points": {
+                    "en": [
+                      "More guns in a crowded place can make a dangerous moment even more dangerous.",
+                      "An armed bystander could have accidentally hurt an innocent person in the chaos.",
+                      "Relying on ordinary people to stop violence means society hasn't solved the bigger problem."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should people be watched more closely if they write hateful things online, even before they hurt anyone?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, watch closely"
+                  },
+                  "points": {
+                    "en": [
+                      "Catching warning signs early could stop an attack before it happens.",
+                      "Hateful writing online sometimes comes before real violence, so it's a useful clue.",
+                      "Protecting innocent people matters more than protecting someone's right to post hateful words."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that goes too far"
+                  },
+                  "points": {
+                    "en": [
+                      "Punishing people for words and beliefs before they commit a crime isn't fair.",
+                      "Watching everyone's private writing could wrongly target innocent people who never meant harm.",
+                      "Freedom to think and write, even unpopular things, is something many people believe should be protected."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "A Gunman Attacked a Mosque in Milwaukee. An Armed Bystander Stopped Him."
+          },
+          "hook": {
+            "en": "On Friday, December 11, a 19-year-old man wearing body armor and swastikas opened fire at the Islamic Dawah Center in Milwaukee. He killed one person and wounded another before a bystander carrying a gun shot him dead. Police say the attack was aimed specifically at Muslims, and that the shooter had written online about neo-Nazi and 'accelerationist' beliefs — the idea that violence can speed up the collapse of society."
+          },
+          "story": {
+            "en": [
+              "The man killed had guarded the Islamic Dawah Center as a volunteer for 21 years. He was there, as he had been for two decades, when the gunman arrived dressed for a fight: body armor under clothing marked with swastikas, the symbol of Nazi Germany still used today by white-supremacist groups. Another person was wounded in the attack. The shooting ended when an armed bystander returned fire and killed the gunman.",
+              "Milwaukee police described the attack as targeted — meaning the mosque wasn't chosen at random, but because it was a Muslim place of worship. Investigators say the suspect had left behind writings expressing neo-Nazi views and 'accelerationist' ideas, a belief held by some extremists that random violence against minorities can push society toward collapse, which they imagine would let them rebuild it along racist lines. It's the same ideology that has motivated several mass shootings at synagogues, mosques, and other houses of worship over the past decade.",
+              "President Trump addressed the shooting on Saturday, calling it 'a terrible thing.' His comment was brief, and some community members and commentators noted it lacked the kind of extended condemnation of white-supremacist violence that follows some other attacks — though others point out presidents often keep early statements short while details are still emerging.",
+              "In the days afterward, Milwaukee's Muslim community held a vigil for the man who died, and the center reopened its doors rather than close in fear. Community leaders framed the reopening as a deliberate statement: that the center would keep functioning as a place of worship and gathering despite the attack.",
+              "What investigators haven't yet nailed down is how isolated the shooter really was. His online writings suggest he was steeped in a wider internet subculture of accelerationist extremism, but it's unclear whether he was in direct contact with others who share his ideology, or whether he planned and acted entirely alone after absorbing content from forums and chat groups. That distinction matters for law enforcement trying to figure out whether more attacks might be coming from the same network."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Attacks on houses of worship aren't just violence against the people inside — they're meant to make an entire community feel unsafe practicing their faith in public. How a country responds, through its leaders' words, its laws, and whether communities reopen their doors, shapes whether that fear sticks or fades."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "accelerationism"
+              },
+              "def": {
+                "en": "A belief held by some extremists that random violence can speed up the collapse of society, which they hope to rebuild along racist lines."
+              }
+            },
+            {
+              "term": {
+                "en": "targeted attack"
+              },
+              "def": {
+                "en": "An attack aimed at a specific person or group on purpose, rather than at random."
+              }
+            },
+            {
+              "term": {
+                "en": "vigil"
+              },
+              "def": {
+                "en": "A gathering, often at night with candles, where people come together to mourn or show support after a tragedy."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the attacker's writings and manifesto be made public, or kept hidden from view?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Make it public"
+                  },
+                  "points": {
+                    "en": [
+                      "The public has a right to understand the ideology behind an attack so they can recognize warning signs in others.",
+                      "Researchers and law enforcement use these writings to trace networks and prevent future attacks.",
+                      "Hiding the material can look like covering up the true scale of extremist violence."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Keep it hidden"
+                  },
+                  "points": {
+                    "en": [
+                      "Many attackers like this one want attention and publicity, and publishing their words gives them exactly what they wanted.",
+                      "Manifestos have inspired copycat attackers who study previous shooters' writings as a blueprint.",
+                      "The victims and their community deserve the story to be about them, not about the killer's ideas."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Does this shooting show that armed self-defense protects communities, or that easy access to guns makes attacks like this possible in the first place?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Armed self-defense worked"
+                  },
+                  "points": {
+                    "en": [
+                      "An armed bystander stopped the attacker before he could kill more people.",
+                      "Communities facing targeted hate crimes may feel safer knowing they can defend themselves rather than waiting for police to arrive.",
+                      "Taking away the right to carry a weapon wouldn't have stopped the gunman himself from getting one."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Easy gun access enabled the attack"
+                  },
+                  "points": {
+                    "en": [
+                      "The shooter himself was only able to carry out a mass attack because he could legally obtain a gun and body armor.",
+                      "Relying on armed civilians to stop attacks means tragedy only gets interrupted, not prevented.",
+                      "Countries with stricter gun laws see far fewer attacks like this one overall."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
