@@ -1,0 +1,811 @@
+{
+  "date": "2026-12-14",
+  "window": {
+    "start": "2026-12-13T12:00:00-07:00",
+    "end": "2026-12-14T12:00:00-07:00",
+    "label": {
+      "en": "News from Sunday 12:00 PM to Monday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-14T12:13:25-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "GLOBAL",
+      "source": {
+        "title": "What to know as G20 summit kicks off at Trump's Doral, Florida, resort",
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Trump hosting global leaders, including Xi Jinping, for G20 summit at his Florida resort"
+          },
+          "summary": {
+            "en": "This piece lays out who is attending the summit and why Trump chose his own resort as host venue, and which leaders are skipping it."
+          },
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "G20 summit live updates: Trump hosts Xi, Modi and other world leaders in Florida, Putin to appear virtually"
+          },
+          "summary": {
+            "en": "A running account of events as the summit unfolds, useful for tracking what actually happens between the leaders hour by hour."
+          },
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-russia-putin-china-xi-democrats-congress-live-updates-rcna614429"
+        },
+        {
+          "title": {
+            "en": "Xi Jinping lands in Miami for G20, fourth Trump meeting takes centre stage"
+          },
+          "summary": {
+            "en": "A Chinese-state-linked outlet's framing of the summit, useful for understanding how Beijing wants the Trump-Xi relationship portrayed, though readers should note the publisher is owned by a Chinese conglomerate with ties to the mainland.\n"
+          },
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/us/article/3377911/xi-jinping-lands-miami-g20-fourth-trump-meeting-takes-centre-stage"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "World Leaders Meet at a Golf Course Owned by the US President"
+          },
+          "hook": {
+            "en": "Once a year, leaders from 20 of the world's most powerful countries meet to talk about money, trade, and big problems. This year, President Trump hosted the meeting at Doral, his own golf resort in Florida. China's leader came in person. Russia's leader only joined by video screen, and a few leaders were not invited at all."
+          },
+          "story": {
+            "en": [
+              "Twenty of the world's biggest countries have a yearly meeting called the G20. Think of it like 20 team captains sitting down to agree on rules that affect everyone's games. They talk about things like prices, jobs, and how countries treat each other.",
+              "This year the meeting happened somewhere strange. President Trump held it at Doral, a golf resort in Florida that he personally owns. Usually these meetings happen in government buildings, not at a business that makes money for the host.",
+              "China's leader, Xi Jinping, flew all the way to Florida to attend in person. He and Trump planned a private meeting the next day, just the two of them. Russia's leader, Vladimir Putin, did not travel there at all. He joined only through a video call screen.",
+              "A few leaders were missing completely. Saudi Arabia's crown prince did not come, and South Africa's president, Cyril Ramaphosa, was reportedly told he could not attend."
+            ]
+          },
+          "why_it_matters": {
+            "en": "These leaders decide things that change prices in stores, like how much your family's phone or sneakers cost, because countries trade goods with each other. When powerful leaders get along or don't, it can mean peace or arguments that last for years. Where and how these meetings happen shows who has power and who gets left out of big decisions."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "G20"
+              },
+              "def": {
+                "en": "A yearly meeting of leaders from 20 of the world's largest and most powerful countries."
+              }
+            },
+            {
+              "term": {
+                "en": "summit"
+              },
+              "def": {
+                "en": "A big meeting where important leaders come together to talk about serious problems."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair for a president to hold a world meeting at a resort he personally owns?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's fine"
+                  },
+                  "points": {
+                    "en": [
+                      "The president already has lots of places he could choose, so why not one he knows well?",
+                      "It might save money compared to building something new for the meeting.",
+                      "Leaders get to decide where they feel comfortable hosting important guests."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "The president could earn money personally from guests staying and spending there.",
+                      "It mixes his private business with his public job, which could confuse people about his reasons.",
+                      "Other countries might feel strange being guests at someone's personal property instead of neutral ground."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it okay that some leaders were left out of this meeting?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's okay"
+                  },
+                  "points": {
+                    "en": [
+                      "The host of a meeting usually gets to decide who comes, just like a birthday party host picks the guest list.",
+                      "Not every country needs to be there every single year for things to get decided.",
+                      "Sometimes leaders skip meetings themselves because of their own reasons, not because they were kept out."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's not okay"
+                  },
+                  "points": {
+                    "en": [
+                      "Big decisions affect everyone, so every country should get a seat at the table.",
+                      "Leaving someone out could be used to punish or pressure a country unfairly.",
+                      "It can make the excluded country feel disrespected on the world stage."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Trump Hosts World Leaders at His Own Golf Resort — and Not Everyone Got an Invite"
+          },
+          "hook": {
+            "en": "This week, President Trump welcomed the leaders of the world's largest economies to a G20 summit held at his own golf resort in Doral, Florida. Chinese President Xi Jinping flew in for a one-on-one meeting with Trump, while Russia's Vladimir Putin only joined by video link. Saudi Arabia's crown prince skipped the event entirely, and South Africa's president, Cyril Ramaphosa, says he was blocked from attending at all."
+          },
+          "story": {
+            "en": [
+              "The G20 is an annual meeting of the leaders of the world's 20 biggest economies — the US, China, the EU, India, Brazil and others — set up after the 2008 financial crisis to coordinate on things like trade, debt and global growth. It rotates hosts each year, and this year it was the United States' turn. What made headlines wasn't the agenda. It was the venue: Trump chose his own commercial golf resort, Trump National Doral, rather than a government building or neutral conference centre.",
+              "That choice matters because a sitting president profiting, even indirectly, from hosting a major international event at his own business raises what's called a conflict of interest — a situation where someone's personal financial stake might influence, or appear to influence, decisions they make in their official role. Hotel rooms, catering, security contracts and resort fees for a summit this size run into the millions, and that money flows through a property Trump owns. Supporters say he's simply using an asset he already has; critics say no president should be in a position to personally benefit from the office.",
+              "The most closely watched moment was a scheduled one-on-one meeting between Trump and Xi — their fourth encounter — with trade tensions between the US and China still simmering under the surface after years of tariffs and export restrictions on each side. Hong Kong's South China Morning Post, an outlet that operates under Chinese government oversight and whose framing of China-related stories should be read with that in mind, described Xi's trip as being essentially *about* that meeting with Trump, with the summit's broader agenda treated as secondary. That's one reading. Another is that personal chemistry between the two leaders can only do so much when the underlying economic disputes — over semiconductors, rare earth minerals, and market access — remain unresolved regardless of who gets along with whom.",
+              "Putin's absence in person was its own signal. He joined only virtually, a choice widely read as connected to the international arrest warrant issued against him by the International Criminal Court over the war in Ukraine, which makes travel to many countries legally risky. Virtual attendance lets him stay part of the conversation without testing whether the US would actually detain or embarrass him — a question nobody wanted to force.",
+              "Then there were the leaders who weren't there by choice or by exclusion. Saudi Arabia's crown prince stayed away without a clearly stated reason. More striking was South Africa's Cyril Ramaphosa, who said he had been barred from attending — a notable move given that G20 summits are built on the idea that major economies, regardless of political disagreements between hosts and guests, show up and talk. Excluding a sitting head of state from a gathering meant to represent the world's economic powers is rare enough that it became a story in its own right, separate from anything on the summit's official agenda."
+            ]
+          },
+          "why_it_matters": {
+            "en": "How global leaders are treated — who gets a seat at the table, who gets excluded, and who profits from hosting — shapes the norms that hold these summits together, and those norms affect everything from trade rules to how conflicts get managed diplomatically. If a thoughtful teenager wants to understand how power actually works between countries, this is a clearer lesson than any textbook: the formal rules of diplomacy bend quite a lot around personal relationships, money, and leverage."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "G20"
+              },
+              "def": {
+                "en": "An annual summit of the leaders of the world's 20 largest economies, created to coordinate on global economic issues like trade and growth."
+              }
+            },
+            {
+              "term": {
+                "en": "Conflict of interest"
+              },
+              "def": {
+                "en": "A situation where someone's personal financial or business interests could influence the decisions they make in an official role."
+              }
+            },
+            {
+              "term": {
+                "en": "Bilateral meeting"
+              },
+              "def": {
+                "en": "A meeting between just two parties — in this case, two national leaders — rather than a larger group discussion."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a president be allowed to host a major international summit at a resort he personally owns and profits from?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's acceptable"
+                  },
+                  "points": {
+                    "en": [
+                      "The government still has to pay for a venue somewhere, and using an existing property the president already owns can be more efficient than building new infrastructure.",
+                      "Plenty of government contracts go to companies with ties to officials; the key safeguard is disclosure, not an outright ban on any financial connection.",
+                      "Voters knew about Trump's business empire when they elected him, so this isn't a hidden conflict — it's one the public can judge for itself."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's a problem"
+                  },
+                  "points": {
+                    "en": [
+                      "A head of state personally profiting from hosting world leaders blurs the line between public duty and private gain in a way that invites corruption, even if none occurs.",
+                      "It sets a precedent other leaders, including ones with far less transparency, could use to justify funnelling public summit spending into their own businesses.",
+                      "The appearance of self-dealing undermines public trust in government even when the actual financial benefit is modest."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the host country of a summit like the G20 be able to decide which world leaders are allowed to attend?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, hosts should have that control"
+                  },
+                  "points": {
+                    "en": [
+                      "Every country sets its own entry and visa rules, and hosting a summit doesn't erase a nation's right to decide who crosses its border.",
+                      "A host facing a leader it has serious political or legal disputes with has legitimate reasons to limit engagement rather than legitimise them with a handshake.",
+                      "Excluding one leader doesn't stop the summit's real work, since most G20 business happens through staff-level negotiations anyway."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that undermines the summit's purpose"
+                  },
+                  "points": {
+                    "en": [
+                      "The G20's entire value comes from every major economy having a guaranteed seat regardless of bilateral disputes, and selective exclusion breaks that bargain for everyone.",
+                      "If hosting nations can bar leaders they dislike, future summits become a tool for political punishment rather than global coordination.",
+                      "Smaller or less powerful nations may fear this precedent will eventually be used against them when they're the ones out of favour with a powerful host."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "society",
+      "region": "CN",
+      "source": {
+        "title": "Major earthquake in northwestern China kills at least 62 people, injures 116",
+        "publisher": "CBS News",
+        "url": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Deadly earthquake kills at least 61 in northwest China"
+          },
+          "summary": {
+            "en": "An independently reported account of the same event with its own casualty figures and scene details, useful for cross-checking the still-moving toll."
+          },
+          "publisher": "Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/"
+        },
+        {
+          "title": {
+            "en": "China earthquake kills at least 61: Why Gansu region is so vulnerable"
+          },
+          "summary": {
+            "en": "Explains the geological and structural reasons this region is so exposed to earthquake damage; readers should note this outlet is funded by the Qatari government.\n"
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Earthquake in China kills at least 62 as rescuers search in freezing temperatures"
+          },
+          "summary": {
+            "en": "Covers the ongoing rescue effort and the specific challenge posed by sub-zero conditions as the search continues beyond the first day."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Earthquake Shakes Mountain Towns in China, Rescuers Race Against the Cold"
+          },
+          "hook": {
+            "en": "Early Monday morning, the ground shook hard in Gansu, a mountain region in northwestern China. Buildings fell down. By the end of the day, officials said at least 62 people had died and 116 were hurt. That number kept changing all day, and it may still change, because rescue teams are still searching."
+          },
+          "story": {
+            "en": [
+              "The earthquake hit while many people were still asleep. Gansu is full of steep mountains and small villages. Many houses there are old and made of simple materials, so they can crumble easily when the ground shakes hard.",
+              "Right after the quake, different news reports gave different numbers of people hurt or killed. One report said 37 dead. Another said 61. Later the count rose to 62 dead and 116 injured. This happens after big disasters — it takes time to reach every village and count everyone safely.",
+              "Freezing winter weather is making the rescue harder. Temperatures in the mountains are far below freezing. Rescue workers have to dig through broken buildings while fighting ice, snow, and bitter cold, and that slows down every single rescue.",
+              "Nobody yet knows the final number of people affected. Teams are still trying to reach villages that are cut off by damaged roads and winter snow."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Imagine if an earthquake shook your house in the middle of a freezing night, and the roads to get help were blocked by snow and broken bricks. This story shows why strong buildings and fast help matter so much in dangerous weather. It also shows why news numbers about disasters often change — reporters are telling you the best information they have at that exact moment, not the final truth."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "earthquake"
+              },
+              "def": {
+                "en": "An earthquake is a sudden shaking of the ground, caused by huge rock plates deep underground shifting or cracking."
+              }
+            },
+            {
+              "term": {
+                "en": "rubble"
+              },
+              "def": {
+                "en": "Rubble is the broken pieces of bricks, concrete, and wood left behind when a building collapses."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When a disaster like this happens, should a country accept help from other countries, or handle it on its own?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Accept outside help"
+                  },
+                  "points": {
+                    "en": [
+                      "Other countries may have special equipment, like machines that can find people trapped under rubble.",
+                      "More rescue workers means more people can be saved before the freezing cold becomes deadly.",
+                      "Asking for help is not weakness — it shows a government cares more about saving lives than looking strong."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Handle it alone"
+                  },
+                  "points": {
+                    "en": [
+                      "Local rescue teams already know the mountains, roads, and language, so they can move faster without needing to explain things to outsiders.",
+                      "Letting foreign teams in takes time to arrange, and every hour matters when people are trapped in the cold.",
+                      "A country might not want strangers seeing sensitive details about its roads, buildings, or military areas during an emergency."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a disaster's numbers keep changing, should news reports share the early, unconfirmed numbers right away, or wait until the count is certain?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Share early numbers right away"
+                  },
+                  "points": {
+                    "en": [
+                      "Families searching for loved ones want any information immediately, even if it might change later.",
+                      "Early reports can push other countries and aid groups to send help faster.",
+                      "Waiting too long to report bad news can make it look like something is being hidden."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait for a confirmed count"
+                  },
+                  "points": {
+                    "en": [
+                      "Numbers that keep changing can scare people more than necessary, or make a disaster seem smaller or bigger than it really is.",
+                      "Reporting wrong numbers over and over can make people trust the news less the next time something bad happens.",
+                      "A confirmed, careful count helps rescue teams and governments plan their response properly instead of reacting to guesses."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Earthquake in Northwest China Kills Dozens as Rescuers Race Winter Cold"
+          },
+          "hook": {
+            "en": "A powerful earthquake tore through Gansu province in northwestern China early Monday morning, collapsing buildings while most people were still asleep. By the end of the day, Chinese state media and other news organisations were reporting at least 62 people dead and 116 injured, though the number kept rising as rescue teams reached more remote areas. Freezing temperatures in the mountains are making an already difficult rescue even harder."
+          },
+          "story": {
+            "en": [
+              "It happened fast, the way earthquakes do. Sometime in the early hours of Monday, the ground beneath Gansu province shook hard enough to bring down buildings, and by the time the sun was up, rescue crews were already digging through rubble in search of survivors. This is a mountainous, often poor and rural part of China, which matters here for a grim reason: much of the older housing in the region was never built to withstand a quake this strong, and that is part of why the damage has been so severe.",
+              "The death toll has moved sharply throughout the day, which is normal after a disaster like this but can be confusing to follow. Early reports from one outlet put the number at 37 dead and 88 injured. Hours later, another cited 61 dead. By Monday's later updates, the most recent consolidated figures — from multiple outlets citing Chinese state media — put it at 62 dead and 116 injured. None of this means anyone got the story wrong; it means rescue workers were still reaching places they hadn't been able to get to yet, and every new area they searched added to the count. Authorities have not given a final number, and it is likely to keep changing.",
+              "The weather is the other half of this story. Gansu in winter is brutally cold, and freezing temperatures slow down nearly everything about a rescue: equipment works less reliably, exposed survivors trapped under debris face hypothermia on top of their injuries, and rescue workers themselves have to fight the cold while trying to move quickly. Being trapped under a collapsed building is dangerous in any weather, but in near-freezing conditions, every hour that passes without being found matters more.",
+              "There's a pattern here that shows up again and again after major earthquakes in poorer or more rural regions, not just in China. The places most likely to be hit hard are often the places least equipped to handle it — older buildings, fewer resources nearby, roads that are harder to reach in good weather, let alone in winter. That doesn't make this earthquake unique, but it does help explain why a quake of a given strength can do far more damage in one place than in another."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This is a story about how where you live shapes how much danger a disaster poses to you — older buildings and remote, under-resourced regions turn the same earthquake into a much deadlier event. It also shows how disaster coverage actually works: numbers change fast and look messy not because reporters are getting it wrong, but because rescue teams are still finding people."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "state media"
+              },
+              "def": {
+                "en": "News organisations that are owned, funded, or directed by a government, which means their reporting can be accurate but should be checked against independent sources when possible."
+              }
+            },
+            {
+              "term": {
+                "en": "casualty toll"
+              },
+              "def": {
+                "en": "The running count of how many people were killed or injured in an event, which often rises over time as more information comes in."
+              }
+            },
+            {
+              "term": {
+                "en": "seismically active"
+              },
+              "def": {
+                "en": "Describes a region where earthquakes happen relatively often, usually because it sits near the edges of tectonic plates — the huge slabs of rock that make up the Earth's crust."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should governments force poorer, earthquake-prone regions to rebuild with stronger, more expensive buildings right now, even if many families can't afford it?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, mandate it"
+                  },
+                  "points": {
+                    "en": [
+                      "Lives saved outweigh the cost, since older buildings are already known to collapse in quakes like this one.",
+                      "Disasters end up costing far more in the long run than prevention would have — in lives, in rebuilding, in lost work.",
+                      "Without a mandate, the poorest families, who are often in the most dangerous housing, get the least protection."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's more complicated"
+                  },
+                  "points": {
+                    "en": [
+                      "Forcing the cost onto families who are already poor could push them into deeper poverty or even homelessness.",
+                      "A mandate without real financial help just displaces people rather than actually making them safer.",
+                      "Remote, rural regions often lack the money and oversight to enforce new building rules even if they're passed."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When disaster strikes in a country where the government controls most of the news, should outside reporters push harder for independent access, even if it could slow down an already-stretched rescue?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, push for access"
+                  },
+                  "points": {
+                    "en": [
+                      "Independent reporting can verify casualty figures and expose failures that might save lives in the next disaster.",
+                      "International attention and scrutiny can sometimes bring faster aid or more resources to the area.",
+                      "Government-only figures have already shifted several times in a single day, which makes outside verification more valuable, not less."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let the rescue work proceed"
+                  },
+                  "points": {
+                    "en": [
+                      "Extra journalists on the ground in a dangerous, freezing disaster zone can get in the way of rescue teams who need to focus entirely on saving people.",
+                      "Rescue workers in these conditions don't have time or resources to manage media access on top of everything else.",
+                      "Local journalists and officials are already reporting the evolving numbers, so outside pressure may add little beyond what's already happening."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "Biden-era commerce secretary accuses Lutnick of dereliction of duty on Nvidia",
+        "publisher": "Washington Post",
+        "url": "https://www.washingtonpost.com/technology/2026/12/13/biden-era-commerce-secretary-accuses-lutnick-dereliction-duty-nvidia/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Former Commerce Secretary says U.S. is risking its AI lead over Nvidia"
+          },
+          "summary": {
+            "en": "Lays out Raimondo's broader argument about why lax chip-export enforcement threatens America's position in the global AI race."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6071941/former-commerce-secretary-says-u-s-is-risking-its-ai-lead-over-nvidia"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Raimondo: Lutnick 'enabled China to gain ground on us' in AI race"
+          },
+          "summary": {
+            "en": "Carries Raimondo's direct quotes and specifics on what she says Lutnick got wrong, adding detail beyond the initial accusation."
+          },
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Politics/raimondo-lutnick-enabled-china-gain-ground-us-ai/story?id=138883963"
+        },
+        {
+          "title": {
+            "en": "GOP senator: Rubio, Bessent may be asked for Nvidia testimony"
+          },
+          "summary": {
+            "en": "Reports the newest escalation — senators weighing whether to summon two cabinet secretaries over the chip-diversion issue."
+          },
+          "publisher": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6278472-john-kennedy-bessent-rubio-nvidia-testimon/"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Big Argument Over Computer Chips and China"
+          },
+          "hook": {
+            "en": "Some very powerful computer chips help build artificial intelligence, or AI, the smart computer programs that can chat, draw pictures, or play games with you. The US government has rules saying these special chips should not go to China. Now a former US official says the current team is doing a bad job stopping that from happening, and Congress might ask top officials to explain themselves."
+          },
+          "story": {
+            "en": [
+              "A company called Nvidia makes some of the best chips in the world for building AI. These chips are like a super-fast brain inside a computer.",
+              "The US government made rules called export controls. They say companies cannot sell these top chips to China. The idea is to keep China from building the most powerful AI as fast as the US can.",
+              "Gina Raimondo used to be in charge of these rules. She says the people in charge now are not enforcing them well, and that chips are slipping through to China anyway. She called it a 'dereliction of duty,' which means not doing your job properly.",
+              "A senator named John Kennedy says two very important officials, Scott Bessent and Marco Rubio, might have to go stand in front of Congress and answer questions about this. Nobody has said yet when that might happen, and the current officials have not answered Raimondo's accusation."
+            ]
+          },
+          "why_it_matters": {
+            "en": "AI is already inside things you might use, like voice assistants, video game characters, or homework helper apps. Whoever builds the smartest AI first could get a big head start on new inventions, and countries are racing to be that leader. This argument is about whether the US is accidentally helping China catch up in that race."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Rules a government makes about which products, like certain powerful computer chips, cannot be sold to certain other countries."
+              }
+            },
+            {
+              "term": {
+                "en": "AI chip"
+              },
+              "def": {
+                "en": "A special computer part that works like a super-fast brain, helping build artificial intelligence programs."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the US be allowed to stop companies from selling powerful chips to other countries?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, keep the chips home"
+                  },
+                  "points": {
+                    "en": [
+                      "If everyone can buy the best chips, one country can't stay ahead in building safe and careful AI.",
+                      "A government has to think about its own country's safety first, the way a family locks its front door.",
+                      "If the chips get used by a rival country's military, it could cause bigger problems later."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let companies sell freely"
+                  },
+                  "points": {
+                    "en": [
+                      "Blocking sales can just push the other country to build their own chips even faster, out of necessity.",
+                      "Companies like Nvidia lose money and jobs when they can't sell to a huge market like China.",
+                      "Science and technology have always traveled between countries, and blocking that can hurt everyone's progress."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair for a former official to publicly criticize the people who replaced her?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, speaking up is fair"
+                  },
+                  "points": {
+                    "en": [
+                      "If she sees a real problem, staying quiet wouldn't help fix it.",
+                      "People who used to have the job often understand it better than anyone else watching from outside.",
+                      "The public has a right to know if important safety rules aren't being followed properly."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's unfair to criticize"
+                  },
+                  "points": {
+                    "en": [
+                      "She no longer sees all the private information the current officials have, so she might be missing context.",
+                      "Public arguments between officials can make it harder for the government to work together and solve problems.",
+                      "It's easy to criticize from the outside without facing the same hard decisions she once had to make."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Former Commerce Chief Accuses Trump Official of Letting AI Chips Leak to China"
+          },
+          "hook": {
+            "en": "Gina Raimondo, who ran the Commerce Department under President Biden, has publicly accused her successor of failing at one of the job's most important tasks: keeping America's most advanced AI computer chips out of Chinese hands. A Republican senator now says Congress may call top officials to testify about how those chips have apparently been slipping through anyway."
+          },
+          "story": {
+            "en": [
+              "For the past few years, the US government has tried to stop a specific kind of hardware from reaching China: the advanced computer chips made by Nvidia that are used to train powerful artificial intelligence systems. Think of these chips as the engines that make large AI models possible — without enough of them, or without fast enough ones, building a competitive AI system becomes dramatically harder and slower. The US restricts their export because it doesn't want China's military or state-backed tech companies gaining ground in AI through American technology.",
+              "Gina Raimondo, who was in charge of enforcing these rules during the Biden administration, has now accused her successor Howard Lutnick of \"dereliction of duty\" — a serious phrase meaning someone failed to do a job they were responsible for, not just made a mistake. Her argument is that under the current administration's watch, restricted chips have been finding their way into China anyway, through middlemen, shell companies, or loopholes in how licenses get approved, and that this has let China narrow the gap in AI capability that the export controls were designed to protect.",
+              "This isn't just a personal feud between two officials who held the same job. Senator John Kennedy, a Republican from Louisiana who sits on the Senate Banking Committee, responded by saying that Treasury Secretary Scott Bessent and Secretary of State Marco Rubio could be summoned to testify before Congress about how chips meant for restricted markets have reportedly ended up in China despite the rules supposedly blocking that path. Congressional testimony is a formal process where officials answer questions from lawmakers, often under oath, and it tends to happen when a problem is serious enough that elected representatives want answers on the record rather than through press statements.",
+              "The core disagreement is about enforcement, not the policy's existence. Nobody prominent is arguing the chips should be freely sold to China — both parties agree some restriction makes sense. The fight is over whether the licensing process, which decides which companies get permission to sell abroad, and the enforcement that catches violations, have been applied strictly enough, or whether the current administration has quietly let exceptions pile up in ways that add up to the same result as no restriction at all.",
+              "The Trump administration has not yet given a detailed, substantive response to Raimondo's specific accusation, and no date has been set for any congressional testimony. That matters because the stakes are not abstract: Nvidia's chips are considered the clear leader in the hardware that trains cutting-edge AI, and whoever has reliable access to the most of them has a real head start in building more capable AI systems — systems with uses ranging from scientific research to military applications. If China has been getting hold of these chips anyway, the entire rationale for years of export restrictions comes into question."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The AI systems being trained on these contested chips will likely shape future jobs, the tools you use daily, and even military technology, so who controls access to the best hardware is not a distant policy argument but something that affects the pace and direction of a technology you'll be living alongside for decades. It's also a clear example of how a policy can look strict on paper while being much leakier in practice — a pattern worth noticing well beyond chips and China."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict which goods, like advanced technology, can be sold to certain countries or companies."
+              }
+            },
+            {
+              "term": {
+                "en": "Dereliction of duty"
+              },
+              "def": {
+                "en": "A formal accusation that someone failed to properly carry out a responsibility they were trusted with."
+              }
+            },
+            {
+              "term": {
+                "en": "Licensing"
+              },
+              "def": {
+                "en": "The government process of approving or denying permission for a company to sell a restricted product abroad."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the US keep tightening export controls on AI chips even if doing so costs American companies billions in lost sales to China?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, prioritize security"
+                  },
+                  "points": {
+                    "en": [
+                      "Letting a rival gain ground in AI capability could have consequences — military and economic — that outlast any short-term sales lost.",
+                      "Once advanced chips are out of reach, it's very hard to claw back the lead a competitor builds with them.",
+                      "American companies can find other markets, but national security advantages, once lost, are much harder to rebuild."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, the costs are too high and controls often fail anyway"
+                  },
+                  "points": {
+                    "en": [
+                      "If chips leak through loopholes regardless, strict controls mainly punish the law-abiding companies while rivals route around the rules.",
+                      "Lost sales fund the very research and development that keeps American firms ahead of foreign competitors in the first place.",
+                      "Overly broad restrictions can push other countries to build their own independent chip supply chains, reducing US leverage long-term."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When officials disagree sharply about whether a policy is working, as Raimondo and the current administration do here, should the public default to trusting the sitting government's account or the critic's?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Trust the sitting government's account"
+                  },
+                  "points": {
+                    "en": [
+                      "Current officials have access to classified enforcement details the public and former officials don't see.",
+                      "Former officials sometimes have incentives — reputation, political rivalry — to make their successors look bad.",
+                      "Policies take time to show results, and snap judgments from outsiders can be premature."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Take the critic's warning seriously"
+                  },
+                  "points": {
+                    "en": [
+                      "Sitting governments have an obvious incentive to downplay their own failures rather than admit enforcement gaps.",
+                      "A former official who built the original policy may understand its weaknesses and workarounds better than anyone newly in the role.",
+                      "Congress calling for testimony suggests even lawmakers from the current administration's own party see enough smoke to investigate."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
