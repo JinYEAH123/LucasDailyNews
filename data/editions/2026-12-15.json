@@ -1,0 +1,812 @@
+{
+  "date": "2026-12-15",
+  "window": {
+    "start": "2026-12-14T12:00:00-07:00",
+    "end": "2026-12-15T12:00:00-07:00",
+    "label": {
+      "en": "News from Monday 12:00 PM to Tuesday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-15T12:18:18-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "GLOBAL",
+      "source": {
+        "title": "G20 summit opens with leaders divided on Ukraine war, international trade",
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Trump, Xi hold high-stakes G20 bilateral meeting and dinner"
+          },
+          "summary": {
+            "en": "The Hill details what the two leaders discussed in their one-on-one session on the summit's closing day, including trade and AI friction. It adds specifics the wire summary leaves out about who else was in the room."
+          },
+          "publisher": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/"
+        },
+        {
+          "title": {
+            "en": "Live updates: Trump, Putin, Xi and the G20 in Doral"
+          },
+          "summary": {
+            "en": "NBC's rolling live blog tracks statements from multiple leaders and reactions from Capitol Hill as the summit unfolded. Useful for following how the schedule and disputes shifted hour to hour."
+          },
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-g20-russia-putin-china-xi-democrats-congress-live-updates-rcna614429"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Early Edition, December 14, 2026"
+          },
+          "summary": {
+            "en": "Just Security's daily roundup places the G20 diplomacy around Ukraine ceasefire proposals in the context of parallel legal and policy debates in Washington. It's useful for readers who want the broader diplomatic throughline beyond the summit photo-ops."
+          },
+          "publisher": "Just Security",
+          "url": "https://www.justsecurity.org/178661/early-edition-december-14-2026/"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "World Leaders Meet at a Golf Resort Trump Owns"
+          },
+          "hook": {
+            "en": "This week, leaders from twenty of the world's biggest countries met in Florida for a meeting called the G20 summit. It happened at a golf resort that belongs to President Trump himself, which has never happened before. China's leader showed up in person, Russia's leader spoke by video, and two other leaders were left out entirely."
+          },
+          "story": {
+            "en": [
+              "Twenty countries send their leaders to a G20 summit every year to talk about money, trade, and big world problems. This time it was held at Trump's own golf resort in Doral, Florida. No sitting American president has ever hosted the meeting somewhere they personally own.",
+              "China's leader, Xi Jinping, came in person. Russia's leader, Vladimir Putin, joined by video screen instead of showing up. He talked about his country's invasion of Ukraine and complained about the sanctions other countries have placed on Russia to punish it for that war.",
+              "On the last day, Trump and Xi sat down together to talk about trade and about computer chips, the tiny parts inside phones, game consoles, and AI computers. The two sides describe how that conversation went differently, and it is not clear yet whether they agreed on anything.",
+              "Two leaders were missing. Ukraine's President Zelensky was not invited at all. South Africa's President Ramaphosa was blocked from attending. Friends of both leaders said this was unfair."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips world leaders argued about are inside things you use every day, like game consoles, tablets, and phones, so decisions about them can change what those cost or how easy they are to get. Who gets invited to big meetings like this, and who gets left out, shows who the powerful countries think matters right now."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "G20"
+              },
+              "def": {
+                "en": "A yearly meeting of leaders from twenty of the world's largest countries, who talk about trade, money, and big global problems."
+              }
+            },
+            {
+              "term": {
+                "en": "Sanctions"
+              },
+              "def": {
+                "en": "Punishments countries place on another country, like refusing to trade with it, usually because of something it did."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Was it fair for Trump to host the big world meeting at a golf resort he personally owns?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It was fine"
+                  },
+                  "points": {
+                    "en": [
+                      "The United States gets to pick where it hosts the meeting when it is their turn.",
+                      "The resort may simply have the space and security needed for so many leaders.",
+                      "Many leaders have personal businesses, and that doesn't always affect their decisions."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It was not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "A president might gain money or attention for his own business by hosting there.",
+                      "Other leaders don't get to pick their own property for a meeting like this.",
+                      "It can look like mixing a public job with private gain, even if nothing wrong happened."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Was it right to leave Ukraine's leader out and block South Africa's leader from attending?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It was reasonable"
+                  },
+                  "points": {
+                    "en": [
+                      "The host country gets to decide who is invited to its own meeting.",
+                      "Hosts sometimes leave out leaders they are in disagreements with.",
+                      "Not every country or leader attends every single big summit."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It was wrong"
+                  },
+                  "points": {
+                    "en": [
+                      "Leaving out a country at war, like Ukraine, means its voice isn't heard on decisions that affect it.",
+                      "Blocking a leader can look like punishing a country for political disagreements.",
+                      "Big world meetings are supposed to include many different voices, not just friendly ones."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "World Leaders Met at Trump's Own Golf Resort — and Two Were Kept Out"
+          },
+          "hook": {
+            "en": "The leaders of the world's twenty biggest economies spent two days this week at a golf resort in Florida that belongs to the man hosting them: President Trump. China's Xi Jinping showed up in person, Russia's Vladimir Putin beamed in by video to defend his invasion of Ukraine, and two other leaders weren't allowed in the room at all."
+          },
+          "story": {
+            "en": [
+              "Every year, the leaders of the G20 — a group of nineteen countries plus the European Union and African Union that together produce most of the world's economic output — gather to talk trade, climate, and whatever crisis is dominating the news. This year the United States hosted, and Trump chose to hold it at Trump National Doral, a golf resort in Florida that he owns personally. No sitting American president has ever put world leaders up at a property with their own name on it before, and the choice guaranteed that the summit's location was as much a story as anything discussed inside it.",
+              "The most closely watched moment was a private meeting between Trump and Xi Jinping on the summit's last day, centered on trade and on artificial intelligence. The two countries have been locked in a standoff over advanced computer chips — the processors that power everything from smartphones to the AI systems companies are racing to build. Washington has restricted which of these chips can be sold to China, arguing they could be used to build military technology; Beijing calls the restrictions an attempt to keep China permanently behind. Afterward, officials from each side gave different impressions of how much was actually resolved, and neither government released a detailed account that the other confirmed, so it's genuinely unclear whether this meeting changed anything or just restated each side's position.",
+              "Putin did not attend in person — he addressed the summit by video link instead — and used the time to defend his 2022 invasion of Ukraine and criticize the sanctions Western countries have imposed on Russia's economy since then. It's worth being clear about what this means for how reliable the account is: the only record of what Putin said comes from his own government's broadcast of the speech. There is no independent transcript or outside confirmation of his exact words, which is normal for a video address but different from a press conference where reporters can ask follow-up questions.",
+              "Two absences drew almost as much attention as who showed up. Ukraine's president, Volodymyr Zelensky, wasn't invited at all, even though the summit spent time discussing a war in his own country. South Africa's president, Cyril Ramaphosa, was invited but then barred from actually attending — a decision that angered allies of both men, who argued that excluding the leader of a country at war, and blocking another leader outright, undermined the idea that the G20 exists to let the world's major economies talk to each other regardless of who's currently on good terms with Washington.",
+              "By the time the summit ended, what people took away from it depended heavily on which part they were watching. Supporters of Trump's approach pointed to the Trump-Xi meeting as proof that direct, personal diplomacy between the world's two largest economies gets more done than formal multilateral statements. Critics focused on the venue, the exclusions, and the uncertainty over what was actually agreed, arguing that a summit meant to represent global cooperation ended up looking more like a stage managed by one host."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chip dispute between the US and China isn't abstract — it affects the price and availability of phones, laptops, and the AI tools increasingly built into everyday apps, because the companies that make the most advanced chips are caught in the middle of it. And how a global summit like this is run — who gets a seat, who pays for the venue, whose account of a private meeting gets believed — shapes how much people can trust the version of events their own government hands them afterward."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "G20"
+              },
+              "def": {
+                "en": "A group of nineteen countries plus the European Union and African Union whose economies together make up most of the world's total output, which meets regularly to coordinate on trade and economic policy."
+              }
+            },
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict which products — in this case, advanced computer chips — a country's companies are allowed to sell abroad, usually for security reasons."
+              }
+            },
+            {
+              "term": {
+                "en": "bilateral meeting"
+              },
+              "def": {
+                "en": "A meeting between exactly two parties, as opposed to a group discussion involving everyone at a summit."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Was it a problem for the president to hold the summit at a resort he personally owns?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's a real conflict of interest"
+                  },
+                  "points": {
+                    "en": [
+                      "A sitting president profiting from foreign leaders staying at his own property blurs the line between public office and personal business.",
+                      "Other countries' leaders and their staffs effectively had to pay a US president's company to attend a diplomatic event, which creates pressure they can't easily refuse.",
+                      "Even if nothing improper happened, the appearance alone weakens public trust that government decisions aren't shaped by personal financial interest."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not a meaningful problem"
+                  },
+                  "points": {
+                    "en": [
+                      "The president doesn't personally pocket the money in a simple sense, and hosting fees for a summit of this size are a small fraction of a major resort's business.",
+                      "Previous summits have been held at other leaders' lavish state properties or government-linked venues without the same outcry, so the standard being applied here may be inconsistent.",
+                      "The actual content of the summit — trade, AI, the war in Ukraine — matters far more to people's lives than where the furniture happened to be sitting."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should Putin have been given a platform to address the summit while Zelensky was left off the guest list entirely?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "No, excluding Zelensky while including Putin sent the wrong message"
+                  },
+                  "points": {
+                    "en": [
+                      "A summit discussing the economic fallout of a war arguably needs to hear from the country actually being invaded, not just the country doing the invading.",
+                      "Letting Putin speak without rebuttal in the room risks presenting his justification for the war as one reasonable side of a normal disagreement.",
+                      "Leaving Zelensky out while Putin gets airtime can be read as rewarding the aggressor and sidelining the victim."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Yes, keeping channels open to all major powers serves a purpose"
+                  },
+                  "points": {
+                    "en": [
+                      "The G20 is an economic forum, not a peace conference, and Russia remains one of the world's major energy and commodity exporters whether other countries like it or not.",
+                      "Cutting off communication entirely removes any chance of the kind of diplomatic pressure that might eventually help end the war.",
+                      "Zelensky's absence doesn't necessarily reflect disregard for Ukraine — the war was likely still discussed by the leaders who were present, including possibly in side conversations."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Nvidia reportedly pauses AI chip shipments to China"
+          },
+          "summary": {
+            "en": "TechCrunch's version of the same Reuters-sourced report adds detail on which chip lines are believed to be affected. It is editorially separate from CNBC, useful for cross-checking the claim."
+          },
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+        },
+        {
+          "title": {
+            "en": "Exclusive: Nvidia halts China shipments"
+          },
+          "summary": {
+            "en": "Yahoo Finance's carriage of the Reuters exclusive includes additional sourcing detail on the timing relative to the G20 talks. It helps readers see how the market reporting and the diplomatic story intersect."
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Trump, Xi reach G20 trade truce in Miami"
+          },
+          "summary": {
+            "en": "CNBC's companion piece on the Trump-Xi trade discussions at the summit gives the diplomatic backdrop against which Nvidia's shipment halt is playing out. It explains what, if anything, the two sides agreed on tariffs and tech exports."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Chip Company Goes Quiet About China"
+          },
+          "hook": {
+            "en": "Nvidia makes some of the world's most powerful computer chips, the kind that help machines act smart. This week, people close to the company said Nvidia quietly stopped sending certain AI chips to China. Nvidia has not explained why. It happened the same week Nvidia's stock price sank to its lowest point of the year."
+          },
+          "story": {
+            "en": [
+              "Nvidia builds tiny, powerful chips. These chips help computers do things that seem almost magical, like recognizing faces or writing answers to questions. That is called artificial intelligence, or AI for short.",
+              "Nvidia sells these chips to customers all over the world, including companies in China. But the United States government has rules about which AI chips are allowed to go there. The chips Nvidia just stopped shipping were actually built specially to follow those rules.",
+              "Nobody from Nvidia has said exactly why the shipments stopped, or for how long. The news came from reporters who heard it from people close to the company, not from an official Nvidia announcement.",
+              "The same week, Nvidia's stock price fell to its lowest point of 2026. Stock price shows how much people think a company is worth. The whole American stock market had a rough day too, with a big number called the Dow Jones dropping about 600 points in a single afternoon."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Lots of things you use, like game consoles, phones, and even some toys, have chips inside them. When two huge countries argue about who gets the newest, most powerful chips, it can change what gets built, how much things cost, and which companies do well or struggle. This is also a story about AI, the kind of technology showing up more and more in games, homework helpers, and apps you might already use."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "AI chip"
+              },
+              "def": {
+                "en": "A tiny, powerful computer part built specially to help machines learn and make quick decisions, kind of like a super-fast brain for a computer."
+              }
+            },
+            {
+              "term": {
+                "en": "export rules"
+              },
+              "def": {
+                "en": "Rules a government makes about what things, like technology, companies are allowed to sell to another country."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a country be allowed to stop selling its best inventions to another country it doesn't fully trust?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, keep control"
+                  },
+                  "points": {
+                    "en": [
+                      "If an invention could be used to build weapons or spy on people, limiting it keeps everyone safer.",
+                      "The country that spent years and money building something gets to decide where it goes.",
+                      "Being careful now could stop bigger arguments or dangers between countries later."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let it flow"
+                  },
+                  "points": {
+                    "en": [
+                      "Blocking sales can hurt workers and companies who depend on those customers.",
+                      "If one country refuses to share, the other side might just build its own version anyway.",
+                      "Trading and sharing often helps both countries and keeps them talking instead of fighting."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it okay for a company to make a big decision quietly, without explaining it to everyone?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, that's fine"
+                  },
+                  "points": {
+                    "en": [
+                      "Companies sometimes need to keep plans private while things are still changing fast.",
+                      "An incomplete explanation could confuse customers or give competitors an unfair advantage.",
+                      "It's normal for businesses to wait until they're certain before saying anything official."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, explain it"
+                  },
+                  "points": {
+                    "en": [
+                      "The workers and customers affected by a big change deserve to understand what's happening.",
+                      "Staying silent can create scary rumors that spread faster than the real story.",
+                      "A decision that affects thousands of jobs and a lot of money deserves an honest reason."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Nvidia Reportedly Stops Selling China Its Specially Designed AI Chips — and Won't Say Why"
+          },
+          "hook": {
+            "en": "Nvidia, the company that makes most of the world's advanced AI chips, has reportedly stopped shipping to China a line of chips it built specifically to obey U.S. export rules. The news comes from unnamed sources speaking to Reuters, not from Nvidia itself, which has said nothing official. It landed in the same week Nvidia's stock hit its lowest point of the year and the Dow Jones dropped about 600 points in a single day."
+          },
+          "story": {
+            "en": [
+              "For the past few years, the U.S. government has restricted which AI chips American companies can sell to China, worried that the most powerful chips could help the Chinese military or state surveillance systems. Rather than lose the Chinese market entirely, Nvidia engineered a weaker version of its chips — powerful enough to sell for huge profits, but deliberately capped below the line U.S. regulators drew. These chips were, in effect, built to say 'yes, but only this much' to Washington.",
+              "Now, according to Reuters reporting picked up by CNBC, TechCrunch and Yahoo Finance, Nvidia has quietly halted shipments of even these rule-following chips to China. Every outlet covering this relies on unnamed sources — people familiar with the matter who were not authorized to speak publicly — rather than a statement from Nvidia. That matters: it means the exact scope of the halt is still unclear. Which chip models are affected, which Chinese companies were buying them, and whether this is a short pause or a lasting retreat from the market are all things nobody outside Nvidia and the U.S. government currently knows for certain.",
+              "The timing is hard to ignore. This happened the same week Nvidia's stock fell to its lowest level of 2026, and the Dow Jones Industrial Average — a widely watched measure of how roughly thirty large American companies are doing — dropped around 600 points in a single trading session. Nvidia alone is now one of the most valuable companies in the world, so when its chip strategy shifts, markets notice immediately, even before anyone explains why.",
+              "It's also happening against the backdrop of direct diplomacy. Presidents Trump and Xi have been holding trade talks at the G20 summit, a yearly meeting of leaders from the world's largest economies, this time in Doral, Florida. Advanced semiconductors — the chips that power everything from smartphones to AI systems — have become one of the sharpest points of tension between the two countries, treated less like ordinary trade goods and more like military-relevant technology.",
+              "What makes this moment different from earlier chip restrictions is who's doing the restricting. Previous rounds came from U.S. government rules forcing Nvidia's hand. This time, if the reporting holds up, Nvidia itself may be choosing to pull back — possibly reading the political climate and deciding further compliance-chip sales aren't worth the risk, or possibly responding to a signal from Washington that hasn't been made public. Without an on-record explanation, both readings stay on the table."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips at the center of this story help build the AI tools increasingly showing up in schools, apps, and search engines you already use, so shifts in who can buy them reshape which countries lead in AI development for years to come. It's also a clear example of how decisions made in boardrooms and trade negotiations ripple out fast — into stock markets, retirement accounts, and the price and availability of future technology."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export restrictions"
+              },
+              "def": {
+                "en": "Government rules limiting which products — in this case advanced computer chips — a country's companies are allowed to sell abroad."
+              }
+            },
+            {
+              "term": {
+                "en": "Unnamed sources"
+              },
+              "def": {
+                "en": "People who gave information to journalists on condition that their names not be published, often because they aren't authorized to speak publicly."
+              }
+            },
+            {
+              "term": {
+                "en": "Semiconductor"
+              },
+              "def": {
+                "en": "A chip made of materials like silicon that forms the core of almost all modern electronics, including the AI systems at the center of this dispute."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the U.S. keep restricting advanced chip sales to China, even though it costs American companies like Nvidia enormous amounts of money?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Keep restricting"
+                  },
+                  "points": {
+                    "en": [
+                      "Advanced AI chips can strengthen a rival military's capabilities, so limiting their spread is a direct national security measure, not just an economic one.",
+                      "If the U.S. doesn't act now, it may lose the ability to act later, once the technology gap narrows or closes entirely.",
+                      "Short-term financial losses for one company are a small price compared to long-term strategic risk for the whole country."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Ease the restrictions"
+                  },
+                  "points": {
+                    "en": [
+                      "Blocking sales doesn't stop China's AI progress — it just pushes China to build its own chip industry faster and with less dependence on the U.S.",
+                      "American companies lose billions in revenue and jobs that depend on those sales, weakening the very industry the U.S. wants to stay ahead in.",
+                      "Deep economic ties between the two countries have historically made outright conflict more costly for both sides, which is itself a form of security."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a decision like this affects stock prices and major markets, should a company be expected to publicly explain it, even if no law requires that?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, explain it"
+                  },
+                  "points": {
+                    "en": [
+                      "Ordinary investors are making decisions based on incomplete information while insiders and sources already know more.",
+                      "Markets function better, and more fairly, when big moves come with a clear reason rather than rumor and speculation.",
+                      "Silence invites worse guesses — leaving a vacuum that gets filled with half-true reporting can hurt the company's reputation more than the truth would."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, silence is reasonable"
+                  },
+                  "points": {
+                    "en": [
+                      "Revealing strategy details about a politically sensitive negotiation could weaken the company's position or embarrass a government mid-talks.",
+                      "Companies aren't legally obligated to disclose every operational decision, only ones that meet a specific financial threshold.",
+                      "Premature explanations, before the situation is settled, risk being wrong and causing even more market confusion than staying quiet."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "society",
+      "region": "CN",
+      "source": {
+        "title": "Earthquake in northwest China",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "China earthquake: Gansu province"
+          },
+          "summary": {
+            "en": "The Washington Post's on-the-ground account describes the scale of destruction in mountain towns and the conditions rescuers face. It offers more texture on the geography and communities affected than the wire summaries."
+          },
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/13/china-earthquake-gansu/cfedda8c-f75e-11f1-bec4-04625276562d_story.html"
+        },
+        {
+          "title": {
+            "en": "Earthquake in northwest China"
+          },
+          "summary": {
+            "en": "The Japan Times' regional coverage situates the quake within broader seismic risk in the area and notes how neighboring countries' disaster-response agencies reacted. Useful for the wider Asia-Pacific angle not covered by US outlets."
+          },
+          "publisher": "The Japan Times",
+          "url": "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "5.4-magnitude earthquake in China leaves dozens dead"
+          },
+          "summary": {
+            "en": "ABC News gives the lower, more conservative casualty figure and magnitude estimate, illustrating just how unsettled the official numbers still are. Reading it alongside NPR shows readers exactly where the death-toll reporting diverges."
+          },
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/International/54-magnitude-earthquake-china-leaves-37-dead-88/story?id=138896237"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Big Earthquake Hit Mountain Towns in China"
+          },
+          "hook": {
+            "en": "A strong earthquake shook mountain towns in Gansu, a region in northwest China, this week. Buildings fell down. Rescue teams have been digging through broken buildings in freezing cold, trying to find people who are trapped."
+          },
+          "story": {
+            "en": [
+              "The earthquake happened in the mountains of Gansu province. Gansu is in the northwest part of China, far from the big coastal cities. The ground shook hard enough to knock down buildings in small mountain towns.",
+              "Scientists measured the earthquake's strength at about 5.4 on a scale called magnitude. That is strong enough to crack walls and bring down roofs, especially in older buildings.",
+              "Rescue workers have been searching through the broken buildings ever since. It is freezing cold in the mountains right now, which makes the search much harder. Cold weather is dangerous for anyone still trapped and waiting to be found.",
+              "News reports do not agree on how many people have died. Some say at least 37. Some say 39. Some say 62. That is because it is hard to count accurately in a remote, damaged place where rescuers are still searching. Nobody has one confirmed number yet, and the count may keep changing as rescuers reach more towns."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When something scary happens far away, it can be confusing when the news reports different numbers. This story shows how hard it is to know exactly what is happening during a disaster, even for grown-up reporters. It also shows how brave rescue workers keep searching even in freezing, difficult conditions."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "magnitude"
+              },
+              "def": {
+                "en": "A number that tells scientists how strong an earthquake's shaking was."
+              }
+            },
+            {
+              "term": {
+                "en": "death toll"
+              },
+              "def": {
+                "en": "The number of people known to have died in an event, which can change as more information comes in."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When news reports give different numbers for how many people died, should they publish right away or wait until everyone agrees on one number?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Report right away"
+                  },
+                  "points": {
+                    "en": [
+                      "People need to know how serious a disaster is as soon as possible so they can help.",
+                      "Waiting too long could mean families don't find out what's happening to loved ones.",
+                      "Sharing all the different estimates honestly shows that nobody knows the full picture yet."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait for one confirmed number"
+                  },
+                  "points": {
+                    "en": [
+                      "Reporting numbers that turn out wrong could scare people more, or less, than they should be.",
+                      "One confirmed number is easier to trust than several different guesses.",
+                      "Numbers that keep changing every hour can make people stop trusting the news."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When rescuers can't reach everyone fast in freezing cold, should they try to save as many people as possible quickly, or keep trying for someone who is harder to reach?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Save the most people quickly"
+                  },
+                  "points": {
+                    "en": [
+                      "Working fast across many places probably saves more lives overall.",
+                      "Freezing cold is dangerous for everyone waiting, not just one person.",
+                      "Spreading out the rescue effort gives every trapped person a fair chance."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Keep trying for the hardest case"
+                  },
+                  "points": {
+                    "en": [
+                      "Every single life matters the same, even if saving it takes longer.",
+                      "Giving up on someone just because it's difficult feels wrong.",
+                      "Rescuers might find a way to save that person too, without abandoning anyone else."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Earthquake Hits Remote Mountains in Northwest China — and Even the Death Toll Is Hard to Pin Down"
+          },
+          "hook": {
+            "en": "A powerful earthquake tore through mountain towns in Gansu province, northwest China, this week, trapping people in collapsed buildings as temperatures dropped below freezing. Rescue crews are still digging through rubble, racing the cold as much as the clock. Strangely, nobody agrees yet on how many people have died — different news organisations are reporting wildly different numbers, from 37 to 62."
+          },
+          "story": {
+            "en": [
+              "The earthquake struck a remote, mountainous part of Gansu province, an area in northwest China known for small towns tucked into steep valleys — exactly the kind of terrain that makes rescue work brutally slow. Roads crack and landslide, phone signals drop out, and heavy equipment can take hours to reach a collapsed building that, in a city, a crane could clear in minutes. ABC News reports the quake measured around magnitude 5.4, which on the scale used to measure earthquakes counts as moderate rather than catastrophic — but a moderate quake can still flatten older buildings, especially ones made of brick or mud rather than reinforced concrete, which is common in poorer rural areas.",
+              "What makes this story unusual isn't just the earthquake — it's that nobody agrees on the basic facts of how bad it was. NPR and Al Jazeera have both run headlines citing 'at least 62' deaths. ABC News has reported 37. Other outlets have cited 39. These aren't small rounding differences; they're close to double, which matters enormously if you're a family member trying to find out whether someone survived.",
+              "This kind of gap happens during almost every major disaster, for a simple reason: in the first days, nobody has finished counting. Rescue teams are still pulling people from buildings, some confirmed dead and some confirmed alive, and different news organisations are getting partial updates from different local officials, hospitals, or rescue teams at different hours. A number that was accurate at 9am can be outdated by noon. Reporters have to choose whether to print the most recent figure they've heard, even knowing it will likely be wrong by the next update.",
+              "There's an added wrinkle here. China's government runs its own major news service, called state media — most notably Xinhua — which usually publishes official casualty figures for disasters inside the country. In this case, no figure from Xinhua was available to compare against what Western outlets were reporting, so there's no way to cross-check the numbers circulating internationally against China's own official count. That doesn't mean the Western figures are wrong; it just means the usual way of checking — comparing two independent sources — wasn't possible this time.",
+              "Meanwhile, the cold is doing its own damage. Several outlets have flagged freezing temperatures as a direct threat to anyone still trapped under rubble, since a person who survives a collapse can still die of exposure within hours if rescuers don't reach them. That's why search-and-rescue operations in winter earthquakes are measured in hours, not days — every extra hour searching one site is an hour not spent at the next."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Earthquakes like this are a reminder that disasters don't come with a finished story attached — the numbers you read in the first days are often provisional, revised, or flatly contradicted by the next outlet you check. Learning to notice that gap, rather than just picking whichever number sounds most dramatic, is a useful habit for reading any breaking news, not just this one."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Magnitude"
+              },
+              "def": {
+                "en": "A number that measures how much energy an earthquake released, where each whole step up represents roughly 30 times more energy than the one below it."
+              }
+            },
+            {
+              "term": {
+                "en": "Search-and-rescue operation"
+              },
+              "def": {
+                "en": "An organised effort, usually by trained teams with equipment like cranes and listening devices, to find and pull survivors out of collapsed or dangerous structures."
+              }
+            },
+            {
+              "term": {
+                "en": "State media"
+              },
+              "def": {
+                "en": "News organisations that are owned or directly controlled by a government, which can make them a useful source for official information but also means they may present events in a way that favours that government."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When death toll figures conflict wildly during an unfolding disaster, should news outlets publish the numbers they have anyway, or wait until the count is more settled?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Publish now"
+                  },
+                  "points": {
+                    "en": [
+                      "Families and governments need whatever information exists immediately, even if it's incomplete, to make decisions about aid and search priorities.",
+                      "Waiting for a 'final' number could take weeks, and silence during that time isn't neutral — it leaves a vacuum that rumours and panic can fill instead.",
+                      "Being transparent about uncertainty, by citing a range and naming the source of each figure, lets readers judge the reliability themselves rather than being kept in the dark."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait for verification"
+                  },
+                  "points": {
+                    "en": [
+                      "A wrong number that spreads widely is hard to correct later — many people will remember the first figure they saw even after it's revised.",
+                      "Publishing a dramatic high-end figure before it's confirmed can shape international reaction and aid decisions based on information that later turns out to be false.",
+                      "Conflicting numbers from different outlets can damage trust in all of them, even the ones that turn out to have been closer to correct."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a disaster happens inside a country whose media is state-controlled, should international journalists still rely on that government's official casualty figures at all?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Use official figures"
+                  },
+                  "points": {
+                    "en": [
+                      "Local officials, hospitals and rescue teams on the ground often have access to better real-time information than any outside journalist possibly could.",
+                      "Refusing to cite official numbers at all leaves a total information gap, which helps no one trying to understand the scale of what happened.",
+                      "Most governments, even controlling ones, have little incentive to lie about something as checkable on the ground as a death count in a specific town."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Treat them with real skepticism"
+                  },
+                  "points": {
+                    "en": [
+                      "Governments have historically under-reported disaster deaths to avoid appearing responsible or to prevent public anger, which is a documented pattern in multiple countries.",
+                      "Without a free press able to independently check official claims inside the country, there's no real way to catch an undercount if one happens.",
+                      "Treating a controlled government's figures as equivalent to an independently verified count risks laundering propaganda as fact."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
