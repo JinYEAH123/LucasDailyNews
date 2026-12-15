@@ -1,0 +1,800 @@
+{
+  "date": "2026-12-15",
+  "window": {
+    "start": "2026-12-14T12:00:00-07:00",
+    "end": "2026-12-15T12:00:00-07:00",
+    "label": {
+      "en": "News from Monday 12:00 PM to Tuesday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-15T12:27:03-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "GLOBAL",
+      "source": {
+        "title": "Trump to host global leaders including Xi Jinping at G20",
+        "publisher": "ABC News",
+        "url": "https://abcnews.com/Politics/trump-host-global-leaders-including-xi-jinping-g20/story?id=138827178"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Russia, Ukraine agree to Christmas and New Year ceasefire"
+          },
+          "summary": {
+            "en": "Lays out exactly what was agreed for the holiday pause and how Moscow confirmed it, which helps explain how firm (or fragile) the announcement really is."
+          },
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/russia-ukraine-war-ceasefire-christmas-new-year-holidays/"
+        },
+        {
+          "title": {
+            "en": "G20 summit: Putin, Trump and the war in Ukraine"
+          },
+          "summary": {
+            "en": "Covers how other leaders responded to Putin's video address and pushed for a full end to the war, not just a pause."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "US and Vietnam sign trade deal ending nearly all tariffs"
+          },
+          "summary": {
+            "en": "Covers a separate deal struck at the same summit, showing how the gathering produced consequences beyond the ceasefire news."
+          },
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/watch-u-s-and-vietnam-sign-trade-deal-that-ends-nearly-all-tariffs-on-american-goods"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Trump Says Russia and Ukraine Will Pause Fighting for Christmas"
+          },
+          "hook": {
+            "en": "President Trump hosted world leaders at his own golf resort in Florida this week. He announced that Russia and Ukraine have agreed to stop fighting for three days around Christmas. But many leaders at the meeting were not ready to celebrate yet."
+          },
+          "story": {
+            "en": [
+              "The leaders of 20 of the world's biggest countries met at a resort called Doral, near Miami. It belongs to President Trump, and he was the host this time. These yearly meetings are called the G20 summit, where leaders talk about money, trade, and big problems in the world.",
+              "At this summit, Trump said Russia and Ukraine had agreed to a complete ceasefire from December 24th to the 26th. A ceasefire means both sides stop shooting and fighting for a set time. Russia's leader, Vladimir Putin, joined the meeting by video screen instead of flying there, and Russia's army confirmed the pause in an online message.",
+              "Other leaders were not so sure this was great news. Germany's leader Friedrich Merz, Britain's Andy Burnham, and Italy's Giorgia Meloni all pushed Putin's team to end the war for good, not just pause it for a few holiday days. Russia and Ukraine have been fighting since 2022, and short pauses have been promised before without always being kept.",
+              "The same meeting produced other news too. The United States and Vietnam agreed to remove almost all taxes on goods traded between them, called tariffs. Trump also met again with China's leader, Xi Jinping, to keep talking about trade between their two huge countries."
+            ]
+          },
+          "why_it_matters": {
+            "en": "A ceasefire, even a short one, means families in Ukraine and Russia might get a few days without explosions near their homes, a bit like a timeout called in the middle of a long, tiring fight. But because nobody can be sure the pause will actually happen or last, it is a bit like a promise from someone who has broken promises before — you want to believe it, but you watch closely to see if it's kept."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Ceasefire"
+              },
+              "def": {
+                "en": "A ceasefire is an agreement where two sides fighting a war promise to stop shooting for a certain amount of time."
+              }
+            },
+            {
+              "term": {
+                "en": "Summit"
+              },
+              "def": {
+                "en": "A summit is a big meeting where the leaders of many countries come together to talk about important problems."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair to call a three-day pause in fighting 'good news,' even though the war could start again right after?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, celebrate it"
+                  },
+                  "points": {
+                    "en": [
+                      "Even a few days without fighting means fewer people get hurt or scared.",
+                      "Families get a small chance to rest, celebrate, and feel normal again.",
+                      "Small pauses sometimes lead to longer ones if both sides see they can work."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't celebrate yet"
+                  },
+                  "points": {
+                    "en": [
+                      "If everyone cheers too soon, leaders might feel they've already done enough and stop trying harder.",
+                      "A pause that ends in three days doesn't fix anything that caused the war.",
+                      "Past promises like this one haven't always been kept, so celebrating could be misleading."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When countries are fighting, should other leaders push hard for the war to end completely, or is it better to accept small steps like a holiday pause?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Push for a full stop"
+                  },
+                  "points": {
+                    "en": [
+                      "Every extra day of war means more people lose their homes or their lives.",
+                      "Settling for small pauses might let the fighting drag on for years.",
+                      "Leaders with power should use it to demand real peace, not just a quiet holiday."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Accept small steps first"
+                  },
+                  "points": {
+                    "en": [
+                      "Demanding everything at once might make one side walk away from talks entirely.",
+                      "Small pauses can build trust between enemies, like a first step before a bigger one.",
+                      "Rushing peace talks has sometimes made wars worse instead of better in the past."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Trump Announces a Christmas Truce for Ukraine — But No One Is Celebrating Yet"
+          },
+          "hook": {
+            "en": "At a summit of world leaders hosted at his own Florida resort, President Trump announced that Russia and Ukraine have agreed to stop fighting for three days over Christmas. It's the third such pause announced this winter, after similar breaks were promised around Orthodox Christmas and New Year's. But several leaders at the same summit stood up and told Putin's foreign minister, to his face, that a pause isn't peace."
+          },
+          "story": {
+            "en": [
+              "Every year, the leaders of the world's twenty largest economies — a group called the G20, which includes the US, China, Russia, the UK, Germany, and others — meet to coordinate on things like trade and global crises. This year's summit was hosted by President Trump at Doral, his golf resort near Miami, and it produced two big headlines at once: a ceasefire announcement for the war in Ukraine, and a trade deal that removes nearly all tariffs (taxes on imported goods) between the US and Vietnam.",
+              "The ceasefire news came directly from Trump, who told the summit that Russia and Ukraine had agreed to a 'complete ceasefire' from December 24 to 26. Russia's defense ministry backed this up with its own statement on Telegram, the messaging app Russian officials often use for public announcements. Vladimir Putin, Russia's president, didn't attend in person — he addressed the summit by video link instead, which is itself a signal: he gets to make his case without facing other leaders' questions directly.",
+              "And those questions would have been pointed. Germany's chancellor Friedrich Merz, Britain's Andy Burnham, and Italy's Giorgia Meloni all used the summit to press Putin and his foreign minister, Sergei Lavrov, on why the war should pause for a few days rather than end. Their message was essentially: a three-day truce around a holiday is easy to announce and easy to break, and it doesn't cost Russia anything strategically. This is now the third pause of its kind this winter, after ones timed to Orthodox Christmas (celebrated in early January by Russian and Ukrainian Christians) and New Year's — a pattern that looks less like a path to peace and more like a recurring photo opportunity.",
+              "That skepticism is the real story here. A ceasefire announcement is just words until it's tested — there's no independent monitoring in place to confirm fighting actually stops, no enforcement mechanism if it doesn't, and no track record from the earlier pauses showing they were fully honored. Wars have had holiday truces before, including famously in the First World War, and they've rarely changed the war's trajectory once the holiday passed.",
+              "The same summit also delivered something more concrete: a trade deal between the US and Vietnam eliminating almost all tariffs on American goods entering Vietnam, and another round of talks between Trump and China's leader Xi Jinping. Trade deals are measurable — tariffs either come down or they don't, and customs data will show which. A ceasefire, by contrast, is only as real as what happens on the ground over the next three days."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Wars that drag on for years don't just affect the people fighting — they keep food and energy prices unpredictable worldwide, including at the supermarket your family shops at, because Russia and Ukraine are major exporters of wheat and other grain. A real ceasefire would matter enormously; a symbolic one that collapses after the holiday changes very little except, perhaps, how much attention the war gets in the meantime."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "G20"
+              },
+              "def": {
+                "en": "A group of the world's twenty largest economies whose leaders meet regularly to coordinate on trade, finance, and global crises."
+              }
+            },
+            {
+              "term": {
+                "en": "Ceasefire"
+              },
+              "def": {
+                "en": "An agreement between sides in a conflict to stop fighting for a set period, which may or may not lead to a longer-lasting peace."
+              }
+            },
+            {
+              "term": {
+                "en": "Tariff"
+              },
+              "def": {
+                "en": "A tax a government charges on goods imported from another country, usually making those goods more expensive for buyers."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it better for world leaders to publicly pressure a country like Russia at a summit, or to push privately behind closed doors?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Public pressure"
+                  },
+                  "points": {
+                    "en": [
+                      "Public statements create accountability — leaders are on record and harder to quietly backtrack from.",
+                      "It shows citizens and allies that someone is pushing back, which matters for public trust and unity.",
+                      "Private diplomacy with no public cost has let wars drag on before without real consequences for the aggressor."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Private diplomacy"
+                  },
+                  "points": {
+                    "en": [
+                      "Public confrontation can make a leader dig in to avoid looking weak in front of cameras, making compromise harder.",
+                      "Sensitive negotiations often need room to make concessions quietly that would be politically impossible to admit to in public.",
+                      "Grandstanding at a summit can be more about domestic audiences back home than about actually ending the war."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Do short, repeated holiday ceasefires help end a war, or do they mainly let the fighting continue longer by easing pressure at key moments?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "They help"
+                  },
+                  "points": {
+                    "en": [
+                      "Any pause in fighting saves lives immediately, even if it's brief, and civilians get real relief during it.",
+                      "Repeated pauses can build small amounts of trust and communication between sides that didn't exist before.",
+                      "A ceasefire that holds, even briefly, sets a precedent that could eventually be extended further."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "They don't"
+                  },
+                  "points": {
+                    "en": [
+                      "A pause with no monitoring or enforcement costs an aggressor nothing and can be used to regroup or resupply.",
+                      "Repeated short truces can create an illusion of progress that reduces international pressure to push for an actual end to the war.",
+                      "If past holiday pauses weren't fully honored, announcing new ones without accountability just repeats a pattern rather than breaking it."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "society",
+      "region": "GLOBAL",
+      "source": {
+        "title": "Thousands displaced by earthquake in northwest China face extreme cold",
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/15/thousands-displaced-by-earthquake-in-northwest-china-face-extreme-cold"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Deadly earthquake kills at least 61 in northwest China"
+          },
+          "summary": {
+            "en": "The initial on-the-ground account of the quake's destruction in Gansu's mountain towns, useful for the scale of damage before the displacement crisis set in."
+          },
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/14/deadly-earthquake-kills-least-61-northwest-china/"
+        },
+        {
+          "title": {
+            "en": "China earthquake kills at least 61 — why Gansu region is so vulnerable"
+          },
+          "summary": {
+            "en": "Explains the geological and construction reasons this region keeps suffering severe earthquake damage, giving the disaster historical context."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable"
+        }
+      ],
+      "further": [],
+      "videos": [
+        {
+          "title": "China earthquake rescue efforts in Gansu",
+          "channel": "Associated Press",
+          "url": "https://www.youtube.com/watch?v=9cKywOZxMz4",
+          "summary": {
+            "en": "Shows rescuers working through collapsed buildings in freezing conditions as the search for survivors continues."
+          }
+        }
+      ],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Earthquake Shakes Mountain Towns in China, Dozens Killed"
+          },
+          "hook": {
+            "en": "Early Monday morning, the ground shook hard in a mountainous part of China. Buildings came down in small towns, and at least 62 people died, with more than 150 hurt. Thousands of people now have no home to sleep in, during freezing winter weather."
+          },
+          "story": {
+            "en": [
+              "The earthquake struck a place called Huining County, in Gansu province, in northwest China. Many people were still asleep when it hit.",
+              "Scientists don't fully agree on how strong it was. China's own earthquake scientists measured it at 5.8. American scientists, at an agency called USGS, measured it at 5.4. That gap matters more than it sounds — each whole number up on this scale means an earthquake is about ten times stronger.",
+              "More than 7,000 people have lost their homes. They are now camping outdoors in temperatures around -4°C, cold enough to freeze water solid. Rescue workers are digging through crumbled buildings, still searching for people who might be trapped alive.",
+              "China's leader, Xi Jinping, was far away at a meeting of world leaders in Miami, USA, when the earthquake struck. He ordered rescue teams into action from there. The death count keeps rising — first about 39, then 54, then 61, then 62 — and it will likely climb higher as searching continues."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Imagine your house shaking in the middle of the night, then having to sleep outside in weather cold enough to freeze a puddle solid. Earthquakes can strike almost anywhere without warning, and when they do, how fast help arrives can decide whether people survive."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Magnitude"
+              },
+              "def": {
+                "en": "A number that tells how strong an earthquake is, where each extra whole number means the earthquake was about ten times more powerful."
+              }
+            },
+            {
+              "term": {
+                "en": "Displaced"
+              },
+              "def": {
+                "en": "When people are forced out of their homes because it isn't safe to stay, and they need somewhere new to go."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If a country's leader is away at an important meeting when a disaster hits home, should they rush back right away?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Go home"
+                  },
+                  "points": {
+                    "en": [
+                      "Being there in person shows people their leader truly cares.",
+                      "A leader on the ground can see the damage firsthand and decide faster.",
+                      "People who are suffering want to know their leader dropped everything for them."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Lead from afar"
+                  },
+                  "points": {
+                    "en": [
+                      "Phones and video calls let a leader give orders instantly from anywhere in the world.",
+                      "The meeting they're attending might also matter a lot, and leaving could cause other problems.",
+                      "Flying home takes time that could instead be spent organizing help immediately."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When the number of people who died keeps changing as rescuers keep searching, should the news report it right away, or wait until it's sure?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Report right away"
+                  },
+                  "points": {
+                    "en": [
+                      "People want to know what's happening as soon as possible, even if the number isn't final.",
+                      "Early numbers can help other countries decide how much help to send, and quickly.",
+                      "Waiting for a 'final' number could take days or weeks, leaving everyone in the dark."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait until certain"
+                  },
+                  "points": {
+                    "en": [
+                      "A number that keeps changing can confuse or frighten people without reason.",
+                      "Getting it wrong first and correcting it later can make people trust the news less.",
+                      "Families of missing people might see a low early number and wrongly believe their loved one is safe."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "A Deadly Quake in Rural China, and a Death Toll That Keeps Climbing"
+          },
+          "hook": {
+            "en": "An earthquake hit a mountainous county in Gansu province, China, early Monday morning, killing at least 62 people and injuring more than 150. Over 7,000 people have been forced out of their homes into freezing temperatures, and rescuers are still searching the rubble for survivors. The death toll has been revised upward several times already and is expected to rise further."
+          },
+          "story": {
+            "en": [
+              "The earthquake struck Huining County, a rural, mountainous area in Gansu province, in the early hours of Monday morning, when most people were asleep. China's own seismic agency (the government body that measures and tracks earthquakes) recorded it at magnitude 5.8. The US Geological Survey, America's independent earthquake-monitoring agency, measured the same quake at 5.4. That difference might sound small, but the magnitude scale used to measure earthquakes is logarithmic, meaning each whole number represents roughly 32 times more energy released than the number below it — so even a gap of a few tenths of a point reflects a real disagreement about how powerful the quake actually was.",
+              "The death toll has moved quickly and unevenly through the day: first around 39, then 54, then 61, then 62. This kind of repeated revision is normal in the early aftermath of a disaster, not a sign that officials are hiding something or getting it wrong on purpose. Rescue teams are working through collapsed buildings in remote mountain villages, and confirming each death takes time — bodies have to be found, identified, and counted, often in places where roads are damaged and communication is difficult. More than 150 people have been injured, and the number of people displaced from their homes has already passed 7,000.",
+              "What makes this quake especially dangerous is not just its strength but its timing and location. It hit a poor, rural part of China where many homes are older and less likely to be built to modern earthquake standards, and it struck in winter, with overnight temperatures around -4°C (24°F). People who have lost their homes, or whose homes are too damaged to safely re-enter, are now sleeping in temporary shelters or outdoors in freezing cold — a second danger stacked on top of the earthquake itself.",
+              "China's leader, Xi Jinping, was in Miami attending the G20 summit, an annual meeting of the world's largest economies, when the earthquake hit. Rather than cutting his trip short, he ordered China's rescue and relief operations from abroad, relying on government agencies and local officials to carry out the response on the ground. This is a common pattern for heads of state during disasters: they issue instructions and release funding remotely while trusting trained emergency services to do the physical work of rescue.",
+              "The gap between the Chinese and American magnitude readings is also a reminder that even basic facts about a disaster can be contested. Different countries' seismic agencies use somewhat different equipment, methods, and models to calculate magnitude, and they don't always agree — not because one side is lying, but because measuring the energy of an earthquake from a distance is a more approximate science than it might seem."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Earthquakes like this one are a reminder that disaster response depends heavily on where you live — a quake of similar strength in a wealthier, better-built region often causes far less death and damage. It's also a window into how governments make decisions under pressure: what gets reported, when, and by whom, shapes how the rest of the world understands a crisis as it's still unfolding."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Magnitude"
+              },
+              "def": {
+                "en": "A number that measures how much energy an earthquake releases, where each whole point up the scale means roughly 32 times more energy, not just a small increase."
+              }
+            },
+            {
+              "term": {
+                "en": "US Geological Survey (USGS)"
+              },
+              "def": {
+                "en": "An independent American government agency that monitors earthquakes worldwide and often publishes its own measurements separately from a country's own national agency."
+              }
+            },
+            {
+              "term": {
+                "en": "Displaced"
+              },
+              "def": {
+                "en": "Forced to leave your home, usually because it has been destroyed or is no longer safe to live in."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When a country's own earthquake agency and an outside agency like the USGS disagree on how strong a quake was, which measurement should the public trust more?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Trust the national agency"
+                  },
+                  "points": {
+                    "en": [
+                      "Local instruments and local scientists are physically closer to the event and often have more detailed regional data.",
+                      "The national government has every practical incentive to measure accurately, since its own disaster planning and resource allocation depend on getting it right.",
+                      "Foreign agencies use their own separate models and equipment, so a difference in number doesn't automatically mean the local reading is wrong."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Trust the independent international agency"
+                  },
+                  "points": {
+                    "en": [
+                      "Agencies like the USGS use the same consistent method everywhere, making their numbers easier to compare across different disasters and countries.",
+                      "National governments sometimes face political pressure to downplay a disaster's scale, even if few people are consciously lying.",
+                      "An outside agency has no local reputation or political outcome riding on the number it publishes."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When disaster strikes at home, should a national leader cut short an international trip to return and lead in person, or is directing the response remotely just as good?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Return home immediately"
+                  },
+                  "points": {
+                    "en": [
+                      "A leader's physical presence can reassure frightened citizens that the government is taking the crisis seriously.",
+                      "Being on the ground allows a leader to see conditions directly rather than relying entirely on reports passed up through layers of officials.",
+                      "In many cultures, showing up in person is itself part of how trust and legitimacy are maintained during a crisis."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Stay and direct remotely"
+                  },
+                  "points": {
+                    "en": [
+                      "Modern communication means orders, funding, and coordination can be delivered just as fast from a video call as from the disaster site.",
+                      "Leaving an international summit early can damage relationships and deals that matter to millions of the leader's own citizens in other ways.",
+                      "The people actually needed on the ground are trained rescue workers and engineers, not a head of state, who would mostly just need to be protected and managed by local staff."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "Stock market today: Dow, S&P, Nasdaq slide as AI trade unwinds",
+        "publisher": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dow-p-133813134.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Oracle (ORCL) Q2 earnings report"
+          },
+          "summary": {
+            "en": "Breaks down Oracle's cloud revenue growth and mounting debt in detail, explaining why its results were read as a counterweight to the broader AI-stock selloff."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Opinion: The US economy is basically an AI economy now"
+          },
+          "summary": {
+            "en": "Argues that so much of US growth and stock performance now depends on AI-related spending that a slowdown in that trade could ripple through the whole economy."
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/opinion-u-economy-basically-ai-232745810.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The Stock Market Takes a Big Tumble Over AI Companies"
+          },
+          "hook": {
+            "en": "On Monday, the prices of many computer chip companies dropped sharply on Wall Street, which is where people buy and sell tiny pieces of companies called 'stocks.' One day earlier, a similar drop had already wiped out about $1.5 trillion in value — that's roughly like erasing the entire yearly earnings of a mid-sized country in a single day. Nvidia, a company that makes powerful chips used for artificial intelligence, hit its lowest price all year."
+          },
+          "story": {
+            "en": [
+              "Imagine a classroom where ten kids are trading trading cards. If everyone suddenly decides one popular card isn't worth as much, its price crashes — and so does the mood of anyone holding a big stack of them.",
+              "That's a little like what happened on Wall Street. Companies that make computer chips for artificial intelligence, like Nvidia, Intel, and Qualcomm, all dropped in value. People got worried that the Federal Reserve — the group in charge of U.S. money — might raise interest rates, which makes borrowing money more expensive for companies trying to grow.",
+              "Not every company had bad news. Oracle, another tech company, reported that its cloud computing business — basically renting out computer power over the internet — grew by huge amounts. But Oracle has also borrowed about $135 billion to build that business, which is an enormous amount of debt to pay back.",
+              "Some people now describe the whole U.S. economy as 'an AI economy,' meaning a handful of artificial intelligence companies have become so big that their ups and downs can shake the entire stock market."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Lots of families have retirement savings or investments tied to the stock market, even if they don't buy stocks themselves — through things like pension funds. When a few giant tech companies wobble, it can ripple out and affect jobs, prices, and how much money is available for banks to lend to regular businesses."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "stock market"
+              },
+              "def": {
+                "en": "A place — now mostly online — where people buy and sell small pieces of ownership in companies, called stocks."
+              }
+            },
+            {
+              "term": {
+                "en": "interest rate"
+              },
+              "def": {
+                "en": "The extra cost you pay when you borrow money, like a fee charged for using someone else's cash for a while."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it risky for a country's whole economy to depend so heavily on just a few companies doing well?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, too risky"
+                  },
+                  "points": {
+                    "en": [
+                      "If those few companies struggle, way too many jobs and savings get hurt at once.",
+                      "It's safer when success is spread across lots of different industries, like farming, building, and healthcare too.",
+                      "Relying on one exciting new technology can create a 'bubble' that eventually pops and surprises people."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's normal for new technology"
+                  },
+                  "points": {
+                    "en": [
+                      "Every big new invention, like cars or the internet, had a period where a few companies led the way.",
+                      "Those leading companies often create many new jobs and products that help other industries later.",
+                      "Markets naturally adjust over time, so short-term ups and downs don't mean lasting damage."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should everyday people put their savings into stocks that can jump up or crash down so quickly?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's worth it"
+                  },
+                  "points": {
+                    "en": [
+                      "Over many years, stocks have historically grown people's savings more than just keeping cash in a jar.",
+                      "Everyone deserves the chance to grow their money, not just wealthy investors.",
+                      "If you don't need the money right away, you can wait out the bad days until prices recover."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's too risky for regular people"
+                  },
+                  "points": {
+                    "en": [
+                      "Sudden drops like this one can wipe out savings right when someone needs the money, like for college or a house.",
+                      "Not everyone understands how stock markets work well enough to make safe choices.",
+                      "Big company decisions, which regular people can't control, can suddenly change everything overnight."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Nvidia Hits a New Low as Wall Street's AI Rally Cracks Under Pressure"
+          },
+          "hook": {
+            "en": "For the second day running, US stock markets sold off hard, driven almost entirely by a retreat from artificial intelligence companies. Nvidia, the chipmaker that has symbolised the AI boom, fell to its lowest point of the year — down more than 35% since January — while the Dow Jones index dropped over 600 points. One bright spot, Oracle, posted blowout earnings after the market closed, but even that came with a warning sign: the company's debt has climbed to nearly $135 billion."
+          },
+          "story": {
+            "en": [
+              "On Sunday, roughly $1.5 trillion was wiped off the value of US stocks in a single session — a number so large it is easier to picture as a comparison than a figure: it's close to the entire annual economic output of a country like Spain, gone from paper wealth in one day. Monday brought more of the same. The Dow Jones Industrial Average, an index that tracks 30 major American companies, fell by more than 600 points. Chipmakers took the heaviest hits: alongside Nvidia's slide, Intel, Texas Instruments, Qualcomm and Applied Materials all dropped sharply.",
+              "The immediate trigger was fear that the Federal Reserve — the US central bank, which sets the interest rate at which money is borrowed across the economy — will keep pushing interest rates higher. When rates rise, borrowing becomes more expensive and future profits are worth less in today's money, which hits hardest the companies whose value rests on promises of huge growth years from now. That describes AI companies almost perfectly: investors have bid up their stock prices based on the bet that AI will reshape industries for decades, so any sign that money will cost more to borrow makes that bet look shakier.",
+              "Nvidia is the clearest case. The company makes the specialised chips that power AI systems, and its stock has been the single biggest driver of US market gains for the past two years. Its current fall has erased all the stock market gains made since its co-founder and chief executive, Jensen Huang, returned to lead a renewed push into AI chip design — a reminder that a rally built fast on optimism can unwind just as fast when that optimism wavers.",
+              "Not every signal pointed down. Oracle, a business software and cloud computing company, reported earnings after Monday's markets closed that beat what analysts had expected. Its cloud revenue — money made from renting out computing power and storage over the internet — rose 80% to $14.3 billion, and the more specific cloud infrastructure business grew 146%. That is genuine, measurable growth, not just investor hope. But Oracle has been borrowing enormous sums to build the data centres AI requires, and its debt load is now approaching $135 billion, which is itself a bet that the growth will keep arriving fast enough to cover the repayments.",
+              "What makes this moment unusual is how concentrated it all is. Commentators have started describing the US stock market, and even the broader economy, as having effectively become 'an AI economy' — meaning that a handful of companies tied to artificial intelligence now account for so much of the market's total value that their fortunes move the whole index. When a sector that dominant has a bad week, it doesn't just hurt people who bought individual tech stocks; it drags down retirement funds, index funds and pension pots that most ordinary investors hold without ever picking a single stock themselves."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If your family has a pension, a retirement account, or savings invested in a typical index fund, a chunk of that money is riding on AI stocks whether anyone chose it that way or not — these companies have grown so large that they now make up an outsized share of the whole market. A sharp, sustained fall wouldn't just be a headline; it could mean smaller retirement balances, companies freezing hiring, or tech products and services getting pricier if their makers suddenly need to cut costs."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Interest rates"
+              },
+              "def": {
+                "en": "The cost of borrowing money, set largely by a country's central bank, which rises and falls to influence how much people and businesses spend and invest."
+              }
+            },
+            {
+              "term": {
+                "en": "Stock market rout"
+              },
+              "def": {
+                "en": "A sudden, sharp fall in the price of many stocks at once, usually driven by a shift in investor confidence rather than a single company's performance."
+              }
+            },
+            {
+              "term": {
+                "en": "Cloud infrastructure"
+              },
+              "def": {
+                "en": "The physical data centres and computing power that companies rent out over the internet so others can run software, store data, or train AI systems without owning the hardware themselves."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it a problem that so much of the US stock market's value now depends on just a handful of AI companies?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's a dangerous concentration"
+                  },
+                  "points": {
+                    "en": [
+                      "When a few companies make up such a large share of major indexes, their stumbles can drag down pensions and savings for millions of people who never chose to bet on AI specifically.",
+                      "Markets this concentrated can inflate prices based on excitement rather than proven profit, making a painful correction more likely, not less.",
+                      "If AI's return on investment turns out slower than promised, the damage won't stay contained to tech investors — it will ripple into jobs, borrowing costs, and consumer confidence across the whole economy."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it reflects real value being created"
+                  },
+                  "points": {
+                    "en": [
+                      "These companies dominate because they are genuinely building technology that is transforming how businesses and governments operate, not because of hype alone.",
+                      "Modern savings are already spread across thousands of companies through index funds, so even a concentrated top tier doesn't mean undiversified risk for most ordinary investors.",
+                      "Markets have weathered dominant sectors before — railroads, oil, banking — and adjusted over time without the dominance itself being the root problem."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the Federal Reserve raise interest rates further to cool speculative investment, even if it risks slowing the broader economy?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, rein in the speculation now"
+                  },
+                  "points": {
+                    "en": [
+                      "Letting speculative bubbles grow unchecked tends to make the eventual correction worse, hurting more people when it finally comes.",
+                      "Higher rates protect everyday savers by making saving itself pay better, rather than pushing them to chase risky stocks for any decent return.",
+                      "A central bank's job is long-term stability, not propping up a rally in one sector, however exciting that sector's technology might be."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't choke off growth to fight a maybe-bubble"
+                  },
+                  "points": {
+                    "en": [
+                      "AI investment is funding real infrastructure and real jobs right now; raising rates risks strangling genuine innovation to prevent a crash that might not happen.",
+                      "Higher rates raise borrowing costs for everyone, including small businesses and families with mortgages, not just speculative tech investors.",
+                      "Acting on fear of a bubble before it's confirmed by actual data risks causing the very recession the Fed is trying to avoid."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
