@@ -1,0 +1,821 @@
+{
+  "date": "2026-12-17",
+  "window": {
+    "start": "2026-12-16T12:00:00-07:00",
+    "end": "2026-12-17T12:00:00-07:00",
+    "label": {
+      "en": "News from Wednesday 12:00 PM to Thursday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-17T16:45:23-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "tech",
+      "region": "GLOBAL",
+      "source": {
+        "title": "Four states sue AI companies, including OpenAI and Anthropic, over safety concerns",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Four states sue Anthropic, OpenAI, Meta, SpaceX over safety concerns"
+          },
+          "summary": {
+            "en": "CNBC lays out which companies are named and the specific 'high-risk' development claims in the complaint, filling in detail on the legal theory behind the suit."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+        },
+        {
+          "title": {
+            "en": "States sue AI companies over 'high-risk' AI"
+          },
+          "summary": {
+            "en": "CBS News explains the remedy the states are seeking — a court-ordered pause — and how it differs from past AI lawsuits focused on copyright or privacy."
+          },
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "New Mexico's attorney general explains the AI safety lawsuit"
+          },
+          "summary": {
+            "en": "A follow-up interview with Raúl Torrez expands on why state officials, rather than federal regulators, are leading this legal push and what 'independent, enforceable safety standards' would look like in practice."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez"
+        }
+      ],
+      "videos": [
+        {
+          "title": "Four states sue AI developers, seek pause on frontier model releases",
+          "channel": "YouTube",
+          "url": "https://www.youtube.com/watch?v=1xts40RCZwc",
+          "summary": {
+            "en": "A short news explainer walking through which companies were sued and what the states are asking the court to order."
+          }
+        }
+      ],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Four U.S. States Try to Make Nine AI Giants Slow Down"
+          },
+          "hook": {
+            "en": "On Wednesday, four U.S. states went to court against nine of the biggest companies building artificial intelligence, or AI. They did not say any AI had already hurt someone. Instead, they asked a judge to stop the companies from building more powerful AI until outside experts check that it is safe."
+          },
+          "story": {
+            "en": [
+              "AI companies build computer programs that can chat with you, write stories, or answer questions, almost like a very fast, very well-read assistant. Companies keep making these programs smarter and smarter, racing to build the next one before anyone else does.",
+              "Four states — Rhode Island, Kentucky, New Mexico, and New Hampshire — say that race has gotten too fast and too risky. They sued nine companies at once: five American ones, including OpenAI, Google, and Meta, and four Chinese ones, including Alibaba and DeepSeek. This is the first time U.S. states have sued American and Chinese AI companies together in the same case.",
+              "The states are not asking for money. They want a judge to order a pause on the riskiest kinds of AI until independent safety experts — people who don't work for the companies — check them over and set real safety rules, the way a crash-test lab checks a new car before it hits the road.",
+              "The companies have not answered in court yet. Legal experts say this will be a hard case to win, partly because it is unclear whether a U.S. court even has the power to order Chinese companies to do anything at all."
+            ]
+          },
+          "why_it_matters": {
+            "en": "You might already use AI chatbots for homework help, games, or asking questions when you're curious. This case is about whether anyone double-checks that these tools are safe before millions of kids and adults start relying on them."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "artificial intelligence (AI)"
+              },
+              "def": {
+                "en": "Computer programs built to do things that usually need a human brain, like chatting, writing, or recognizing pictures."
+              }
+            },
+            {
+              "term": {
+                "en": "attorney general"
+              },
+              "def": {
+                "en": "The top lawyer for a U.S. state, whose job includes suing companies or people on behalf of everyone who lives there."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a judge be allowed to order AI companies to pause building new AI until it's proven safe?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, pause it"
+                  },
+                  "points": {
+                    "en": [
+                      "If something as powerful as AI goes wrong, it could affect millions of people at once, so it's worth being extra careful.",
+                      "Once a risky AI is released and causes harm, you can't take it back — a pause lets problems get caught first.",
+                      "Independent checks, like the crash tests cars go through, build trust that something is actually safe, not just claimed to be safe."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let them keep building"
+                  },
+                  "points": {
+                    "en": [
+                      "Nobody has shown a specific harm yet, so stopping research punishes companies for something that might never happen.",
+                      "Pausing American companies while other countries keep building could mean falling behind in a technology that matters for the future.",
+                      "Courts and governments often move slowly, and AI safety might be better handled by scientists and engineers than by judges."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should four U.S. states be able to tell giant companies — including ones in another country — what they're allowed to build?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, they should"
+                  },
+                  "points": {
+                    "en": [
+                      "States are responsible for protecting the people who live there, and AI already affects daily life in those states.",
+                      "If no one else is willing to set safety rules, someone has to be the first to try.",
+                      "Laws often start in just one place before spreading everywhere else, so one state acting first isn't unusual."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, they shouldn't"
+                  },
+                  "points": {
+                    "en": [
+                      "Deciding rules for an entire global industry seems like a job for national governments, not four individual states.",
+                      "Chinese companies don't operate under U.S. state laws, so trying to control them could simply fail in court.",
+                      "If every state made its own AI rules, companies could end up facing dozens of different, conflicting laws."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Four US States Sue Nine AI Companies, Asking a Judge to Slow the Race to Build Smarter Machines"
+          },
+          "hook": {
+            "en": "On Wednesday, the attorneys general of four US states — Rhode Island, Kentucky, New Mexico, and New Hampshire — filed a lawsuit against nine of the world's biggest AI companies, including OpenAI, Google, Meta, and China's DeepSeek and Alibaba. They're not claiming any of these companies' AI has hurt anyone yet. Instead, they're asking a federal court to order an independent safety review before development goes any further."
+          },
+          "story": {
+            "en": [
+              "The lawsuit, filed in federal court, names five American companies — Anthropic, OpenAI, Meta, Google's parent Alphabet, and Elon Musk's SpaceX — alongside four Chinese firms: Alibaba, DeepSeek, Moonshot AI, and Z.ai. New Mexico's attorney general, Raúl Torrez, described the goal plainly: he wants a court \"to step in and pace the frontier to come up with independent, enforceable safety standards.\" It's the first time US state governments have sued American and Chinese AI developers together in a single case.",
+              "What makes this lawsuit unusual is what it doesn't say. The states aren't pointing to a chatbot that gave dangerous medical advice or an AI system that caused a specific injury. Their argument is broader: that AI companies are building increasingly powerful \"frontier\" models — the most advanced systems at the cutting edge of what AI can do — faster than anyone can independently verify they're safe. Rather than asking for money, as most lawsuits do, the states want an injunction: a court order that would pause development of the riskiest models until outside safety checks are in place.",
+              "To understand why this matters, picture a new car model being rushed into showrooms before crash tests are finished, because the manufacturer is worried a rival will sell theirs first. The states argue something similar is happening with AI — except instead of competing car companies, it's competing countries and corporations, and the \"crash test\" for a system that could eventually make decisions affecting jobs, medicine, or warfare is far harder to design than one for a car.",
+              "Legal experts are skeptical the lawsuit will get very far, for two main reasons. First, courts need jurisdiction — legal authority over a case — and it's unclear whether a US state court has any authority over Chinese companies that don't operate under American law. Second, even if the case proceeds against the US companies, judges have never been asked to order an entire industry to pause research based on risks that haven't yet materialized into concrete harm. That's normally the kind of decision left to elected lawmakers writing new regulations, not judges interpreting existing law.",
+              "Still, the case matters regardless of whether it succeeds, because it signals that state governments — not just the federal government — are willing to use the courts to try to slow down AI development when they feel national regulation is moving too slowly. If a judge grants even a partial injunction, it would be the first time a US court has directly intervened in the pace of AI research, creating a legal precedent other states, or other countries, could try to copy."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The AI tools being built by these companies are the same ones already showing up in your homework help, your parents' jobs, and the apps on your phone — how fast and how carefully they get built affects what kind of world you grow up using them in. This case is also a preview of a bigger fight to come: who gets to decide how safe is safe enough, when the technology is global but the courts are local."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "attorney general"
+              },
+              "def": {
+                "en": "The top lawyer for a US state government, responsible for enforcing state laws and representing the state in court."
+              }
+            },
+            {
+              "term": {
+                "en": "injunction"
+              },
+              "def": {
+                "en": "A court order that stops someone from doing something, rather than punishing them with money after the fact."
+              }
+            },
+            {
+              "term": {
+                "en": "frontier model"
+              },
+              "def": {
+                "en": "The term AI companies use for their most advanced, most powerful AI systems — the ones pushing the edge of what's currently possible."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should courts be allowed to pause a technology before it has caused any specific, proven harm?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, acting early makes sense"
+                  },
+                  "points": {
+                    "en": [
+                      "Some risks, like those from very powerful AI, could be severe or irreversible once they happen, so waiting for proof of harm might be waiting too long.",
+                      "Courts already issue injunctions in other fields — like environmental law — before damage occurs, when the risk is well-documented.",
+                      "Companies have a financial incentive to downplay risk and move fast, so an outside check is reasonable even without a specific incident."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, courts should wait for real evidence"
+                  },
+                  "points": {
+                    "en": [
+                      "Courts are built to rule on things that actually happened, not to guess what might happen with a technology no one fully understands yet.",
+                      "Writing safety rules for an entire industry is a job for elected lawmakers who can weigh costs and benefits, not judges deciding individual cases.",
+                      "Pausing development based on speculative risk could block beneficial uses of AI that might have emerged if research had continued."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the same AI safety rules be enforced equally on both US and Chinese companies, even though the two countries are geopolitical rivals?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, safety shouldn't depend on nationality"
+                  },
+                  "points": {
+                    "en": [
+                      "If powerful AI is genuinely risky, the risk doesn't care which country built it, so the same standard should apply to everyone.",
+                      "Letting any company skip safety checks just because of where it's based creates an obvious loophole companies would race to exploit.",
+                      "Treating all companies equally gives the lawsuit more moral and legal credibility than if it only targeted American firms."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, this ignores real competitive risk"
+                  },
+                  "points": {
+                    "en": [
+                      "US courts have no real power to enforce anything against Chinese companies, so including them may be symbolic while only actually slowing down American firms.",
+                      "If American companies pause development to comply with a US court order and Chinese companies don't, the US could fall behind in a technology with major economic and military stakes.",
+                      "Treating rival nations' companies identically assumes a level of trust and cooperation that doesn't match the current US-China relationship."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "politics",
+      "region": "GLOBAL",
+      "source": {
+        "title": "China says Trump vowed to cooperate on chips during Xi dinner",
+        "publisher": "Bloomberg",
+        "url": "https://bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "US denies shift on chips, Taiwan after Trump-Xi dinner readout"
+          },
+          "summary": {
+            "en": "NBC News carries the full U.S. official statement denying any change in chip-export or Taiwan policy, the clearest American rebuttal to Beijing's account."
+          },
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/world/china/us-denies-shift-chips-taiwan-trump-xi-dinner-readout-g20-rcna615119"
+        },
+        {
+          "title": {
+            "en": "Trump tells Xi US will export chips to China, Chinese readout says"
+          },
+          "summary": {
+            "en": "ABC News details exactly how the Chinese government's statement was worded and distributed, useful for seeing the precise language at the center of the dispute."
+          },
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-tells-xi-us-export-chips-china-chinese/story?id=138974735"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "AI at the table: Trump and Xi sit down for private dinner as G20 ends"
+          },
+          "summary": {
+            "en": "South China Morning Post, a Hong Kong outlet whose ownership and editorial line lean toward Beijing's framing, gives the fullest version of how China is presenting the dinner as a cooperative win — a view readers should weigh against the U.S. denial above."
+          },
+          "publisher": "South China Morning Post",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Trump and Xi Had Dinner. Afterward, Two Countries Told Two Different Stories"
+          },
+          "hook": {
+            "en": "President Trump and China's leader, Xi Jinping, sat down for a private dinner that lasted about two and a half hours. Afterward, China's government said Trump had agreed to sell China more computer chips. The United States said that was not true, and that nothing has changed."
+          },
+          "story": {
+            "en": [
+              "Trump and Xi met for dinner at the end of a big meeting of world leaders in Florida, called the G20 summit. No cameras or reporters were allowed inside, so nobody outside the room knows exactly what was said.",
+              "Afterward, China's government released its own summary, called a readout. It quoted Trump saying the US would sell more computer chips to China, and that both sides agreed to work together on chips.",
+              "A US official quickly said that was wrong. They told reporters there is 'no change' to the rules on selling chips, and no change to how the US treats Taiwan, a nearby island that China claims as its own.",
+              "Here is the tricky part: the White House has not released its own full account of the dinner, only a short denial. That means China's version is the only detailed story out there, even though the US says it's not accurate."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Computer chips are tiny parts inside almost everything you use, your phone, your game console, even cars. Most of the world's most advanced chips are made on Taiwan, so disagreements between the US and China about chips and about Taiwan can affect what gadgets cost and how safe that island feels. When two powerful countries can't agree on what was said in a private room, it also makes it harder for everyone else to know what to expect next."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "computer chip"
+              },
+              "def": {
+                "en": "A tiny electronic part, smaller than a stamp, that helps phones, computers, and cars think and work."
+              }
+            },
+            {
+              "term": {
+                "en": "readout"
+              },
+              "def": {
+                "en": "A government's own written summary of what happened in a private meeting, shared afterward so the public has some idea what was said."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair that only one country shared a detailed story about what happened at a private dinner?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, that's fine"
+                  },
+                  "points": {
+                    "en": [
+                      "Any country can choose to share its own notes if it wants to look good to its own people.",
+                      "The other country can always speak up and correct it afterward, which the US did.",
+                      "Private meetings are private, so no one owed the full story to anyone."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "If only one side explains what happened, everyone else has to guess at the real truth.",
+                      "People in both countries, and the whole world, are left confused about something that affects them.",
+                      "Staying quiet while the other side talks first lets one story spread unchallenged."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the US and China work together on computer chips even though they don't fully trust each other?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, work together"
+                  },
+                  "points": {
+                    "en": [
+                      "Chips are used for everyday things like phones and cars, so more trading could make useful gadgets cheaper for families everywhere.",
+                      "Countries that trade and talk with each other are sometimes less likely to end up in serious conflict.",
+                      "Chip factories are expensive to build, and sharing technology can help more places make useful things faster."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, stay cautious"
+                  },
+                  "points": {
+                    "en": [
+                      "The most advanced chips can also be used in weapons and military equipment, so sharing them is risky.",
+                      "If the US gives up its lead in chip technology, it may be harder to get that advantage back later.",
+                      "Trusting an agreement made over one private dinner, with no public record, could be a mistake if the other side later denies it too."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Trump and Xi Had a Private Dinner. China Says They Struck a Deal on Chips. Washington Says They Didn't."
+          },
+          "hook": {
+            "en": "After a roughly two-and-a-half-hour private dinner with President Trump at the G20 summit in Florida, China's government published a detailed account claiming Trump agreed to sell more advanced computer chips to China and suggested cooperation 'to the benefit of both sides.' A U.S. official quickly denied it, insisting nothing has changed on chip exports or on America's long-standing position on Taiwan. The strange part: the White House has released no account of its own, so the only detailed version of what was said comes entirely from Beijing."
+          },
+          "story": {
+            "en": [
+              "The dinner happened at the very end of the G20 summit in Doral, Florida, after the formal meetings were done. These closing, one-on-one dinners between leaders are usually informal — no agenda, no army of aides taking notes, just two leaders and maybe a translator. That informality is exactly why what gets said afterward matters so much: there's no official transcript to check anyone's memory against.",
+              "China's government did not wait to publish its version. Its readout — the term for an official summary a government releases after a meeting — quoted Trump directly, saying the United States 'is willing to export more chips to China' and that both sides had 'agreed to work together on chips to the benefit of both sides.' If true, that would be a significant reversal. Since 2022, the U.S. has restricted the sale of advanced chips and the machines used to make them to China, arguing that China could use them to build powerful military technology and AI systems. Loosening that policy, even informally, would ripple through the entire global technology industry, since these export controls shape which companies can sell to the world's second-largest economy.",
+              "A U.S. official responded within the same news cycle, telling NBC News plainly: 'there is no change to our chip or semiconductor export policy... there is no change to our Taiwan policy. We do not support any unilateral change to the status quo.' That last part is about something separate but just as sensitive — America's decades-old position on Taiwan, the self-governing island China claims as its own. The U.S. deliberately avoids saying clearly whether it would defend Taiwan if China tried to take it by force; diplomats call this keeping the 'status quo,' and any hint that it might shift is treated as a serious signal in Taipei, Beijing, and Washington alike.",
+              "What makes this especially hard to untangle is the mismatch in how much each side has said publicly. Beijing put out a detailed, quotable account within hours. Washington has offered only a short denial through a single official, with no formal transcript or readout of its own. That means the public record of this dinner is lopsided by design — one government controlling nearly all the detail, the other only pushing back against it rather than offering its own full version of events.",
+              "Chinese state-linked media have repeated Beijing's framing of a friendly, cooperative breakthrough on chips, which is worth noting because those outlets operate under government direction and have an interest in presenting China's diplomacy favorably. That doesn't make the quotes false, but it does mean the account should be read as China's chosen version of events, not a neutral transcript. Whether Trump actually said something that loose in private, whether it reflects any real shift in policy, or whether it was just dinner-table talk that outlived its casualness once Beijing wrote it down — none of that is settled, and it may not be for some time."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips at the center of this dispute are the same kind that power phones, laptops, and AI systems people use every day, so decisions about who can buy and sell them shape prices and availability well beyond the tech industry. And because Taiwan makes most of the world's most advanced chips, any wobble in America's position there touches both the global economy and the risk of a serious conflict in Asia."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict which products — in this case, advanced computer chips — can be sold to certain countries, usually for national security reasons."
+              }
+            },
+            {
+              "term": {
+                "en": "Readout"
+              },
+              "def": {
+                "en": "An official summary a government releases after a meeting, describing what was discussed or agreed."
+              }
+            },
+            {
+              "term": {
+                "en": "Status quo (on Taiwan)"
+              },
+              "def": {
+                "en": "The U.S. policy of staying deliberately vague about whether it would defend Taiwan militarily, rather than clearly promising to or ruling it out."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Does the U.S.'s brief, vague denial suggest something really was discussed, or is that just how diplomatic denials normally sound?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Something happened"
+                  },
+                  "points": {
+                    "en": [
+                      "Governments usually release fuller transcripts when nothing sensitive took place, so the short, hurried denial is itself a little suspicious.",
+                      "The U.S. statement specifically addressed both chips and Taiwan, which suggests both topics genuinely came up in some form during the dinner.",
+                      "Trump has a history of making loose, informal commitments in private settings that aides later have to walk back or clarify."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "This is normal diplomatic caution"
+                  },
+                  "points": {
+                    "en": [
+                      "Official denials are often kept short on purpose, so as not to escalate a dispute over wording into a bigger diplomatic incident.",
+                      "Beijing has a clear incentive to present any friendly exchange as a major concession, so its detailed readout shouldn't be taken at face value either.",
+                      "A private, informal dinner isn't a negotiation with binding outcomes, so off-the-cuff remarks don't necessarily reflect any real change in policy."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the U.S. consider loosening chip export restrictions to China as a goodwill gesture to ease tensions?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, easing restrictions could help"
+                  },
+                  "points": {
+                    "en": [
+                      "Export restrictions cut into American chip companies' sales and global market share, so some easing could benefit U.S. businesses too.",
+                      "Lower tensions over chips could reduce the risk of a broader economic or military confrontation between two nuclear-armed powers.",
+                      "China will likely develop its own advanced chip technology eventually regardless, so restrictions may only delay rather than prevent the outcome they're meant to stop."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, the security risk outweighs any benefit"
+                  },
+                  "points": {
+                    "en": [
+                      "Advanced chips can be used to build powerful military technology and AI systems, which is exactly the capability the restrictions were designed to slow down.",
+                      "Any sign of flexibility could be read by Beijing as weakness, inviting more pressure on other sensitive issues like Taiwan.",
+                      "Policy made through informal dinner remarks, rather than deliberate government process, risks setting precedent without proper scrutiny or accountability."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "society",
+      "region": "US",
+      "source": {
+        "title": "Border Patrol agent charged with second-degree murder in Alex Pretti shooting",
+        "publisher": "Washington Post",
+        "url": "https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Border Patrol agent charged in Alex Pretti shooting death in Minneapolis"
+          },
+          "summary": {
+            "en": "CBS News lays out the timeline of the Jan. 24 shooting and the specific murder charges filed against Agent Ochoa."
+          },
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/border-patrol-agent-charged-alex-pretti-shooting-death-minneapolis/"
+        },
+        {
+          "title": {
+            "en": "Immigration officer charged with murder in shooting death of Alex Pretti in Minneapolis"
+          },
+          "summary": {
+            "en": "PBS NewsHour and the Associated Press explain the legal questions around prosecuting a federal agent in state court, including qualified immunity and the supremacy clause."
+          },
+          "publisher": "PBS NewsHour/AP",
+          "url": "https://www.pbs.org/newshour/nation/immigration-officer-charged-with-murder-in-shooting-death-of-alex-pretti-in-minneapolis"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Alex Pretti shooting: charges filed amid Twin Cities 'metro surge' enforcement operation"
+          },
+          "summary": {
+            "en": "Axios Twin Cities connects the charges to the wider federal 'metro surge' immigration enforcement campaign in Minneapolis-St. Paul, giving local context on the operation Pretti was protesting."
+          },
+          "publisher": "Axios",
+          "url": "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Nurse Died During an Immigration Arrest — Now the Officer Faces Murder Charges"
+          },
+          "hook": {
+            "en": "In January, a nurse named Alex Pretti went to watch immigration agents arresting people in Minneapolis, a city in the state of Minnesota. A federal agent tackled him and shot him. Pretti died, and now that agent has been charged with murder — the first time this has happened during the government's big nationwide immigration crackdown."
+          },
+          "story": {
+            "en": [
+              "Alex Pretti was 37 years old. He worked in a hospital's ICU, the part of a hospital where the sickest patients are cared for. On January 24th, he went near a protest in Minneapolis, where Border Patrol agents were arresting people as part of an immigration operation.",
+              "A federal agent named Jesus Ochoa tackled Pretti to the ground. Then Ochoa shot him ten times. Pretti died from his injuries.",
+              "Now, prosecutors in Minnesota have charged Ochoa with murder. This is the first time a federal immigration agent has faced criminal charges like this during the current wave of enforcement across the country. But there is a big argument happening about whether Minnesota is even allowed to do this.",
+              "Normally, federal agents are protected by a rule called qualified immunity, which shields them from many lawsuits for things they do on the job. The federal government may try to move this case out of state court and into federal court instead, arguing federal rules should decide what happens. Nobody knows yet who wins that argument — and it could affect how other similar cases are handled all over the country."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This case asks a question that matters everywhere people live: can the place you're standing in — a city, a state — hold a government agent responsible for something they do, even when that agent works for the whole country? It also shows that when something goes wrong during a big government operation, different levels of government can disagree about who gets to decide what justice looks like."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "federal agent"
+              },
+              "def": {
+                "en": "Someone who works for the whole country's government, like Border Patrol, rather than for just one city or state."
+              }
+            },
+            {
+              "term": {
+                "en": "qualified immunity"
+              },
+              "def": {
+                "en": "A legal rule that usually protects government workers, including federal agents, from being sued or punished for things they do while doing their job."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a state be allowed to charge a federal agent with a crime for something that happened during a federal operation?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, states should decide"
+                  },
+                  "points": {
+                    "en": [
+                      "The event happened on that state's ground, so its courts should have a say.",
+                      "If federal agents are always protected, there's no real check on bad behavior.",
+                      "Local prosecutors and juries often know the community and its laws best."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it should stay federal"
+                  },
+                  "points": {
+                    "en": [
+                      "Federal agents follow national rules, so federal courts should judge them to keep things consistent everywhere.",
+                      "If every state could charge federal agents differently, agents might hesitate to do their jobs at all.",
+                      "The country's founding rules give federal law priority in matters involving federal operations."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When someone is hurt during a tense clash with officers, who carries more responsibility — the officer who used force, or the person who chose to be close to the operation?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "The officer carries more responsibility"
+                  },
+                  "points": {
+                    "en": [
+                      "Officers are trained to control their actions even in stressful moments.",
+                      "Officers carry weapons and power that ordinary people do not have.",
+                      "Shooting someone many times suggests more force than needed to stop a threat."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "The protester shares some responsibility"
+                  },
+                  "points": {
+                    "en": [
+                      "Choosing to stand near an active arrest operation carries a known risk.",
+                      "Protests can become chaotic, making it hard for officers to judge danger quickly.",
+                      "Getting physically close to agents during an arrest can make a tense situation worse."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "A Border Patrol Agent Is Charged With Murder — Now Comes a Fight Over Who Gets to Try Him"
+          },
+          "hook": {
+            "en": "On January 24, immigration officers in Minneapolis tackled a man protesting a federal immigration raid. He was shot ten times and died. That man, Alex Pretti, was a 37-year-old ICU nurse — and this week, Minnesota prosecutors charged the Border Patrol agent who shot him, Jesus Ochoa, with second-degree murder. It's the first time any federal immigration agent has faced criminal charges during the current nationwide enforcement push, and it's already turned into a legal standoff over whether a state can even put a federal officer on trial."
+          },
+          "story": {
+            "en": [
+              "Alex Pretti was at a protest against a federal immigration operation in Minneapolis when immigration officers tackled him to the ground. During or after that struggle, Border Patrol agent Jesus Ochoa shot him ten times. Pretti, who worked as an intensive care nurse, died at the scene. Six months later, a Minnesota county prosecutor charged Ochoa with two counts of second-degree murder — a serious charge that in most states means killing someone without planning it in advance, but with intent or extreme recklessness in the moment.",
+              "This is the first criminal charge brought against a federal immigration agent since the government dramatically expanded immigration raids this year, and it's being watched closely because almost nothing like it has happened before. Federal agents who kill someone while on duty are usually protected from lawsuits and prosecution by a legal shield called qualified immunity, and cases involving their conduct almost always stay inside the federal system rather than going to a county courthouse. A state prosecutor charging a federal agent with murder tests that shield directly.",
+              "The Justice Department and the Department of Homeland Security — the federal agencies that oversee prosecutions and immigration enforcement — are disputing whether Minnesota even has the authority to bring this case at all. Their argument rests partly on the Constitution's supremacy clause, which says federal law generally overrides state law when the two conflict. The government could try to use that clause to move the entire case out of Minnesota's state courts and into federal court, where federal agents are judged by federal rules and federal juries — a very different environment than a state murder trial.",
+              "Nobody yet knows how that jurisdictional fight will end, and that uncertainty is the point. If federal officials succeed in moving the case to federal court, or in getting it dismissed on qualified-immunity grounds, it would send a signal to every other local prosecutor in the country: cases like this one belong to Washington, not to them. If Minnesota's charges survive, it would mean federal agents can, in certain circumstances, be held to local criminal law for killings that happen during federal operations — something that has rarely been tested in court.",
+              "The enforcement operation itself, which local officials have nicknamed the 'metro surge,' is also facing new scrutiny because of Pretti's death. Protests against immigration raids have become more frequent as enforcement has expanded into cities that didn't previously see this kind of activity, and this case has become a flashpoint for a larger argument about what happens when armed federal agents are deployed into crowds of civilians who are there to object, not to resist arrest."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This case will help decide something that sounds technical but isn't: who is allowed to judge a federal agent's use of force — a local jury where it happened, or the federal government that employs him. That answer will shape how every future encounter between immigration agents and the public gets investigated, whether you live in a city affected by these operations or not."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Qualified immunity"
+              },
+              "def": {
+                "en": "A legal protection that shields government officials, including police and federal agents, from many lawsuits over actions they took while doing their job."
+              }
+            },
+            {
+              "term": {
+                "en": "Supremacy clause"
+              },
+              "def": {
+                "en": "A part of the U.S. Constitution stating that federal law generally takes priority over state law when the two conflict."
+              }
+            },
+            {
+              "term": {
+                "en": "Jurisdiction"
+              },
+              "def": {
+                "en": "The official authority a court or government body has to hear and decide a particular case."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a state be allowed to criminally prosecute a federal agent for actions taken during a federal operation?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, states should have that power"
+                  },
+                  "points": {
+                    "en": [
+                      "If federal agents can never be tried locally, communities have no real way to hold them accountable for deaths that happen on their streets.",
+                      "Letting the federal government always judge its own agents creates an obvious conflict of interest.",
+                      "Ordinary citizens face state murder charges for comparable conduct, so treating agents differently undermines equal treatment under the law."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, these cases should stay federal"
+                  },
+                  "points": {
+                    "en": [
+                      "Federal agents operate under national rules and training, so a patchwork of state prosecutors each judging them differently could make federal law enforcement unworkable.",
+                      "Qualified immunity and federal jurisdiction exist precisely so officers aren't punished for split-second decisions made during lawful operations.",
+                      "If every local prosecutor could charge federal agents, political disagreements between states and the federal government could be fought out through criminal courts instead of through elections or policy debate."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Given the risks shown in this case, should armed immigration agents be deployed into active protest crowds at all?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, enforcement can't stop because people protest"
+                  },
+                  "points": {
+                    "en": [
+                      "Protesters sometimes physically block or interfere with lawful arrests, and agents need the ability to respond if a situation turns physical.",
+                      "Pulling back enforcement whenever crowds gather would let protest itself become a way to prevent the government from doing its job.",
+                      "Most protests end without anyone being hurt, so one tragic outcome shouldn't be used to rewrite the rules for every operation."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, mixing armed agents with crowds of civilians is too dangerous"
+                  },
+                  "points": {
+                    "en": [
+                      "A protester, even one who gets physically involved, is not the same threat as a fleeing suspect, and tactics should reflect that difference.",
+                      "Tackling and shooting someone ten times suggests a breakdown in how agents are trained to de-escalate in chaotic, crowded situations.",
+                      "When the people most likely to be hurt are civilians exercising their right to protest, the burden should be on enforcement to adapt, not on the public to stay silent."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
