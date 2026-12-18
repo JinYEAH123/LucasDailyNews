@@ -1,0 +1,812 @@
+{
+  "date": "2026-12-18",
+  "window": {
+    "start": "2026-12-17T12:00:00-07:00",
+    "end": "2026-12-18T12:00:00-07:00",
+    "label": {
+      "en": "News from Thursday 12:00 PM to Friday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-18T16:50:14-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "Congress Overrides Trump's Veto of the Epstein Files Transparency Bill",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "How Every House Member Voted to Override Trump's Veto of the Epstein Bill"
+          },
+          "summary": {
+            "en": "An interactive breakdown of the historic 415-5 House vote, showing how few lawmakers from either party sided with the president. Useful for seeing just how isolated Trump's position was on this issue."
+          },
+          "publisher": "Washington Post",
+          "url": "https://www.washingtonpost.com/politics/interactive/2026/12/17/how-every-house-member-voted-override-trumps-veto-epstein-bill/"
+        },
+        {
+          "title": {
+            "en": "House Votes Overwhelmingly to Override Trump's Epstein Transparency Bill Veto, Senate Comes Next"
+          },
+          "summary": {
+            "en": "Explains the sequence of events leading to the override, including why the bill was written to force disclosure in the first place. Good for understanding what triggered this fight in Congress."
+          },
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Live Updates: Trump Vetoes Epstein Files Bill, Setting Up Showdown With Congress"
+          },
+          "summary": {
+            "en": "A rolling account of the veto and the swift bipartisan response from lawmakers who vowed to override it within hours. Good for the blow-by-blow timeline of how fast this moved."
+          },
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/live-blog/live-updates-trump-vetoes-epstein-files-bill-setting-showdown-congress-rcna615138"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Congress Tells the President 'No' — and Wins"
+          },
+          "hook": {
+            "en": "The United States Congress voted overwhelmingly to force the release of more files about Jeffrey Epstein, a man who died in jail while facing serious crime charges and who had known many powerful people. President Trump said no to the bill, but Congress voted again and overruled him anyway. It's only the seventh time this has happened to any president since 2001."
+          },
+          "story": {
+            "en": [
+              "Jeffrey Epstein was a rich man who was arrested for very serious crimes and died in jail before his trial happened. For years, people have wondered what is in the government's files about him, and whether powerful people who knew him are mentioned.",
+              "Congress wrote a new law saying those files must be shared more fully. President Trump disagreed and used his power to reject the bill — that's called a veto, like a big red stop sign only the president can use.",
+              "But Congress didn't stop there. The House of Representatives voted 415 to 5, and the Senate voted 98 to 1, to push the law through anyway. That's called an override — it's like Congress saying 'we still say yes' louder than the president said 'no.'",
+              "Almost everyone in Congress agreed, even though they usually disagree about almost everything. Now the law says state officials can sue the government if files aren't released, and members of Congress can ask to see the complete, unhidden version."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This matters because it shows that even the president of the United States doesn't always get the final word — there are rules that can outvote him if enough people agree. It's a bit like a class vote overruling even the strictest teacher, if almost every student votes the same way."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Veto"
+              },
+              "def": {
+                "en": "A veto is when a president says 'no' to a new law and stops it from happening, like a stop sign only the president can use."
+              }
+            },
+            {
+              "term": {
+                "en": "Override"
+              },
+              "def": {
+                "en": "An override is when enough lawmakers vote together to cancel the president's 'no' and make the law happen anyway."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the government always release every file about a criminal case, even if other people's names are in it?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, release it all"
+                  },
+                  "points": {
+                    "en": [
+                      "People who were hurt deserve to know the full truth about what happened to them.",
+                      "Hiding information can make people suspect a cover-up, even if there isn't one.",
+                      "The public has a right to see how justice is or isn't being done."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, some things should stay private"
+                  },
+                  "points": {
+                    "en": [
+                      "Innocent people might be named in files just because they knew someone, not because they did anything wrong.",
+                      "Releasing everything could make victims' private details public without their permission.",
+                      "Some information might still be needed for investigations that aren't finished yet."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it a good thing when almost all of Congress votes against the president, even from his own political party?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's healthy"
+                  },
+                  "points": {
+                    "en": [
+                      "It shows that no single person, not even the president, has all the power.",
+                      "It proves lawmakers can think for themselves instead of just following their leader.",
+                      "It shows the system of checks and balances is actually working as it was designed to."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it causes problems"
+                  },
+                  "points": {
+                    "en": [
+                      "It can make the president look weak in front of other countries.",
+                      "If this happens often, it could make government slower and harder to run.",
+                      "It might turn into political theatre, where people vote a certain way just to look good, not because they truly disagree."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Congress Overrides Trump's Veto to Force Release of Epstein Files"
+          },
+          "hook": {
+            "en": "For the first time in Donald Trump's second term, Congress has overruled him. Lawmakers voted by enormous margins — 415 to 5 in the House, 98 to 1 in the Senate — to override his veto of a bill demanding fuller disclosure of the Jeffrey Epstein investigation records. The law now takes effect whether the president likes it or not."
+          },
+          "story": {
+            "en": [
+              "Here is what actually happened: Congress passed a bill ordering the Justice Department to release more of its files on Jeffrey Epstein, the financier who died in jail in 2019 while facing sex trafficking charges. Trump vetoed it late on a Wednesday night, meaning he refused to sign it into law. Two days later, Congress voted again — and this time, the numbers were so lopsided that his veto didn't matter.",
+              "To understand why that's unusual, you need to know how a veto works. A president can block almost any bill Congress sends him just by refusing to sign it. Normally that's the end of the story. But the Constitution gives Congress one way to overrule him anyway: if two-thirds of both the House and the Senate vote again in favour, the bill becomes law regardless of what the president wants. That threshold is deliberately hard to reach — it requires members of the president's own party to break ranks in large numbers. It has happened only seven times to any president since 2001. This was the first time it has happened to Trump since he returned to office, and the vote wasn't close: both chambers blew past the two-thirds mark by a wide margin.",
+              "The law itself does two concrete things. First, it lets state attorneys general — each state's top legal official, who can bring lawsuits on behalf of the public — and local district attorneys sue the Justice Department directly if it drags its feet on releasing the records. Second, it gives individual members of Congress the right to demand the full files, unredacted, meaning with nothing blacked out or removed. Previously, released documents had large sections hidden, officially to protect ongoing investigations or people named in the files who were never charged with anything.",
+              "That second point was the heart of the disagreement. Supporters — including many of Epstein's survivors, who have pushed for years for full disclosure — argued that redactions have too often been used to shield powerful people rather than protect the innocent, and that the public has a right to know who else was involved. The White House countered that releasing everything could compromise investigations still underway, or unfairly expose people who appear in the files but did nothing wrong — being named in an investigation is not the same as being guilty of anything. Congress, in effectively unanimous fashion, decided the case for release was stronger.",
+              "What makes this moment notable isn't just the Epstein case itself — it's that it happened at all. In an era when party loyalty usually decides how members of Congress vote, this was a rare instance of both parties agreeing that a president had gone too far, and being willing to say so with their votes rather than just their words."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This story is really about a question bigger than Epstein: can the people meant to check a president's power still do it when it counts? The near-unanimous override suggests that even in a deeply divided Congress, enough public pressure and enough shared conviction can still override party loyalty — which matters for how much trust you can put in any single branch of government to act alone."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "veto override"
+              },
+              "def": {
+                "en": "When enough members of Congress vote again, by a two-thirds majority in both chambers, to make a bill become law even though the president rejected it."
+              }
+            },
+            {
+              "term": {
+                "en": "unredacted"
+              },
+              "def": {
+                "en": "A document with nothing blacked out, hidden, or removed — the complete original text."
+              }
+            },
+            {
+              "term": {
+                "en": "attorney general"
+              },
+              "def": {
+                "en": "The top legal official of a state or country, who can launch lawsuits or investigations on behalf of the public."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should Congress be able to force the release of sensitive investigation files, even if it risks exposing people who were never charged with any crime?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, release everything"
+                  },
+                  "points": {
+                    "en": [
+                      "The public has a right to know how a case involving powerful people was actually handled.",
+                      "Redactions have historically been used to protect the powerful more often than the innocent.",
+                      "Survivors and victims deserve full transparency about who was involved in what happened to them."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, protect the uncharged"
+                  },
+                  "points": {
+                    "en": [
+                      "Being named in an investigation file is not the same as being guilty of anything, and reputations can be destroyed by rumour alone.",
+                      "Full disclosure could compromise other investigations that are still active and depend on secrecy.",
+                      "Once files are public, there's no way to undo the damage to someone wrongly implicated."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Does this near-unanimous override show that bipartisanship still works in American politics, or was it just an easy, one-off exception?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It shows real bipartisanship"
+                  },
+                  "points": {
+                    "en": [
+                      "Members of the president's own party were willing to break with him publicly and by a huge margin.",
+                      "It proves Congress can still act as an independent check on presidential power when it chooses to.",
+                      "Overrides are historically so rare that reaching one at all signals genuine, broad agreement."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It was an easy exception"
+                  },
+                  "points": {
+                    "en": [
+                      "Epstein is a uniquely unpopular figure to defend, making this a low-risk vote for any politician.",
+                      "One override on one issue doesn't mean lawmakers will cooperate on harder, more partisan questions.",
+                      "Voting for transparency about a dead, disgraced man costs politicians very little compared to other fights."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "society",
+      "region": "US",
+      "source": {
+        "title": "Historic Net International Migration Decline: Vintage 2026 Population Estimates",
+        "publisher": "U.S. Census Bureau",
+        "url": "https://www.census.gov/library/stories/2026/12/historic-net-international-migration.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "US Population Growth Slows Amid Trump Immigration Crackdown, Census Data Shows"
+          },
+          "summary": {
+            "en": "Breaks down the new Census figures state by state and quotes demographers on what slower growth means for regional economies. Helps explain why this single data point matters beyond the national headline number."
+          },
+          "publisher": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6288110-us-population-growth-census-trump-immigration-crackdown-florida-texas-california/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "More People Left the US Than Moved Here for the First Time Since 1954"
+          },
+          "summary": {
+            "en": "Adds economist reaction on the long-term labor-force and growth implications of sustained negative migration. Useful for readers wanting the 'so what happens next' angle."
+          },
+          "publisher": "Fortune",
+          "url": "https://fortune.com/2026/12/18/more-people-left-the-us-than-moved-here-for-the-first-time-since-1954-trump-immigration-crackdown/"
+        },
+        {
+          "title": {
+            "en": "More People Leave US Than Arrive for First Time in 72 Years Amid Immigration Crackdown"
+          },
+          "summary": {
+            "en": "Offers an outside, international perspective on how the migration reversal is being read abroad. A useful counterpoint to purely domestic framings of the data."
+          },
+          "publisher": "South China Morning Post",
+          "url": "https://scmp.com/news/world/united-states-canada/article/3378555/more-people-leave-us-arrive-first-time-72-years-amid-immigration-crackdown"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "More People Left the U.S. Than Moved In — First Time in 72 Years"
+          },
+          "hook": {
+            "en": "Every year, the U.S. government counts how many people move into the country and how many move away. This year, for the first time since 1954, more people left than arrived. The whole country's population grew more slowly than ever before measured."
+          },
+          "story": {
+            "en": [
+              "The U.S. Census Bureau is the government office that counts people, like a giant school roll call for the whole country. Every year it checks how many people move to the U.S. from other countries, and how many leave. This time, 28,000 more people left the U.S. than moved in. That's roughly the number of people who could fill a big sports stadium about one-third full.",
+              "The last time more people left than arrived was in 1954 — that's 72 years ago, long before your grandparents were probably even born. Since then, the U.S. had always grown a little from new arrivals, year after year, until now.",
+              "The whole country's population barely grew at all. Only 507,881 new people were added in total, counting babies born and people moving in, minus people who died or left. That sounds like a lot, but spread across a country of over 340 million people, it's the slowest growth ever recorded — like a classroom of 1,000 kids growing by only 1 or 2 new students in a whole year.",
+              "People who study money and jobs, called economists, think stricter rules on who can move to the U.S. are a big reason for this change. The Census Bureau only reported the numbers — it didn't say why this happened, so the 'why' is still something people are arguing about."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Fewer new people moving to a country can mean fewer workers to fill jobs — building houses, growing food, caring for sick people, or teaching in schools. It could also mean your town grows more slowly, with fewer new neighbors and new kids starting at your school each year."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Net international migration"
+              },
+              "def": {
+                "en": "The difference between how many people move into a country and how many move out, added together into one number."
+              }
+            },
+            {
+              "term": {
+                "en": "Labor force"
+              },
+              "def": {
+                "en": "All the people in a country who have jobs or are looking for one."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should it be harder or easier for people from other countries to move to the U.S.?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Make it harder"
+                  },
+                  "points": {
+                    "en": [
+                      "Stricter rules can help make sure new arrivals follow the same laws as everyone else.",
+                      "Some people worry that too many new arrivals at once makes it harder for schools and hospitals to keep up.",
+                      "Focusing on citizens already here first can feel fairer to families who have been waiting a long time for jobs or housing."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Make it easier"
+                  },
+                  "points": {
+                    "en": [
+                      "New arrivals often take jobs that are hard to fill, like farm work or caring for the elderly.",
+                      "Welcoming people from other countries brings new ideas, foods, and languages that make communities richer.",
+                      "Many families have relatives abroad they are hoping to reunite with, and easier rules would let that happen sooner."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it a problem if a country's population grows very slowly, or is that actually fine?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's a problem"
+                  },
+                  "points": {
+                    "en": [
+                      "Fewer young workers means fewer people to do jobs like building, farming, or nursing as older people retire.",
+                      "A shrinking workforce can mean less money collected in taxes to pay for schools, roads, and hospitals.",
+                      "Businesses might struggle to find enough workers, which could make things more expensive for everyone."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's fine"
+                  },
+                  "points": {
+                    "en": [
+                      "Slower growth means less crowding in cities, on roads, and in schools.",
+                      "With fewer people, there's more space and more resources like land and water for everyone.",
+                      "A smaller population can be gentler on the environment, using less energy and creating less waste."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "More People Left the US Than Arrived — First Time in 72 Years"
+          },
+          "hook": {
+            "en": "The U.S. Census Bureau, the government agency that counts and tracks the population, reported that between July 2025 and June 2026, 28,000 more people left the United States than moved into it. That has not happened since 1954. Overall, the country's population grew by just 507,881 people over the year — the slowest growth rate ever recorded."
+          },
+          "story": {
+            "en": [
+              "For most of the last century, the United States has grown partly because more people move in from other countries than move out. Demographers call this difference 'net international migration' — it's simply arrivals minus departures. For the year ending in June 2026, that number went negative for the first time since Dwight Eisenhower was president. More people packed up and left the U.S. than came to live in it.",
+              "The Census Bureau's report is what's called a primary source: it's the government's own count, not someone's guess or a poll. That makes the number itself solid. What's less certain is why it happened. Economists who study migration point to the Trump administration's aggressive immigration enforcement — more deportations, tighter visa rules, and a general climate that discourages people from coming or staying. That explanation makes sense given the timing, but the Census Bureau itself didn't say this in its report; it just published the count. Untangling exactly how much of the shift comes from policy, versus other factors like global economic conditions or fewer people wanting to move at all, is something researchers will be arguing about for a while.",
+              "Population growth matters because it's tied directly to the size of a country's labor force — the pool of working-age people available to do jobs, pay taxes, and keep businesses running. When fewer people arrive and more leave, companies have a harder time finding workers, which can slow down how much the economy produces. Economists measure total economic output using GDP, short for gross domestic product — essentially the dollar value of everything a country makes and sells in a year. Slower population growth doesn't guarantee slower GDP growth, but the two are closely linked, especially in a country where birth rates have also been falling for years.",
+              "To put the number in perspective: 0.15% growth means the U.S. added roughly half a million people in a country of over 330 million — barely enough to fill a mid-sized city. Compare that to growth rates above 1% in past decades, when immigration regularly added over a million people a year on top of births. The slowdown isn't only about who's leaving; fewer people are arriving in the first place, whether through stricter visa approvals, fewer asylum claims being processed, or people simply deciding the U.S. isn't worth the risk or cost right now.",
+              "Supporters of stricter immigration policy will read this data as proof the enforcement is working exactly as intended — fewer unauthorized crossings, fewer visa overstays, a government in firmer control of who enters. Critics will read the same numbers as an early warning that the country is choosing short-term political goals over long-term economic health, since most demographers agree that an aging population with too few new workers eventually strains everything from Social Security to hospital staffing. Both readings use the same data; they just weigh the trade-offs differently."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Population numbers sound abstract, but they shape things that touch daily life years down the road — how many workers are available to build houses, staff hospitals, or pay into retirement systems that support older generations. A country that stops growing its population has to find other ways to keep its economy expanding, and that usually means harder trade-offs ahead, like higher taxes, fewer services, or automation replacing the jobs people used to do."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Net international migration"
+              },
+              "def": {
+                "en": "The difference between how many people move into a country and how many move out, over a set period of time."
+              }
+            },
+            {
+              "term": {
+                "en": "Labor force"
+              },
+              "def": {
+                "en": "All the people in a country who are working or looking for work, which companies and the economy depend on to function."
+              }
+            },
+            {
+              "term": {
+                "en": "GDP (gross domestic product)"
+              },
+              "def": {
+                "en": "The total dollar value of everything a country produces and sells in a year, used as the main measure of how big and active its economy is."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should this drop in migration be seen mainly as a policy success or mainly as a warning sign?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Success"
+                  },
+                  "points": {
+                    "en": [
+                      "It shows that stricter enforcement can actually change people's behavior, not just sound tough on paper.",
+                      "A country has the right to control who enters and how many, and fewer unauthorized arrivals means more order in that system.",
+                      "Slower population growth can ease pressure on housing, schools, and public services in places that were already strained."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Warning sign"
+                  },
+                  "points": {
+                    "en": [
+                      "An aging population with fewer new workers puts long-term strain on programs like Social Security that depend on current workers paying in.",
+                      "Businesses in industries from farming to tech have long relied on immigrant labor, and losing that pipeline could slow hiring and innovation.",
+                      "A reversal this sharp, the first in 72 years, suggests a structural shift that will be hard and slow to undo if the country later decides it wants faster growth again."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Would the United States be better off pushing for higher population growth again, or is slower growth something it should simply adapt to?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Push for growth"
+                  },
+                  "points": {
+                    "en": [
+                      "A shrinking or stagnant working-age population means fewer people to support retirees, strain that eventually falls on everyone through higher taxes or cut benefits.",
+                      "Historically, immigration has been a major source of new ideas, new businesses, and scientific talent that keeps the economy dynamic.",
+                      "Other countries with aging populations, like Japan, show how hard it is to reverse course once growth stalls for too long."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Adapt to slower growth"
+                  },
+                  "points": {
+                    "en": [
+                      "Constant population growth isn't the only path to prosperity; a country can also raise living standards by improving productivity and technology instead.",
+                      "Slower growth can ease pressure on housing costs, traffic, and natural resources that fast-growing regions often struggle with.",
+                      "Treating growth as the default goal ignores that some residents may prefer a smaller, less crowded country, even if the economy grows more slowly as a result."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "What Is the Google FTC $1 Billion Settlement? COPPA, Gemini AI Mode, Schools Explained",
+        "publisher": "Fortune",
+        "url": "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Google Will Let Schools Switch Off AI in Search After $1B FTC Settlement"
+          },
+          "summary": {
+            "en": "Details exactly what controls schools and parents will get under the settlement, including how the opt-out for AI in Search will work. Useful for parents wanting to know what changes practically for their kids' accounts."
+          },
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+        },
+        {
+          "title": {
+            "en": "Google Settles With FTC Over AI Use, Will Pay $1B Fine"
+          },
+          "summary": {
+            "en": "Explains the FTC's specific legal theory under COPPA and how it applied an older child-privacy law to a new AI product. Good for understanding why this case became a landmark rather than a routine fine."
+          },
+          "publisher": "The Hill",
+          "url": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Google Agrees to $1bn Settlement Over AI Use in Schools"
+          },
+          "summary": {
+            "en": "An international outlet's framing of the settlement, useful for seeing how the case is being read as a template for AI child-safety regulation outside the US. Adds a non-US perspective on an American regulatory action."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Google Must Pay $1 Billion After Giving Kids AI Without Asking Parents First"
+          },
+          "hook": {
+            "en": "Google turned on a brand-new AI helper called Gemini for children's accounts, but it didn't properly ask parents first. A government watchdog said that broke the rules that protect kids online. Now Google has to pay $1 billion — the biggest fine ever for breaking a children's privacy law — and let parents switch the AI off for their child's account."
+          },
+          "story": {
+            "en": [
+              "Google runs the search engine millions of people use every day. It also built a new chatbot called Gemini. A chatbot is a computer program you can talk to, almost like texting a friend who types very fast. Gemini can answer questions, write stories, and help with homework.",
+              "Google turned Gemini on for kids' accounts too. But there's a law that says companies must get a clear 'yes' from a parent before giving children certain new features. A government group called the FTC checked and said Google hadn't properly asked. That breaks the rules, even if Google wasn't trying to build Gemini just for kids.",
+              "Google agreed to pay $1 billion. That number is so big it's hard to picture. If you counted out loud, one number every single second without stopping, it would take you more than 31 years to reach one billion. This is the biggest fine ever handed out for breaking a children's online privacy law.",
+              "From now on, Google has to give parents and schools a button to turn AI features off for a child's account — not just in Gemini, but even inside Google's search engine. Google hasn't admitted it did anything wrong, which is normal when a company settles a case like this instead of going to court."
+            ]
+          },
+          "why_it_matters": {
+            "en": "You might already use Google at school, or ask an AI chatbot to help with your homework. This case means your parents and teachers get more say over which AI tools you're allowed to use. It also tells every tech company that even exciting new inventions have to think about kids first, not last."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "AI (Artificial Intelligence)"
+              },
+              "def": {
+                "en": "Computer programs that can do things that usually need a human brain, like answering questions or writing a story."
+              }
+            },
+            {
+              "term": {
+                "en": "FTC (Federal Trade Commission)"
+              },
+              "def": {
+                "en": "A United States government group whose job is to make sure companies treat people, including children, fairly."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should parents have to give permission before kids use a new AI tool, even if the AI seems fun and helpful?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, parents should decide first"
+                  },
+                  "points": {
+                    "en": [
+                      "Parents know their own child best and can judge what's safe for them.",
+                      "Brand new AI tools haven't been fully tested, so an adult should check them out first.",
+                      "It can be hard for a kid to tell if an AI is giving good advice or bad advice, so a grown-up's okay matters."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Not always necessary"
+                  },
+                  "points": {
+                    "en": [
+                      "Some AI features are small and harmless, like fixing spelling, so asking permission every time could be slow and annoying.",
+                      "Kids learn by trying new things, and always waiting for permission might stop that learning.",
+                      "If the AI is already built into something kids use constantly, like a search engine, pausing to ask every time isn't realistic."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair to give Google such a huge fine — $1 billion — even though they say they didn't mean to break the rules?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's fair"
+                  },
+                  "points": {
+                    "en": [
+                      "Even an accidental mistake that affects millions of kids deserves a serious consequence so companies take more care.",
+                      "A huge fine shows every other company that rules protecting kids' privacy really matter.",
+                      "Google is an extremely large, wealthy company, so a billion dollars fits its size instead of being crushing."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's too much"
+                  },
+                  "points": {
+                    "en": [
+                      "If Google truly made a mistake without meaning to cause harm, punishing them as if they did something evil seems unfair.",
+                      "That money could have gone toward fixing the problem for families directly, instead of just being paid as a fine.",
+                      "Giant fines might scare companies away from building any new technology for kids, even helpful ones."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Google Pays $1 Billion After Rolling Out AI to Kids Without Asking Parents First"
+          },
+          "hook": {
+            "en": "Google has agreed to pay $1 billion to settle US government claims that it pushed its Gemini AI tool into children's accounts without getting proper permission from parents first. It is the biggest children's privacy fine in American history. As part of the deal, Google now has to let parents and schools switch AI features off entirely for child accounts, including inside Google Search."
+          },
+          "story": {
+            "en": [
+              "On December 16, Google agreed to pay $1 billion to settle a case brought by the US Federal Trade Commission (FTC), the government agency that polices how companies treat consumers, including children. The FTC had accused Google of rolling out Gemini, its AI chatbot and assistant, to accounts belonging to kids under 13 without getting the kind of parental sign-off that American law has required since 1998.",
+              "That law is called COPPA, the Children's Online Privacy Protection Act. It says that before a company collects data from a child under 13, or exposes them to a new product that gathers data on how they use it, a parent has to actively agree to it, not just click through a generic terms-of-service box. Gemini got built into products that tens of millions of kids already use daily, through Google accounts, school devices, and family settings, and the FTC says it arrived without that extra layer of parental consent.",
+              "This matters beyond Google. Gemini wasn't built as a kids' product, the way a cartoon app might be. It's a general AI assistant meant for everyone, folded into Search, email, and classroom tools. The FTC's argument is that it doesn't matter whether a company built something specifically for children; if children end up using it and it collects their data or changes how they interact online, the old privacy law still applies. That's a significant statement at a moment when AI companies are racing to add chatbots and assistants to products that already have huge numbers of young users.",
+              "The practical result of the settlement is that parents and schools must now get a clear, working switch to turn AI features off for a child's account, not buried in settings but genuinely accessible. Schools matter here especially, because many students are handed Google accounts by their school, meaning the school administrator, not the parent, often controls the settings, and the deal has to account for that layering of responsibility.",
+              "Google has not admitted any wrongdoing, which is completely standard in settlements like this one, called a consent decree. Companies frequently prefer to pay and change practices rather than fight a case in court for years, drawing out uncertainty and bad press. The FTC, for its part, gets to claim the largest COPPA settlement ever and a precedent it can point to the next time an AI company says a privacy law written in 1998 shouldn't apply to a chatbot."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you, a sibling, or a classmate has ever used a school Chromebook or a family Google account, this is the exact kind of product that landed Google in trouble, and the fix directly affects what switches your parents or school can now flip. It's also a preview of a fight that's going to keep happening: as AI gets stitched into everything, old laws about kids' data are going to keep colliding with new products that were never built with children specifically in mind."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "FTC (Federal Trade Commission)"
+              },
+              "def": {
+                "en": "A US government agency that enforces rules protecting consumers, including children, from unfair or deceptive business practices."
+              }
+            },
+            {
+              "term": {
+                "en": "COPPA"
+              },
+              "def": {
+                "en": "A 1998 US law requiring companies to get a parent's clear permission before collecting data from children under 13 online."
+              }
+            },
+            {
+              "term": {
+                "en": "Consent decree"
+              },
+              "def": {
+                "en": "A legal settlement where a company agrees to pay money and change its practices without formally admitting it broke the law."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should privacy laws written decades before AI existed apply fully to AI products today, even if that slows down features for everyone else?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Apply the old rules fully"
+                  },
+                  "points": {
+                    "en": [
+                      "Children's privacy protections exist because kids can't meaningfully consent to data collection, and that risk hasn't changed just because the technology has.",
+                      "If companies can dodge old protections by calling their product 'not designed for kids,' the law becomes meaningless the moment anyone builds something new.",
+                      "Slower, more careful rollouts are a small price compared to the long-term risks of collecting data on millions of children without anyone agreeing to it."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Write new rules made for AI"
+                  },
+                  "points": {
+                    "en": [
+                      "AI assistants work completely differently from the websites and apps lawmakers were picturing in 1998, so forcing old rules onto them can create confusing, ill-fitting requirements.",
+                      "Overly broad enforcement risks punishing ordinary product updates that weren't meant for children at all, just because some kids happened to have access.",
+                      "Fast-moving technology needs fast-moving, specific regulation, not decades-old statutes stretched to cover situations nobody foresaw."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is a $1 billion fine actually going to change how a company as large as Google builds products for children, or is it just an affordable cost of doing business?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It will change behaviour"
+                  },
+                  "points": {
+                    "en": [
+                      "A billion dollars is still real money, and being named in the largest-ever COPPA settlement creates lasting reputational damage companies want to avoid repeating.",
+                      "The settlement forces concrete changes, like working parental and school controls, not just a payment, so Google's product now has to function differently.",
+                      "Public settlements like this set a precedent other companies watch closely, meaning the deterrent effect reaches well beyond Google alone."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's just a cost of doing business"
+                  },
+                  "points": {
+                    "en": [
+                      "Google's parent company made well over $1 billion in profit in a matter of days last year, so the fine barely registers against its overall finances.",
+                      "Without an admission of wrongdoing, there's no binding acknowledgment that the company did anything wrong, which limits the reputational cost.",
+                      "History shows large tech fines rarely change core business incentives, since the pressure to ship new AI features fast remains stronger than the risk of future penalties."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
