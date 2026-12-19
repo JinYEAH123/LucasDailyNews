@@ -1,0 +1,758 @@
+{
+  "date": "2026-12-19",
+  "window": {
+    "start": "2026-12-18T12:00:00-07:00",
+    "end": "2026-12-19T12:00:00-07:00",
+    "label": {
+      "en": "News from Friday 12:00 PM to Saturday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-19T16:06:49-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "business",
+      "region": "CN",
+      "source": {
+        "title": "China confirms it's working with the U.S. to extend fragile trade truce ahead of Jan. 10 deadline",
+        "publisher": "Fortune",
+        "url": "https://fortune.com/2026/12/18/china-confirms-its-working-with-the-u-s-to-extend-fragile-trade-truce-ahead-of-jan-10-deadline/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "China's framing of the truce extension talks"
+          },
+          "summary": {
+            "en": "China Daily, a Chinese state-run outlet, covers Beijing's official framing of the negotiations — useful for seeing how China's government wants the story told, but it should be read alongside independent reporting, not instead of it."
+          },
+          "publisher": "China Daily",
+          "url": "https://www.chinadaily.com.cn/a/202612/18/WS6b247589e4b03ebf851a2f8c.html"
+        },
+        {
+          "title": {
+            "en": "How the US-China trade truce was struck in the first place"
+          },
+          "summary": {
+            "en": "This CNBC piece from September explains the origins of the truce between Trump and Xi, giving the backstory needed to understand why an extension is now being negotiated."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/09/24/us-china-trade-truce-bessent-trump-xi.html"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The US and China Are Talking About Keeping Their Trade Deal Alive"
+          },
+          "hook": {
+            "en": "The United States and China made a deal last year to keep their trade fight from getting worse. That deal is set to run out on January 10, 2027. This week, China said the two countries are talking about stretching it out for longer."
+          },
+          "story": {
+            "en": [
+              "China's government said on Thursday that it is talking with the United States about extending their trade truce. A truce is like a pause in a fight, where both sides agree to stop doing certain things to each other for a while.",
+              "Right now, the deal keeps a tax called a tariff from going above 20% on goods coming from China into the US. Imagine a tariff like a toll booth fee a truck has to pay to cross into a country. The higher the toll, the more expensive the goods become once they arrive.",
+              "The deal also covers rare earths, which are special minerals used to build phones, cars, and computers. China agreed not to block US factories from buying these minerals. President Trump said the deal will be extended, and that China has promised to buy a lot more soybeans from American farmers too.",
+              "Nobody has signed anything new yet. Both sides are still just talking, kind of like two kids who shook hands on a plan for recess but haven't written it down. It's not clear yet whether the soybean promise and the other new details are locked in, or just hopeful words so far."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Tariffs can change how much things cost at the store, from sneakers to game consoles, because many things sold in the US are made using parts from China. If this truce falls apart, prices on some everyday things could go up, and farmers who grow crops like soybeans could sell less of them."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "tariff"
+              },
+              "def": {
+                "en": "A tariff is a tax a government charges on goods brought in from another country, which usually makes those goods cost more."
+              }
+            },
+            {
+              "term": {
+                "en": "rare earths"
+              },
+              "def": {
+                "en": "Rare earths are special minerals dug out of the ground that are needed to build things like phones, electric cars, and computers."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair for a country to use its control over something everyone needs, like rare earth minerals, to get a better deal?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's fair"
+                  },
+                  "points": {
+                    "en": [
+                      "A country owns the resources found in its own land and gets to decide the rules for sharing them.",
+                      "Using what you have to get a good deal is just smart, the same way you might trade your extra snack for someone else's toy.",
+                      "Every country negotiates with whatever strengths it has, so this isn't really different from normal bargaining."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "Holding back something everyone needs can feel more like a threat than a fair trade.",
+                      "Countries without rare minerals of their own didn't choose that, so it feels unfair that it's used against them.",
+                      "Ordinary people who need phones and cars built with these minerals can get hurt, even though they had no say in the deal."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should a leader tell everyone about a deal before it is actually signed and finished?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, announce it early"
+                  },
+                  "points": {
+                    "en": [
+                      "It shows people that progress is being made, which can calm worried farmers and businesses.",
+                      "Saying it out loud in public can create pressure to actually follow through on the promise.",
+                      "People like knowing good news is coming, even if some details are still being worked out."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, wait until it's final"
+                  },
+                  "points": {
+                    "en": [
+                      "If the deal changes or falls apart, people who believed the announcement feel let down.",
+                      "Businesses might make big decisions, like planting more crops, based on a promise that isn't locked in yet.",
+                      "It's clearer and more honest to only announce things once they are completely certain."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "US and China Talk About Extending Their Trade Truce — But Nothing Is Signed Yet"
+          },
+          "hook": {
+            "en": "The US and China are trying to extend a fragile trade truce before it expires on January 10, 2027. China's Ministry of Commerce confirmed talks are underway, and President Trump told reporters the deal will be extended, with China buying more soybeans in return. But neither government has actually signed anything new, and it's unclear whether the soybean purchases are a done deal or just a promise."
+          },
+          "story": {
+            "en": [
+              "Earlier this year, the United States and China pulled back from a trade war that had pushed tariffs — taxes a government charges on goods crossing its border — to extremely high levels on both sides. Instead, they agreed to a truce: the US capped its tariffs on Chinese goods at 20%, and China agreed to pause restrictions on exporting certain critical minerals, including some rare earths, that American factories need to build everything from phones to fighter jets. That truce is set to expire on January 10, 2027, and this week both sides confirmed they're negotiating to extend it.",
+              "China's Commerce Ministry spokeswoman said the two countries would 'continue to strengthen communication' to extend what both governments are calling the Kuala Lumpur arrangement — named after the city where trade officials met to hammer out the original deal. President Trump, speaking to reporters, was more specific and more confident, saying 'We'll extend it, yeah, and we'll do better,' adding that China has 'already promised' to buy a lot more American soybeans and other farm products.",
+              "Here's the catch: nobody has shown a signed document. What's actually happening is that both governments are separately describing an ongoing negotiation, using language that sounds close to agreement but stops short of confirming one. Trump's soybean claim is a good example — it's not clear whether China has formally committed to specific purchase numbers, or whether this is Trump describing what he expects to happen, based on earlier conversations. Soybeans matter here because American farmers lost a huge customer when China stopped buying US soybeans during the trade war, switching to Brazil instead — so a renewed commitment to buy would be a real, measurable win for a specific group of American workers.",
+              "The rare earths part of the truce is arguably the more consequential half, even though it gets less attention than tariffs. Rare earths are a group of minerals used in magnets for electric motors, wind turbines, missile guidance systems, and most advanced electronics — and China controls the vast majority of global processing capacity for them, even when the raw ore comes from elsewhere. When China tightened export controls on these materials earlier in the standoff, it demonstrated a kind of leverage that doesn't show up in a simple tariff number: the ability to slow down an entire country's manufacturing base. Washington's eagerness to keep that waiver in place is arguably a bigger tell about who has leverage over whom than the tariff rate is.",
+              "It's worth being careful about how this story has been reported. The version many readers will have seen traces back to a single Chinese state-run outlet's characterization of the Commerce Ministry's comments, repeated in similar form elsewhere — so what looks like two confirmations is really one source dressed twice. That doesn't mean the account is wrong, but it does mean there's less independent verification here than the headlines suggest, and readers should treat the specific details — especially the soybean figures — as provisional until an actual signed text appears."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If this truce lapses instead of being renewed, tariffs could jump back up, which tends to show up months later as higher prices on electronics, clothes, and appliances at ordinary stores. It also affects whether the gadgets you use — phones, laptops, electric cars — keep getting built with components that depend on Chinese-controlled rare earth minerals, or whether supply problems start rippling through factories again."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Tariff"
+              },
+              "def": {
+                "en": "A tax a government charges on goods imported from another country, usually making those goods more expensive for buyers at home."
+              }
+            },
+            {
+              "term": {
+                "en": "Rare earths / critical minerals"
+              },
+              "def": {
+                "en": "A group of minerals essential for building magnets, batteries, and electronics, which China dominates in processing even when the raw material comes from other countries."
+              }
+            },
+            {
+              "term": {
+                "en": "Truce"
+              },
+              "def": {
+                "en": "A temporary pause in a conflict — here, an agreement to hold off on new tariffs and export restrictions while both sides negotiate something longer-term."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it smart for a government to use tariffs as a bargaining chip, even when it raises prices for its own citizens in the meantime?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, leverage is worth the cost"
+                  },
+                  "points": {
+                    "en": [
+                      "Without the threat of tariffs, a country has little ability to pressure a trading partner to change unfair practices like subsidized industries or restricted market access.",
+                      "Short-term price increases are often smaller and more temporary than critics predict, while the structural gains from a better deal can last for years.",
+                      "Other major economies use the same tool, so unilaterally refusing to use tariffs just means negotiating from a weaker position."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, the costs outweigh the benefits"
+                  },
+                  "points": {
+                    "en": [
+                      "Higher prices from tariffs hit ordinary consumers and small businesses immediately and certainly, while the promised benefits of a future deal are uncertain and may never fully arrive.",
+                      "Trade wars can spiral — one side's tariffs provoke retaliation, and both economies end up worse off than before the dispute started.",
+                      "Using tariffs as leverage assumes the other side will eventually fold, but a rival government can simply wait out a truce rather than make real concessions."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the US treat its dependence on China for rare earth minerals as an emergency to fix immediately, or as something manageable through negotiated truces like this one?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Treat it as an emergency"
+                  },
+                  "points": {
+                    "en": [
+                      "Relying on a geopolitical rival for materials critical to defense and advanced manufacturing is a vulnerability that a single bad negotiation could expose at any time.",
+                      "Building alternative supply chains takes years, so waiting for a crisis to force the issue means starting from behind.",
+                      "A truce can be revoked or allowed to expire, as this very story shows, which means the underlying dependency never actually goes away."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Manage it through negotiation"
+                  },
+                  "points": {
+                    "en": [
+                      "Building entirely new mining and processing industries from scratch is extremely expensive and takes over a decade, so a negotiated truce buys useful time at a fraction of the cost.",
+                      "Treating the relationship purely as a crisis risks provoking the very supply disruption a country is trying to avoid.",
+                      "Economic interdependence, including on minerals, has historically made outright conflict between major trading partners less likely, not more."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "Farmers get relief as five-year farm bill passes Senate, heads to Trump",
+        "publisher": "The Washington Post",
+        "url": "https://www.washingtonpost.com/business/2026/12/18/farmers-get-relief-farm-bill-passes/"
+      },
+      "background": [],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Senate Says Yes to a Big New Farm Law — After 8 Years of Waiting"
+          },
+          "hook": {
+            "en": "On Thursday, the US Senate voted 88 to 9 to pass a new farm bill. That means out of 100 senators, almost everyone — Democrats and Republicans — agreed on it. It's the first new farm bill in eight years, and it now goes to President Trump to sign."
+          },
+          "story": {
+            "en": [
+              "A farm bill is a giant rulebook that decides how the government helps farmers and helps pay for food for families who need it. The US hadn't made a new one since before most 9-year-olds today were even born.",
+              "This new bill does two big things. First, it gives farmers extra money and support, which matters because many farmers have been struggling. Prices for things farmers need, like fuel and equipment, have gone up, and new taxes on trade called tariffs have made it harder for farmers to sell crops to other countries.",
+              "Second, the bill slows down planned cuts to a program called SNAP, which helps millions of families buy groceries. Democrats in Congress pushed hard for this part, worried that cutting it too fast would leave people without enough food money.",
+              "Senator Amy Klobuchar said farmers mostly just want things to stop changing so much. She said, 'What our farmers need right now is stability' — meaning they want to know what to expect, instead of surprises. The bill still needs President Trump's signature, but since almost everyone in the Senate voted for it, he's expected to sign it soon."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Even if your family doesn't own a farm, farmers grow the food you eat, so when farming struggles, food can get more expensive or harder to find. And SNAP helps about 1 in 8 Americans buy groceries, so slowing down cuts to it means fewer families go hungry."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Farm bill"
+              },
+              "def": {
+                "en": "A big law, remade every few years, that decides how the government helps farmers and helps pay for food for families who need it."
+              }
+            },
+            {
+              "term": {
+                "en": "SNAP (food stamps)"
+              },
+              "def": {
+                "en": "A government program that gives families money just for buying food at the grocery store."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair for everyone's tax money to help pay for some families' groceries?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's fair"
+                  },
+                  "points": {
+                    "en": [
+                      "Nobody should go hungry if the country can help prevent it.",
+                      "Kids especially can't control whether their family has enough money for food.",
+                      "Helping each other when someone is struggling makes a community stronger for everyone."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "People didn't get to choose whether their tax money goes to someone else's groceries.",
+                      "Some think it's better for families to figure out food costs on their own.",
+                      "If help goes on too long, some worry people might rely on it instead of other solutions."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should farmers get special extra help from the government when times get hard, even though other workers usually don't get that kind of help?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, farmers deserve it"
+                  },
+                  "points": {
+                    "en": [
+                      "Farmers grow the food everyone eats, so if farms fail, everyone is affected.",
+                      "Farming depends on weather and trade rules that farmers can't control themselves.",
+                      "Without support, family farms could disappear, and that food would come from fewer, bigger companies instead."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not fair to single them out"
+                  },
+                  "points": {
+                    "en": [
+                      "Many other workers — like shop owners or truck drivers — also suffer from bad trade rules, but don't get special bailouts.",
+                      "Giving one type of job constant help could seem unfair to everyone else working hard too.",
+                      "Some think farms should adapt to tough times the same way other businesses have to."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Congress Passes Its First New Farm Bill in Eight Years, With a Food Stamp Twist"
+          },
+          "hook": {
+            "en": "The US Senate voted 88-9 on Thursday to pass a five-year farm bill, sending it to President Trump for his signature. It is the first time in nearly a decade that lawmakers have agreed on new rules and money for American agriculture, and it also delays a planned cut to food assistance for low-income families."
+          },
+          "story": {
+            "en": [
+              "Every few years, Congress is supposed to pass a 'farm bill' — a giant piece of legislation that sets the rules for everything from crop insurance and farm subsidies to food assistance for poor families. The last one expired in 2018 and has simply been extended, patch after patch, ever since, because lawmakers couldn't agree on a new version. That changed Thursday, when the Senate passed a new five-year bill by a landslide vote of 88 to 9, a rare show of agreement in a Congress that disagrees about almost everything else.",
+              "The bill does two main things. First, it renews and updates support for farmers — subsidies, insurance programs, and conservation funding that haven't been refreshed in years. Second, it delays planned cuts to the Supplemental Nutrition Assistance Program, known as SNAP or food stamps, which roughly 40 million Americans rely on to help buy groceries. That delay was a priority for Democrats, who agreed to support the farm provisions in exchange for softening the SNAP cuts, a trade that is fairly typical of how farm bills get built: they bundle together support for rural farmers and support for low-income families in cities, so that lawmakers who care mostly about one group have reason to vote for the other's priorities too.",
+              "The timing matters. American farmers have had a rough few years. Tariffs — taxes the US government places on imported goods, which often trigger other countries to tax American exports in return — have made it harder for farmers to sell crops like soybeans overseas, particularly to China, which used to be a major buyer. On top of that, the recent conflict involving Iran rattled energy and shipping markets, pushing up costs for fuel and fertilizer that farmers depend on. Senator Amy Klobuchar, a Democrat from the farm state of Minnesota, summed up the mood: 'What our farmers need right now is stability.'",
+              "Stability is exactly what an eight-year gap in farm policy does not provide. Without a current bill, farmers have been operating under outdated rules and uncertain subsidy levels, making it harder to plan which crops to plant or how much to borrow for equipment. A five-year bill gives them a clearer picture, even if conditions like tariffs remain unpredictable.",
+              "The bill now goes to President Trump, who is expected to sign it given how lopsidedly it passed — only nine senators voted against it. Once signed, it becomes law, locking in the new farm and food aid rules for the next five years, unless Congress changes them again before then."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Whether or not your family farms, this bill affects what food costs at the grocery store and whether tens of millions of people keep getting help paying for groceries. It's also a rare example of two very different interests — rural farmers and low-income families — getting bundled into one deal that both sides could live with."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Farm bill"
+              },
+              "def": {
+                "en": "A major US law, usually renewed every few years, that sets policy and funding for both agriculture and food assistance programs."
+              }
+            },
+            {
+              "term": {
+                "en": "SNAP (food stamps)"
+              },
+              "def": {
+                "en": "A government program that gives low-income Americans money specifically for buying food, officially called the Supplemental Nutrition Assistance Program."
+              }
+            },
+            {
+              "term": {
+                "en": "Tariff"
+              },
+              "def": {
+                "en": "A tax a government places on goods imported from another country, which can make those goods more expensive and often leads other countries to tax imports back in retaliation."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the government step in to protect farmers from financial damage caused by its own trade policies, like tariffs?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, support them"
+                  },
+                  "points": {
+                    "en": [
+                      "Farmers didn't choose the tariffs; they are absorbing the cost of a political decision made for them, which is different from an ordinary business risk.",
+                      "A wave of farm bankruptcies could shrink domestic food production and eventually raise prices or reduce food security for everyone.",
+                      "Farming involves long planning cycles — you can't quickly switch what you planted last spring — so farmers need a cushion that faster-moving industries don't."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let the market adjust"
+                  },
+                  "points": {
+                    "en": [
+                      "Lots of industries are hurt by tariffs and don't get special government relief, which makes this unfair to everyone else.",
+                      "Bailing out the consequences of a policy removes pressure to fix or reconsider the policy itself.",
+                      "Propping up farms that can't compete without subsidies can delay changes — like growing different crops or adopting new methods — that would make the sector healthier long-term."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should food stamp funding and farm subsidies keep being bundled into one bill, as they have been for decades?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, keep them together"
+                  },
+                  "points": {
+                    "en": [
+                      "Bundling builds a coalition between rural and urban lawmakers who might otherwise block each other's priorities entirely.",
+                      "Farm policy and food assistance are genuinely connected — both are about how food gets from fields to tables.",
+                      "History suggests that without the bundle, neither program would get the political support needed to pass on its own."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, separate them"
+                  },
+                  "points": {
+                    "en": [
+                      "Mixing unrelated programs means each one becomes a hostage to fights that have nothing to do with it.",
+                      "Voters find it harder to judge their representatives when farm subsidies and food aid are voted on as a single, tangled package.",
+                      "Urgent decisions about feeding low-income families shouldn't be delayed for years because of disagreements over crop insurance rules."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "society",
+      "region": "US",
+      "source": {
+        "title": "CDC reports measles outbreak deaths, hospitalizations climbing",
+        "publisher": "The Hill",
+        "url": "https://thehill.com/policy/healthcare/6292665-cdc-reports-measles-outbreak-deaths/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Measles cases near 7,000 as New York reports second death"
+          },
+          "summary": {
+            "en": "This early-December Washington Post report tracks the outbreak's trajectory when it stood near 7,000 cases, showing how fast the numbers have grown since then and adding a specific state-level death.\n"
+          },
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/health/2026/12/04/us-measles-cases-near-7000-new-york-reports-second-death/"
+        },
+        {
+          "title": {
+            "en": "CDC reports more than 5,000 measles cases, highest number in 35 years"
+          },
+          "summary": {
+            "en": "This November Al Jazeera report marks an earlier point in the outbreak's climb and notes it was already the highest US measles case count in 35 years, giving useful historical scale.\n"
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/7/cdc-reports-more-than-5000-measles-cases-highest-number-in-35-years"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Measles Cases in the US Jump to Over 9,000 This Year"
+          },
+          "hook": {
+            "en": "A sickness called measles has been spreading across the United States all year, and new numbers show it has gotten much worse. Health officials say over 9,000 people have caught it so far in 2026. That is four times more people than got sick with measles in all of last year."
+          },
+          "story": {
+            "en": [
+              "The CDC is the government group in the United States that tracks diseases. On Friday, it announced that 9,210 people have been confirmed to have measles this year. That is roughly enough people to fill a small sports stadium.",
+              "Of those people, 930 got so sick they had to go to the hospital. That's like filling more than 20 school buses with sick kids and adults. Sadly, 22 people have died from measles this year, roughly the number of children in one school classroom.",
+              "Almost everyone who got sick, 97 out of every 100 people, had not gotten the measles vaccine, or nobody knew if they had. The vaccine is a simple shot that protects people from catching measles in the first place.",
+              "Just a few months ago, in November, there were about 5,000 cases. By December, it had grown to over 7,000. Now it has passed 9,000, and the number keeps climbing."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Measles spreads easily, especially in places like schools where kids sit close together all day. Most kids get the measles vaccine when they're young, which is a big part of why outbreaks like this used to be rare in the US. This year's numbers show what can happen when more people skip the shot."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Measles"
+              },
+              "def": {
+                "en": "Measles is a sickness caused by a virus that spreads very easily through coughing and sneezing and can make people seriously ill."
+              }
+            },
+            {
+              "term": {
+                "en": "Vaccine"
+              },
+              "def": {
+                "en": "A vaccine is a small, safe shot that trains your body to fight off a disease before you ever catch it."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should everyone be required to get the measles vaccine, even people who are scared of shots or don't want one?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, require it"
+                  },
+                  "points": {
+                    "en": [
+                      "If almost everyone is vaccinated, the disease can't spread, which protects even babies who are too young for the shot.",
+                      "This year proves that leaving it up to each person isn't stopping the outbreak from growing.",
+                      "One sick person can accidentally make many other people sick before anyone notices."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let people choose"
+                  },
+                  "points": {
+                    "en": [
+                      "People should get to decide what goes into their own body, even if others disagree with their choice.",
+                      "Some families have health reasons, or strong beliefs, for not wanting a certain shot.",
+                      "Forcing something scary on people could make them trust doctors and hospitals even less."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If a classmate who wasn't vaccinated caught measles, should the school tell everyone who it was so people can stay away from them?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, tell everyone"
+                  },
+                  "points": {
+                    "en": [
+                      "Other kids and their families deserve a warning so they can get checked or stay away.",
+                      "Parents with babies or sick relatives at home need to know who to be careful around.",
+                      "Knowing exactly who is sick helps people react faster and more safely."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep it private"
+                  },
+                  "points": {
+                    "en": [
+                      "It isn't fair to single out one sick kid, who didn't choose to get ill.",
+                      "Being named to the whole school could make that child feel embarrassed for a long time.",
+                      "Schools can warn everyone to be careful without saying exactly who is sick."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "US Measles Cases Hit 9,210 — More Than Four Times Last Year's Total"
+          },
+          "hook": {
+            "en": "New figures released Friday by the Centers for Disease Control and Prevention show the US measles outbreak has gotten dramatically worse: 9,210 confirmed cases so far in 2026, compared with 2,289 for all of 2025. Nearly all of the sick — 97 percent — were unvaccinated or had no recorded vaccination status. Twenty-two people have died."
+          },
+          "story": {
+            "en": [
+              "Measles is a disease most adults in the US have never seen up close, because a vaccine introduced in the 1960s made it rare. That changed this year. The CDC's latest numbers, covering cases through last Thursday, put the national count at 9,210 confirmed infections, 930 hospitalizations, and 22 deaths — and the outbreak is still climbing. It passed last year's entire 12-month total back in late October, and has kept growing since: roughly 5,000 cases in early November, over 7,000 by early December, and now past 9,000.",
+              "Measles spreads through the air and is one of the most contagious diseases known — a single infected person in an unvaccinated room can pass it to nine out of ten others present. Two doses of the MMR vaccine (which also protects against mumps and rubella) are about 97 percent effective at preventing it. That's why the statistic buried in the CDC's report matters most: 97 percent of this year's confirmed cases were in people who were unvaccinated or whose vaccination status wasn't recorded at all. The outbreak isn't spreading evenly through the population — it's concentrated almost entirely among people without the shot.",
+              "Why does that matter beyond the raw numbers? Measles isn't just a rash and a fever. It can cause pneumonia and brain swelling, and in rare cases it damages the immune system's memory, making a child more vulnerable to other infections for months or years afterward — something researchers only confirmed in the last decade. Hospitalizing 930 people and killing 22 is a serious toll for a disease that the US officially declared \"eliminated\" in 2000, meaning it wasn't considered to be spreading continuously within the country anymore. This year's numbers are a reminder that elimination isn't permanent — it depends on enough people staying vaccinated to deny the virus a chain of transmission.",
+              "It's worth being honest about where these figures come from. The CDC itself hasn't published a fresh, easily linkable dataset alongside this update; what's circulating is the agency's own statements, repeated and tracked over time by health reporters following the outbreak's week-by-week growth. The trend — 5,000, then 7,000, then 9,000-plus — comes from that same chain of reporting rather than a single document anyone can point to. The direction of the numbers isn't in dispute, but readers should know the count is being relayed, not independently verified against a public CDC database in this instance.",
+              "What happens next depends partly on where the unvaccinated cases are clustered. Outbreaks like this tend to take hold in specific communities — often ones with lower vaccination rates due to religious exemptions, distrust of vaccines, or simply reduced access to pediatric care — and then spread outward along lines of travel and contact. Public health officials are watching whether the current surge burns out on its own, as outbreaks sometimes do once it runs through under-vaccinated pockets, or whether it keeps finding new ones."
+            ]
+          },
+          "why_it_matters": {
+            "en": "A disease that was essentially gone from American life two decades ago is back in a big way, and the gap is almost entirely between people who got a routine childhood shot and people who didn't. Whatever a family decides about vaccination doesn't just affect their own child — it affects how easily the virus can move through a school, a plane, or a waiting room."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "CDC (Centers for Disease Control and Prevention)"
+              },
+              "def": {
+                "en": "The US federal agency responsible for tracking diseases nationwide and advising on how to prevent them."
+              }
+            },
+            {
+              "term": {
+                "en": "Herd immunity"
+              },
+              "def": {
+                "en": "The protection a community gets when enough people are vaccinated that a contagious disease can't find enough new hosts to keep spreading."
+              }
+            },
+            {
+              "term": {
+                "en": "Outbreak"
+              },
+              "def": {
+                "en": "A sudden rise in cases of a disease in a particular place or time, larger than what's normally expected."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should schools be allowed to refuse enrollment to children who aren't vaccinated, even if a parent objects on personal or religious grounds?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, require it"
+                  },
+                  "points": {
+                    "en": [
+                      "A classroom is a shared space, and one unvaccinated child can put immunocompromised or too-young-to-vaccinate classmates at real risk of serious illness.",
+                      "Measles spreads so easily that even a small number of exemptions can let an outbreak take hold, as this year's numbers show.",
+                      "Society already requires plenty of things for the common good — seatbelts, fire codes — and preventing a contagious, sometimes fatal disease is a reasonable addition to that list."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let parents opt out"
+                  },
+                  "points": {
+                    "en": [
+                      "Bodily autonomy and medical decisions for one's own child are a core parental right that shouldn't be overridden by the state without extraordinary justification.",
+                      "Mandates can backfire, pushing distrustful families further away from the healthcare system and into home-schooling or unregulated settings with even less oversight.",
+                      "Religious and philosophical exemptions exist precisely because a one-size-fits-all rule doesn't fit a genuinely pluralistic society."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Given that 97 percent of cases are among the unvaccinated, is this mainly a problem of personal responsibility, or a systemic failure society needs to fix?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Personal responsibility"
+                  },
+                  "points": {
+                    "en": [
+                      "The vaccine is free or low-cost and widely available in the US, so the decision not to get it is, for most families, a choice rather than a barrier.",
+                      "Holding individuals accountable for preventable risks is how public health has always worked, from smoking warnings to drunk-driving laws.",
+                      "Treating it purely as a systemic failure risks letting people off the hook for choices that directly endanger others."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Systemic failure"
+                  },
+                  "points": {
+                    "en": [
+                      "Vaccine misinformation spreads through social media and some media outlets faster than public health agencies can counter it, which isn't something individual families can fix alone.",
+                      "Access gaps still exist — rural areas and uninsured families often face real logistical barriers to routine childhood vaccination.",
+                      "Blaming individuals ignores that trust in health institutions has eroded for structural reasons, including past missteps by those same institutions, which no amount of individual willpower reverses."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
