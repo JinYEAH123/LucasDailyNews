@@ -1,0 +1,791 @@
+{
+  "date": "2026-12-21",
+  "window": {
+    "start": "2026-12-20T12:00:00-07:00",
+    "end": "2026-12-21T12:00:00-07:00",
+    "label": {
+      "en": "News from Sunday 12:00 PM to Monday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-21T12:08:27-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "Congress Fails to Pass Defense Bill for First Time in Decades",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Senate Rejects Defense Bill Amid Fight Over Policy Riders"
+          },
+          "summary": {
+            "en": "This Washington Post account traces the Senate floor fight that sank the bill, including the Iran-war policy language some senators objected to. It gives the clearest blow-by-blow of how the vote collapsed."
+          },
+          "publisher": "Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/20/senate-approve-defense-bill-ndaa-iran-war/92beb340-fc57-11f1-80de-af242cb53285_story.html"
+        },
+        {
+          "title": {
+            "en": "Senate Vote on NDAA Fails"
+          },
+          "summary": {
+            "en": "The Hill's rundown covers the specific vote count and the three prior House attempts that also failed, useful for readers wanting the full legislative timeline.4"
+          },
+          "publisher": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "What a Stalled Defense Bill Means for Pay Raises and Trump's Battleship"
+          },
+          "summary": {
+            "en": "Fortune examines the concrete consequences of the holdup — delayed military pay increases and a stalled battleship program — for readers who want the 'so what happens now' angle."
+          },
+          "publisher": "Fortune",
+          "url": "https://fortune.com/2026/12/20/pete-hegseth-pentagon-budget-congress-ndaa-defense-authorization-act-military-pay-raises-trump-battleship/"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "America's Yearly Military Pay Law Fails for the First Time in 60 Years"
+          },
+          "hook": {
+            "en": "Every single year for more than six decades, the United States Congress has passed one big law that pays for the military. This year, for the first time ever, that law did not pass. The Senate voted down a $1.15 trillion version of the bill, after the other part of Congress, the House, had already tried and failed three times."
+          },
+          "story": {
+            "en": [
+              "Congress is the part of the US government that makes laws. It has two parts, called the House and the Senate, and both have to agree before a law can happen.",
+              "Every year since before your grandparents were born, Congress has passed a law called the NDAA. It decides how much money the military gets, including pay for soldiers. This year, both the House and the Senate tried and failed to pass it.",
+              "Because the law did not pass, soldiers who were expecting a pay raise now have to wait. Companies that build ships and weapons for the military are also stuck, because they do not know how much money is coming or when. One stalled project is a new kind of battleship that President Trump wanted built.",
+              "Grown-ups do not fully agree on why the law failed. Some say it was extra rules added onto the bill that people disagreed about. Others say it was simply a fight over how much money to spend in total. Either way, this is not a normal delay — it is the first time this exact law has failed in more than 60 years."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If someone in your family is in the military, this could mean waiting longer for a promised raise in pay. Even if no one you know is a soldier, this shows what happens when the grown-ups who run a country cannot agree — real plans for real people get stuck, not just arguments on the news."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Congress"
+              },
+              "def": {
+                "en": "The part of the US government, made of the House and the Senate, that writes and votes on the country's laws."
+              }
+            },
+            {
+              "term": {
+                "en": "NDAA"
+              },
+              "def": {
+                "en": "A yearly law that decides how much money the US military gets, including pay for soldiers and money for new equipment."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When grown-ups in Congress cannot agree, is it fair that soldiers have to wait longer for their pay raise?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "It's part of the deal"
+                  },
+                  "points": {
+                    "en": [
+                      "Soldiers' pay has always depended on laws that sometimes take extra time to pass.",
+                      "Lots of jobs depend on rules and budgets that can change or get delayed.",
+                      "The pay raise is only delayed, not cancelled — it should still arrive eventually."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It's not fair to soldiers"
+                  },
+                  "points": {
+                    "en": [
+                      "Soldiers keep doing their job every single day, no matter what Congress is arguing about.",
+                      "The argument holding up the law has nothing to do with how well soldiers are doing their work.",
+                      "Families who were counting on the extra pay get hurt by not knowing when, or if, it's coming."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When people disagree about details in a big law, is it better to wait until everyone agrees, or to pass the money now and keep arguing about the details later?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Wait until everyone agrees"
+                  },
+                  "points": {
+                    "en": [
+                      "Rushing a law worth over a trillion dollars without full agreement could waste money or cause mistakes.",
+                      "If disagreements get ignored, rules nobody actually wants could get buried inside the bill.",
+                      "Taking the time shows that the disagreement is being treated seriously, not brushed aside."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Pass the money now, argue later"
+                  },
+                  "points": {
+                    "en": [
+                      "Soldiers and companies need to know their money is coming so they can plan their year.",
+                      "Most of the giant bill is probably agreed on already, so one argument shouldn't freeze all of it.",
+                      "Delaying the whole thing hurts real people right now over a dispute that might take months to settle anyway."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Congress Fails to Pass America's Defense Budget for the First Time in 60 Years"
+          },
+          "hook": {
+            "en": "Every year since the early 1960s, the US Congress has passed a huge bill that funds and governs the military — until now. The Senate just rejected a $1.15 trillion version of that bill, after the House had already failed to pass it three times. The breakdown delays pay raises for troops and leaves a trillion-dollar Pentagon budget request stuck in limbo."
+          },
+          "story": {
+            "en": [
+              "The bill is called the National Defense Authorization Act, or NDAA, and it's one of the most reliable pieces of legislation in American politics. It sets policy and spending limits for the military — everything from how many ships get built to what benefits service members receive — and it has passed, in some form, for more than sixty consecutive years, through wars, recessions, and government shutdowns. That streak just ended.",
+              "The immediate consequences are concrete. Defense Secretary Pete Hegseth's roughly $1 trillion budget request can't move forward without this bill. Planned pay raises for troops are now delayed with no clear new date. A proposed new battleship program that President Trump has publicly favored is stuck too. And defense contractors — the companies that build everything from fighter jets to submarines for the Pentagon — can't finalize contracts that depend on Congress actually passing this thing.",
+              "What's less clear is exactly why it collapsed. Different accounts point to different culprits. Some reporting blames policy riders — add-on provisions unrelated to basic defense funding, covering things like social policy or specific restrictions on military programs, that lawmakers attach to a bill because they know it's likely to pass. Other accounts point instead to a more basic argument: disagreement over how much total money the military should get in the first place. Both explanations are circulating, and it isn't fully settled which one did the most damage, or whether it was really a combination of both.",
+              "What makes this notable isn't just the dollar figure — Congress argues over money constantly — it's that the NDAA has specifically been treated as untouchable for six decades, a bill that passes regardless of which party controls Congress or the White House. Lawmakers from both parties have historically been willing to accept compromises they didn't love in order to keep the streak alive, because a functioning military depends on predictable funding. That norm just broke, at least for now.",
+              "Congress isn't necessarily done. Bills that fail can be renegotiated and brought back for another vote, and that's the most likely next step here. But the failure itself is being read by many in Washington as evidence that basic, previously automatic functions of government are becoming harder to execute — a sign of how deep current political divisions run, regardless of which specific dispute gets blamed."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you know anyone in the military, or hope to work for a defense contractor or in government someday, this is the kind of gridlock that trickles down into real paychecks and real decisions being delayed. More broadly, it's a test case for something bigger: whether America's political system can still reliably do the basic, boring things it's supposed to do, even when everyone technically agrees those things need to happen."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "NDAA (National Defense Authorization Act)"
+              },
+              "def": {
+                "en": "An annual US law that sets policy and spending limits for the military, covering everything from troop pay to weapons programs."
+              }
+            },
+            {
+              "term": {
+                "en": "Policy rider"
+              },
+              "def": {
+                "en": "A provision added to a bill that deals with a different issue entirely, attached because the main bill is likely to pass anyway."
+              }
+            },
+            {
+              "term": {
+                "en": "Defense contractor"
+              },
+              "def": {
+                "en": "A private company that builds military equipment, like ships or aircraft, under contract with the government."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should lawmakers be allowed to attach unrelated policy riders to must-pass bills like the NDAA?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Riders are fair game"
+                  },
+                  "points": {
+                    "en": [
+                      "In a divided Congress, riders are often the only leverage a minority faction has to get an issue addressed at all.",
+                      "Bundling votes together forces lawmakers to compromise rather than ignore smaller but important issues indefinitely.",
+                      "This practice has existed for decades without destroying the NDAA before, so blaming riders alone oversimplifies the problem."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Riders should be blocked from critical bills"
+                  },
+                  "points": {
+                    "en": [
+                      "Attaching unrelated fights to defense funding holds troop pay and military readiness hostage to disputes that have nothing to do with the military.",
+                      "It makes it harder for the public to know what they're actually voting their representatives into supporting.",
+                      "Keeping basic government functions, like funding the armed forces, separate from unrelated political battles would make failures like this one far less likely."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Does this failure show that American government is becoming seriously dysfunctional, or is it just one unusual stumble in an otherwise working system?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "This is a real warning sign"
+                  },
+                  "points": {
+                    "en": [
+                      "Breaking a sixty-year streak on something as basic as military funding suggests the normal incentives to compromise are breaking down.",
+                      "If lawmakers can't agree on defense spending, which traditionally draws support across party lines, it raises doubts about tougher future negotiations.",
+                      "Real people — service members, contractors — are already facing consequences, which shows this isn't just symbolic."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "This is an isolated event, not a crisis"
+                  },
+                  "points": {
+                    "en": [
+                      "Failed first attempts at passing a bill are common; this one can likely still be renegotiated and passed soon.",
+                      "Congress has weathered shutdowns and standoffs before without permanent damage to how government functions.",
+                      "One missed deadline after sixty straight years of success is still an extraordinary track record, not evidence of collapse."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "society",
+      "region": "US",
+      "source": {
+        "title": "CDC Plans Measles Elimination Efforts as Outbreak Grows",
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/health/health-news/cdc-plans-measles-elimination-efforts-rcna615142"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "US Measles Outbreak Becomes Worst Since 1991"
+          },
+          "summary": {
+            "en": "Axios lays out how case counts compare to the 1991 outbreak and what made this year's spread different, giving useful historical scale to the current numbers."
+          },
+          "publisher": "Axios",
+          "url": "https://www.axios.com/2026/12/11/measels-cases-worst-since-1991"
+        },
+        {
+          "title": {
+            "en": "US Measles Cases Near 7,000 as New York Reports Second Death"
+          },
+          "summary": {
+            "en": "This earlier Washington Post report shows how quickly the outbreak grew from under 7,000 cases, including the first reported deaths, helping readers see the trajectory."
+          },
+          "publisher": "Washington Post",
+          "url": "https://www.washingtonpost.com/health/2026/12/04/us-measles-cases-near-7000-new-york-reports-second-death/"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Measles Is Spreading Across America Faster Than In 30 Years"
+          },
+          "hook": {
+            "en": "Measles, a disease doctors thought was almost gone in America, is spreading fast again. By late 2026, nearly 10,000 people had gotten sick, and at least 17 people have died. The sickness is showing up in Ohio, Pennsylvania, and Amish communities in Wisconsin, places where fewer people have had the measles vaccine."
+          },
+          "story": {
+            "en": [
+              "Imagine a disease so catching that if one sick kid walks into a classroom, almost everyone without protection could catch it by the end of the day. That's measles. It causes a high fever and a rash, makes breathing hard, and in bad cases, it can kill.",
+              "This year, measles has come roaring back in the United States. Almost 10,000 people have gotten sick — about as many people as would fill a big city's basketball arena, twice over. That hasn't happened since 1991, more than 30 years ago, before most kids' parents were even grown up.",
+              "Most new cases are showing up in places where fewer people have gotten the measles vaccine, a shot that teaches the body to fight the disease before it ever gets sick. That includes towns in Ohio and Pennsylvania, and Amish communities in Wisconsin, who often choose to vaccinate less than most Americans.",
+              "This matters so much that America could lose something called its 'elimination status,' a title it earned back in 2000 for stopping measles from spreading on its own. Health workers at the CDC, the government agency that fights diseases, are rushing out new plans to stamp out the outbreak before that happens."
+            ]
+          },
+          "why_it_matters": {
+            "en": "You've probably had the measles vaccine yourself, likely as one of the shots babies get before starting school. This story matters because a disease doesn't stay in one town — it travels with people, which means a choice made in one family's house can end up affecting kids two states away."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "vaccine"
+              },
+              "def": {
+                "en": "A shot that teaches your body how to fight off a disease, like measles, before you ever catch it."
+              }
+            },
+            {
+              "term": {
+                "en": "elimination status"
+              },
+              "def": {
+                "en": "A title a country earns when a disease has stopped spreading on its own for a long stretch of time, even if a few cases still arrive from elsewhere."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should schools require every student to have the measles vaccine before they can attend?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, require it"
+                  },
+                  "points": {
+                    "en": [
+                      "Measles spreads so easily that unvaccinated kids can put their whole classroom at risk.",
+                      "Some kids truly can't get vaccinated yet, like babies or kids who are sick, so they depend on everyone else being protected.",
+                      "America kept measles away for 25 years with strict rules, which shows the rules were working."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let parents decide"
+                  },
+                  "points": {
+                    "en": [
+                      "Parents know their own child's health and should get to make medical choices for them.",
+                      "Some families have religious or personal beliefs about vaccines that deserve to be respected.",
+                      "Forcing a rule on families can make them trust doctors and schools even less, not more."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When measles breaks out in a small community, should health officials step in with strict rules, even if that community doesn't want them?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, step in"
+                  },
+                  "points": {
+                    "en": [
+                      "Measles can spread beyond that community to babies and sick people elsewhere who can't protect themselves.",
+                      "Acting fast can stop a small outbreak before it turns into a nationwide problem.",
+                      "Protecting public health means looking out for everyone, not just the people who chose the risk."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, respect their wishes"
+                  },
+                  "points": {
+                    "en": [
+                      "Forcing rules onto a community can break trust between them and health workers for years to come.",
+                      "Every community has the right to make its own choices about daily life and health.",
+                      "If people feel forced, they might hide that they're sick instead of reporting it, making the outbreak worse."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "America Is Having Its Worst Measles Outbreak in 35 Years — and a 2000 Health Milestone Could Be Lost"
+          },
+          "hook": {
+            "en": "Measles cases in the United States have climbed toward 10,000 so far in 2026, the highest count since 1991. New cases keep turning up in Ohio, Pennsylvania, and Amish communities in Wisconsin, places where fewer people than usual have had the vaccine. The federal health agency that tracks outbreaks has started emergency measures to try to stop the spread before the country loses a status it has held since 2000: being officially free of measles."
+          },
+          "story": {
+            "en": [
+              "Measles is a virus that used to put tens of thousands of American children in hospital every year before a vaccine became widely available in the 1960s. It spreads through the air so easily that one infected person in a room can pass it to nine out of ten people nearby who aren't protected, which is why doctors treat any rise in cases as a warning sign rather than routine bad news. The current outbreak, with case numbers closing in on 10,000, is the largest since 1991 — a gap of roughly 35 years.",
+              "The Centers for Disease Control and Prevention, the US government's main public health agency (its initials are CDC), has now launched what it calls \"elimination-control\" measures. In practice this means sending extra staff and vaccine supplies to the affected states, tracing who infected people have been in contact with, and pushing local clinics to vaccinate faster. The urgency comes from a specific deadline: measles has to keep spreading uninterrupted for a full year before the US officially loses its elimination status. Health officials are racing that clock.",
+              "Elimination status is a label the World Health Organization gives a country once it has gone 12 months without the virus spreading on its own inside its borders — meaning any cases are brought in from abroad rather than passed person to person locally. The US earned that label in 2000, a milestone that took decades of vaccination campaigns to reach. Losing it wouldn't just be a symbolic embarrassment; it would signal that enough pockets of the country have low enough vaccination rates that the virus can now sustain itself here again, which makes future outbreaks more likely, not less.",
+              "You may have seen different numbers for how many people have died in this outbreak — some reports say 17, others 18. That's not because journalists are getting it wrong; it reflects the CDC adjusting its own counting rules partway through, for instance about which deaths count as caused by measles versus deaths where a patient also had measles alongside another illness. The discrepancy is a reminder that outbreak numbers are often estimates in motion, not fixed facts, especially while an outbreak is still active.",
+              "Health officials say the spread is concentrated in communities with lower vaccination rates, including some Amish communities, where religious beliefs about medical intervention mean a smaller share of children get the standard childhood vaccines. That explanation is accurate but incomplete, and it's where people start to disagree. Some public health experts argue the deeper problem is a slow, decades-long erosion of trust in vaccines generally, fed by online misinformation, which makes under-vaccinated clusters more common and more connected than they used to be. Others argue the fix is narrower — better outreach and access in specific communities — and warn against turning a local pattern into a story about the whole country."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you go to a US public school, your own vaccination record is part of the system that keeps diseases like this from reaching the kids around you who can't be vaccinated for medical reasons — babies too young, or people with weakened immune systems. An outbreak this size is also a preview of what happens when vaccination rates slip almost anywhere: the disease doesn't stay contained to one town or one community for long."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Elimination status"
+              },
+              "def": {
+                "en": "An official label meaning a disease hasn't spread person-to-person inside a country for at least 12 straight months, even if a few cases arrive from travelers."
+              }
+            },
+            {
+              "term": {
+                "en": "Herd immunity"
+              },
+              "def": {
+                "en": "The protection a community gets when enough people are vaccinated that a virus struggles to find new people to infect, which indirectly shields those who can't be vaccinated."
+              }
+            },
+            {
+              "term": {
+                "en": "Under-vaccinated community"
+              },
+              "def": {
+                "en": "A group of people — often defined by location, religion, or belief — where vaccination rates are low enough that a disease can spread more easily among them than in the wider population."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should public schools be allowed to admit unvaccinated children if their families object on religious or personal grounds?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "No exemptions"
+                  },
+                  "points": {
+                    "en": [
+                      "Unvaccinated children in a shared space put medically vulnerable classmates — including those who can't be vaccinated — at real risk.",
+                      "Herd immunity only works if participation is high enough, so individual exemptions can collectively undo the protection for everyone.",
+                      "Public schools are a shared public resource, and attending one isn't a right that overrides the safety of the whole group."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Allow exemptions"
+                  },
+                  "points": {
+                    "en": [
+                      "Forcing a medical procedure on a child against a family's sincere religious or personal conviction raises real questions about bodily autonomy and government overreach.",
+                      "Excluding unvaccinated children from school can cut them off from education entirely, which carries its own lifelong harm.",
+                      "Many under-vaccinated communities have functioned for generations with low exemption-driven outbreak rates, suggesting the risk can be managed without blanket bans."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When an outbreak like this one happens, who is more responsible for the harm it causes — the communities that chose not to vaccinate, or the public health system that let overall coverage slip?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "The communities bear responsibility"
+                  },
+                  "points": {
+                    "en": [
+                      "Choosing not to vaccinate is a decision with foreseeable consequences, not just for the individual but for everyone nearby.",
+                      "Vaccines have been safe and available for decades, so low uptake reflects a choice, not a lack of access, in many of these cases.",
+                      "Treating outbreaks as purely a system failure removes accountability from the decisions that actually spread the disease."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "The system bears responsibility"
+                  },
+                  "points": {
+                    "en": [
+                      "Public health agencies are supposed to anticipate exactly this kind of gap and intervene before it becomes an outbreak, not after.",
+                      "Misinformation about vaccines spread largely unchecked for years, which is a failure of public communication, not just private choice.",
+                      "Blaming specific communities ignores that national vaccination policy and funding decisions shape how much support those communities ever received in the first place."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "Chip Export Controls Pass US Senate, Head to House for Votes",
+        "publisher": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Congress Rushes to Tighten AI Export Controls After Nvidia Controversy"
+          },
+          "summary": {
+            "en": "This wire report from ABC News explains how the Nvidia smuggling concerns directly triggered the push for new export-control legislation, giving context for why lawmakers moved now."
+          },
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299"
+        },
+        {
+          "title": {
+            "en": "Senate Passes Chip Export Control Legislation, Sends Package to House"
+          },
+          "summary": {
+            "en": "Yahoo Finance's account details the unanimous Senate vote and market reaction, useful for readers wanting to understand how the chip industry is responding."
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "US Senate Says Yes, Unanimously, to Blocking China From Top AI Chips"
+          },
+          "hook": {
+            "en": "Every single senator in the United States Senate voted the same way on a new set of rules about computer chips. The rules are meant to stop China from getting the newest, most powerful chips that run artificial intelligence, or AI. The bills still have to pass through one more part of government before they become real law."
+          },
+          "story": {
+            "en": [
+              "The United States Senate is a group of 100 people who help make the country's laws. This week, all 100 of them agreed on something rare: three new bills about computer chips.",
+              "These chips are not ordinary chips. They are special, powerful chips that make AI work, the kind of technology that can write, draw, or answer questions like a very fast brain. The bills want to make it harder for China to get the newest versions of these chips.",
+              "This comes after worries that some of these chips were being secretly moved to China even though that is already against the rules. The boss of Nvidia, a huge chip-making company, got caught up in the argument about whether this was happening and what should be done.",
+              "The exact words of the new bills have not all been shown to the public yet, so nobody knows every detail. The bills must now go to the House of Representatives, the other half of the US government that makes laws, before they could ever become real rules."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips inside video game consoles, phones, and AI apps you might use all started as tiny pieces of technology like the ones in this story. When two huge countries argue over who gets the newest chips, it can change how fast new gadgets and AI tools reach stores everywhere, including near you."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "export control"
+              },
+              "def": {
+                "en": "A rule a government makes that limits what things, like powerful computer chips, can be sold to another country."
+              }
+            },
+            {
+              "term": {
+                "en": "bipartisan"
+              },
+              "def": {
+                "en": "When people from two different political groups, who usually disagree, agree on the same thing."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair for the United States to stop China from buying the newest AI chips, even though American companies made them?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's fair"
+                  },
+                  "points": {
+                    "en": [
+                      "A country that invents something gets to decide who it sells to, just like you decide who borrows your toys.",
+                      "If the chips could be used to build weapons or spy tools, it makes sense to be careful about who gets them.",
+                      "Keeping the best new inventions at home for a while can help the inventing country stay ahead and keep jobs there."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "Blocking one country from buying something can feel like punishing everyone there, not just their government.",
+                      "Scientists and companies often do better work when people from different countries share ideas and tools freely.",
+                      "If every country starts blocking its best inventions from others, everyone ends up with fewer new things, not more."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should a government be allowed to tell a private company, like Nvidia, exactly who it can and cannot sell its products to?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, the government should decide"
+                  },
+                  "points": {
+                    "en": [
+                      "Some products, like powerful chips, can affect the safety of a whole country, so it's not just a normal business choice.",
+                      "Companies want to make money, but a government is supposed to think about bigger risks a company might not consider.",
+                      "If something goes wrong because of a sale, it's the country, not just the company, that has to deal with the consequences."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, the company should decide"
+                  },
+                  "points": {
+                    "en": [
+                      "The people who built the technology usually understand it best and know who they're really selling to.",
+                      "Too many rules can slow down a company so much that other countries' companies get ahead of them instead.",
+                      "Businesses often work best when they can make quick decisions, rather than waiting for permission on every sale."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "US Senate votes 100-0 to tighten the leash on AI chips headed to China"
+          },
+          "hook": {
+            "en": "Every single US senator, Democrat and Republican alike, just agreed on something: China should not get easy access to America's most advanced AI chips. The Senate passed three bills aimed at closing loopholes and catching chips that are reportedly being smuggled to China despite existing bans. The package now goes to the House of Representatives, and only becomes law if it passes there too and the president signs it."
+          },
+          "story": {
+            "en": [
+              "Unanimous votes are rare in the US Senate, a chamber that can't agree on what day it is half the time. So when 100 senators from both parties vote the same way, it's worth asking what united them. The answer here is a shared anxiety: that China is finding ways around existing American rules that are supposed to stop it from getting the most powerful AI chips, the kind used to train systems like ChatGPT or run advanced military simulations.",
+              "The three bills — the AI Overwatch Act, the Chip Security Act, and the MATCH Act — are designed to patch different holes in the current system. The US already restricts the sale of advanced chips to China, chips made by companies like Nvidia, which designs some of the most powerful AI processors in the world. But restrictions on paper only work if they're enforced in practice, and there have been persistent reports of chips slipping through anyway — sold to a buyer in one country who then quietly reroutes them to China, for instance.",
+              "This comes on the back of a public controversy involving Jensen Huang, the CEO of Nvidia, whose chips sit at the center of the global AI race. Huang has pushed back against some export restrictions, arguing they hurt American companies' sales without actually stopping China's AI progress, since China is racing to build its own chip industry regardless. Critics counter that even a temporary edge in chip access matters enormously, because AI capability compounds — a country with a head start keeps extending it.",
+              "Here's the awkward part: nobody outside Congress has actually read the full text of these bills yet. According to Bloomberg's reporting, the exact legislative language hasn't been fully released, which means the specifics — how enforcement will actually work, which chips count, how violations get punished — are still unclear even to people trying to cover the story closely. Lawmakers can agree unanimously on the broad idea of 'stop smuggling' while disagreeing, or simply not having decided yet, on the fine print that determines whether the law actually works.",
+              "That fine print matters enormously, because the US already has a separate set of export rules run by the Commerce Department, the federal agency that currently decides which tech products can legally be sold to which countries. It isn't yet settled how these new bills will interact with those existing rules — whether they'll tighten them, duplicate them, or create confusion between two different systems of control. That's the kind of detail that sounds boring but ends up deciding whether a law is a real fix or mostly symbolic.",
+              "None of this takes effect yet. The House of Representatives, the other half of Congress, still has to pass its own version, and the two chambers would likely need to agree on a final combined text before it goes to the president to sign. Export-control fights like this one tend to move slowly and get watered down or expanded along the way, so the unanimous Senate vote is a strong signal of mood, not a finished policy."
+            ]
+          },
+          "why_it_matters": {
+            "en": "AI chips are becoming as strategically important as oil or steel once were — the country with the best access to them can build smarter, faster, cheaper AI, which feeds into everything from phone apps to weapons systems. If you've ever used a chatbot, a recommendation algorithm, or anything that learned from data, you've touched the same chip technology this fight is about, and decisions made in Washington this year will shape who controls the next generation of it."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict which products — in this case advanced computer chips — can legally be sold to certain other countries."
+              }
+            },
+            {
+              "term": {
+                "en": "Semiconductor"
+              },
+              "def": {
+                "en": "A chip, the small electronic component that acts as the 'brain' inside computers and is essential for running AI software."
+              }
+            },
+            {
+              "term": {
+                "en": "Commerce Department"
+              },
+              "def": {
+                "en": "The US government agency that currently writes and enforces the detailed rules on what tech can be exported to which countries."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the US restrict AI chip sales to China even if it costs American chip companies billions in lost sales?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, restrict them"
+                  },
+                  "points": {
+                    "en": [
+                      "AI capability compounds over time, so even a small head start in access to top chips could translate into a much larger gap in military or economic power later.",
+                      "Allowing free trade in the most powerful chips could let a rival government build AI tools for surveillance or weapons that come back to threaten US interests.",
+                      "Short-term company profits matter less than long-term national security, and companies can find other markets to replace lost sales."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't restrict them"
+                  },
+                  "points": {
+                    "en": [
+                      "Blocking sales mainly pushes China to build its own chip industry faster, which could mean the US loses influence over the technology entirely rather than slowing it down.",
+                      "US chip companies rely on global sales to fund the research that keeps them ahead, so cutting off a huge market could shrink the very advantage the restrictions are meant to protect.",
+                      "Trade restrictions often get worked around anyway through smuggling or third countries, so the practical benefit may be smaller than the economic cost."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it a problem that Congress passed these bills before the public could read the full text?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's a problem"
+                  },
+                  "points": {
+                    "en": [
+                      "Laws with unclear enforcement details can end up either too weak to work or too broad and harm legitimate businesses by accident.",
+                      "Voters and companies affected by a law deserve the chance to understand and react to it before it's essentially decided.",
+                      "History shows that rushed legislation, especially around complex technology, often needs awkward fixes later because details weren't thought through."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not a problem"
+                  },
+                  "points": {
+                    "en": [
+                      "Broad agreement on the goal, stopping chip smuggling, matters more at this stage than nailing down every technical detail immediately.",
+                      "Legislative text often gets finalized through further negotiation and committee work, so an early vote on intent isn't unusual.",
+                      "Moving quickly can matter when there's a real, ongoing problem, since every week of delay is another week chips might be slipping through existing loopholes."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
