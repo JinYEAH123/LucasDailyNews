@@ -1,0 +1,830 @@
+{
+  "date": "2026-12-23",
+  "window": {
+    "start": "2026-12-22T12:00:00-07:00",
+    "end": "2026-12-23T12:00:00-07:00",
+    "label": {
+      "en": "News from Tuesday 12:00 PM to Wednesday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-23T17:23:20-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "US Congress passes sweeping chip export controls targeting China, pending Trump's signature",
+        "publisher": "South China Morning Post",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "China, Europe, Japan hit back at US over broad chip restrictions"
+          },
+          "summary": {
+            "en": "This explains why three major US trading partners are objecting to the new law, not just China. It lays out the diplomatic fallout beyond the stock market reaction."
+          },
+          "publisher": "Washington Post",
+          "url": "https://www.washingtonpost.com/national-security/2026/12/22/china-europe-japan-hit-back-us-over-broad-chip-restrictions/"
+        },
+        {
+          "title": {
+            "en": "China hits out at new US chip law as 'economic coercion'"
+          },
+          "summary": {
+            "en": "This is Chinese state media's framing of the bill, useful for seeing how Beijing is presenting the dispute to its own public — but it should be read alongside, not instead of, independent reporting."
+          },
+          "publisher": "Global Times",
+          "url": "https://www.globaltimes.cn/page/202612/1376690.shtml"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Trump warns China chip curbs could force trade war, hinting at veto"
+          },
+          "summary": {
+            "en": "This covers Trump's own hedging on whether he will actually sign the bill he's about to receive, including his trade-war warning. It's the key open question hanging over this story."
+          },
+          "publisher": "Axios",
+          "url": "https://www.axios.com/2026/12/23/trump-china-chips-veto"
+        }
+      ],
+      "videos": [
+        {
+          "title": "What the new US chip export law means for China",
+          "channel": "PBS NewsHour",
+          "url": "https://www.youtube.com/watch?v=QReUwi3aFsA",
+          "summary": {
+            "en": "A television explainer on what the bill restricts and why lawmakers from both parties backed it unanimously."
+          }
+        }
+      ],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Almost Every Lawmaker Agrees: Stop Selling America's Best Computer Chips to China"
+          },
+          "hook": {
+            "en": "This week, the people who make America's laws almost all agreed on something rare. They voted to stop companies from selling the newest, most powerful computer chips to China. The vote was so one-sided that in one vote, 331 people said yes and zero said no. Now the decision sits on President Trump's desk, and he has not said if he will sign it."
+          },
+          "story": {
+            "en": [
+              "Inside every computer, phone, and robot is a tiny piece called a chip. It is smaller than your thumbnail, but it does all the thinking. The newest chips are powerful enough to run artificial intelligence, or AI — computer programs that can write, answer questions, and even help design new machines.",
+              "American companies like Nvidia make some of the best chips in the world. Lots of countries want to buy them, including China. But some US lawmakers worry China could use these super-chips to build weapons or spy tools. So Congress — the group of elected people who write America's laws — voted to make it much harder to sell the most advanced chips to China.",
+              "The vote was almost perfectly one-sided. In the House, 331 lawmakers said yes and nobody said no. The day before, the Senate did the same thing. That almost never happens — lawmakers usually disagree about everything.",
+              "Right after the news came out, chip company stocks dropped. Nvidia's stock fell about 4.5% in a single day, because investors think the company might lose money if it cannot sell to China anymore. China, along with Japan and the European Union, said the new rule is unfair. And strangely, President Trump — who would need to sign the bill to make it official — has not said yet whether he will. People close to him say he is worried this could start a trade fight with China."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The phone or tablet you use, and any game that uses AI, likely runs on a chip like the ones in this story. Decisions about who gets to buy these chips can change which countries build the best technology in the future — and even change prices for things you use every day."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Computer chip"
+              },
+              "def": {
+                "en": "A tiny piece inside electronics, smaller than a coin, that does the thinking for computers, phones, and AI programs."
+              }
+            },
+            {
+              "term": {
+                "en": "Export control"
+              },
+              "def": {
+                "en": "A rule that limits what a country's companies are allowed to sell to other countries."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should America be allowed to stop its companies from selling the best chips to China?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, limit the sales"
+                  },
+                  "points": {
+                    "en": [
+                      "Powerful chips could be used to build weapons or spy tools, so it is safer to be careful.",
+                      "If one country controls the best technology, it should not have to share it with countries it does not trust.",
+                      "Keeping the newest chips at home could help American companies and workers stay ahead."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let companies sell freely"
+                  },
+                  "points": {
+                    "en": [
+                      "Trading with other countries usually makes everyone richer, including regular families.",
+                      "If China cannot buy from America, it will just build its own chips faster, which might not help anyone's safety.",
+                      "Companies like Nvidia lose money and jobs when they cannot sell to one of their biggest customers."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If almost every lawmaker agrees on something, should the President be allowed to say no anyway?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, he should decide"
+                  },
+                  "points": {
+                    "en": [
+                      "The President's job is to look at the whole picture, including risks like a trade war, that lawmakers might miss.",
+                      "Having one final check stops laws from passing too fast without enough thought.",
+                      "Even if almost everyone agrees, that does not always mean the decision is right."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, he should follow the vote"
+                  },
+                  "points": {
+                    "en": [
+                      "When almost every lawmaker agrees, it usually means the idea has very wide support from many different people.",
+                      "The whole point of voting is that the result should matter, even to powerful leaders.",
+                      "If one person can block something nearly everyone wants, it can feel like their vote didn't count."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Congress Says Stop Selling AI Chips to China — Will Trump Agree?"
+          },
+          "hook": {
+            "en": "On Monday, the US House of Representatives voted 331-0 to restrict the sale of advanced AI computer chips to China, a day after the Senate passed the same bill without a single vote against it. The bill now sits on President Trump's desk, and he has not said whether he will sign it. Investors are nervous: tech stocks fell sharply the moment the vote was confirmed."
+          },
+          "story": {
+            "en": [
+              "A bill that almost nobody in Washington voted against is now stuck, because the one person who has to decide its fate — the president — won't say what he'll do. On Monday, the House passed a sweeping package of AI-chip export controls 331-0, following a unanimous Senate vote the day before. That kind of agreement is rare in American politics, where almost everything splits along party lines. This didn't.",
+              "The bill combines three earlier proposals — the AI Overwatch Act, the MATCH Act and the Chip Security Act — into one law tightening the rules on selling advanced semiconductors (the specialized chips that power artificial intelligence, essentially the engines behind everything from chatbots to missile-guidance systems) to China. Export controls are government rules that limit what companies can sell to buyers in other countries. The US has used them for years to try to keep China a step behind in AI capability, on the theory that whoever has the most powerful chips has an edge in everything from economic growth to military technology.",
+              "Markets didn't wait to see what Trump would do — they reacted immediately. The Nasdaq 100, an index tracking major tech companies, fell about 1.5%, and Nvidia, the world's leading AI-chip maker, dropped 4.5% in a single day. Part of that drop came from S&P, a major credit-ratings agency, cutting Nvidia's credit rating to AA-. A credit rating downgrade means lenders and investors now see the company as a slightly riskier bet, which can raise its borrowing costs and spook shareholders. The underlying fear is simple: China is one of Nvidia's biggest markets, and tighter export rules mean lost sales that won't come back.",
+              "China, the European Union and Japan have all objected, though for different reasons. China calls the restrictions an attempt to contain its rise, not a genuine security measure. The EU and Japan, both home to major chip supply chains of their own, worry about getting caught in the crossfire — their companies sell parts and equipment that feed into the same manufacturing process, and tighter US rules can ripple through contracts and partnerships that have nothing directly to do with America or China.",
+              "That leaves Trump with an unusual problem. Congress, including members of his own party, overwhelmingly wants this law. But Axios has reported that he has privately warned advisers that strict China chip curbs could trigger a full-blown trade war — the kind of escalating tariffs and retaliation that raises prices and disrupts businesses on both sides. If he vetoes the bill, Congress could in theory override him, but that requires a two-thirds majority in both chambers, a high bar even for a bill that passed unanimously the first time. As of this edition, nobody knows which way he'll go."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips at the center of this fight are already inside the phone, laptop, or game console you use, and they're what companies are racing to put inside every future AI tool. Whatever Trump decides will shape how fast those tools improve, how much they cost, and which country — the US or China — ends up setting the rules for the technology that increasingly runs daily life."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that limit or ban selling certain technology to buyers in other countries, often for national security reasons."
+              }
+            },
+            {
+              "term": {
+                "en": "Credit rating downgrade"
+              },
+              "def": {
+                "en": "When an agency lowers its assessment of how safely a company can repay money it borrows, which can make investors more nervous and borrowing more expensive."
+              }
+            },
+            {
+              "term": {
+                "en": "Semiconductor"
+              },
+              "def": {
+                "en": "A specialized chip used inside computers and electronics; the most advanced versions are what power artificial intelligence systems."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the US restrict advanced chip sales to China even when it costs American companies billions in lost business?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, restrict them"
+                  },
+                  "points": {
+                    "en": [
+                      "AI chips have military uses, so letting a geopolitical rival access the best ones could weaken US security for decades.",
+                      "Short-term profit for one company shouldn't outweigh a long-term strategic advantage for the whole country.",
+                      "If China builds equally powerful AI first, the economic losses from that outcome could dwarf what's lost in chip sales today."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't restrict them"
+                  },
+                  "points": {
+                    "en": [
+                      "Blocking sales doesn't stop China's ambitions — it just accelerates its push to build its own chip industry, removing American leverage for good.",
+                      "American companies lose real revenue and jobs while competitors in other countries may quietly fill the gap China leaves behind.",
+                      "Export bans assume government officials can predict future military risk better than the engineers and executives who understand the technology."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If Congress passes a bill unanimously, should the president sign it even if he privately disagrees?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, he should sign it"
+                  },
+                  "points": {
+                    "en": [
+                      "A unanimous vote across a divided Congress signals an unusually broad consensus that deserves real weight.",
+                      " Overriding that level of agreement risks looking like one person substituting personal judgment for the democratic process.",
+                      "Vetoing a bill this popular could damage trust with his own party right when he needs their cooperation on other priorities."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, he can veto it"
+                  },
+                  "points": {
+                    "en": [
+                      "The veto exists precisely so a president can stop legislation he believes will cause serious harm, regardless of how popular it was in Congress.",
+                      "Trade wars have consequences that unfold over years, and the president may have access to information or forecasts lawmakers didn't fully weigh.",
+                      "Congress can override a veto if its support is genuinely as strong as the vote suggests, so a veto isn't necessarily the final word."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "society",
+      "region": "US",
+      "source": {
+        "title": "Winter storm snarls Christmas travel with snow, rain and tornadoes",
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/weather/winter-weather/winter-weather-christmas-travel-storm-snow-rain-tornados-rcna616100"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Blizzard conditions snarl Midwest holiday travel after Texas tornado"
+          },
+          "summary": {
+            "en": "This covers the power outages and blizzard conditions hitting the Midwest specifically, with more detail on the scale of the outages than the main story."
+          },
+          "publisher": "ABC News",
+          "url": "https://abcnews.com/US/wireStory/blizzard-conditions-snarl-midwest-holiday-travel-texas-tornado-139145056"
+        },
+        {
+          "title": {
+            "en": "Snow and heavy rains are making a mess of Christmas holiday travel"
+          },
+          "summary": {
+            "en": "This gives a broader national picture of how the storm is affecting airports and highways across multiple states during the peak travel period."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Live updates: massive winter storm disrupts Christmas travel"
+          },
+          "summary": {
+            "en": "A running live blog tracking the storm's path and travel disruptions as they continue to unfold, useful for the very latest conditions."
+          },
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/news/us-news/live-blog/live-updates-massive-winter-storm-christmas-travel-weather-rcna616126"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Huge Storm Mixed Tornadoes and Snow Right Before Christmas"
+          },
+          "hook": {
+            "en": "Just before Christmas, one giant storm swept across the middle of the United States. In the south, it spun up tornadoes. In the north, it dumped heavy snow and howling wind. At least one person died in Texas, and tens of thousands of homes lost electricity."
+          },
+          "story": {
+            "en": [
+              "It happened on one of the busiest travel days of the whole year. Millions of people were flying or driving to see their families for Christmas.",
+              "In the southern states, like Texas, the storm brought tornadoes. A tornado is a spinning column of wind that can flatten buildings and toss cars. One person died there because of storm damage.",
+              "Farther north, in the middle of the country, the same storm turned into a blizzard. That means blowing snow so thick you can barely see. Roads got icy and dangerous, and wind knocked out power to tens of thousands of homes and shops.",
+              "Airports felt it too. Planes got delayed or cancelled, so some families spent Christmas Eve stuck in airports instead of at home."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Think about a trip you really looked forward to, like visiting grandparents, getting cancelled at the last minute. That happened to a lot of families this week, all at once. Storms like this show how weather can reach across a huge area and touch ordinary plans for millions of people on the very same day."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Blizzard"
+              },
+              "def": {
+                "en": "A blizzard is a dangerous snowstorm with strong wind that makes it hard to see and hard to travel safely."
+              }
+            },
+            {
+              "term": {
+                "en": "Tornado"
+              },
+              "def": {
+                "en": "A tornado is a fast-spinning tube of wind reaching down from a storm cloud that can seriously damage or destroy buildings in its path."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If a storm cancels your flight, should the airline have to pay you back in full even though the weather wasn't their fault?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, pay families back"
+                  },
+                  "points": {
+                    "en": [
+                      "Families already paid for tickets and now have to pay again for hotels or new travel.",
+                      "People missed important time with family, and that loss deserves some fairness in return.",
+                      "Airlines are big companies that can absorb the cost better than one family can."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, weather isn't the airline's fault"
+                  },
+                  "points": {
+                    "en": [
+                      "Nobody can control the weather, so it seems unfair to blame or fine the airline for it.",
+                      "If airlines always had to pay huge refunds for storms, flying might become more expensive for everyone.",
+                      "The airline still lost money too, since the plane didn't fly and still cost money to run."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a bad storm is forecast right before a holiday, is it better to still travel or to stay home and change your plans?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Still try to travel"
+                  },
+                  "points": {
+                    "en": [
+                      "Being together for the holiday might feel worth a bit of risk or discomfort.",
+                      "Forecasts aren't always right, so the storm might turn out milder than expected.",
+                      "Waiting too long to decide could mean missing the holiday with family entirely."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Stay home and wait it out"
+                  },
+                  "points": {
+                    "en": [
+                      "Driving or flying in a tornado or blizzard can be genuinely dangerous, even deadly.",
+                      "Getting stuck somewhere away from home during a storm can be worse than just staying put.",
+                      "You can still celebrate together later, so there's no need to risk safety for one specific day."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Tornadoes and Blizzards Collide, Stranding Christmas Travelers Across America"
+          },
+          "hook": {
+            "en": "A massive storm system tore through the central and southern United States right before Christmas, spinning up tornadoes in the south while burying the Midwest in blizzard snow. At least one person died in Texas, tens of thousands of homes lost power, and flight delays and cancellations piled up just as millions of Americans were trying to get home for the holiday."
+          },
+          "story": {
+            "en": [
+              "The timing could hardly have been worse. The days before Christmas are among the busiest travel days of the American year, as people fly or drive across the country to be with family. This year, a single storm system stretched across a huge part of the country, bringing two very different kinds of severe weather at once: tornadoes tearing through the south, and a blizzard burying the Midwest in snow and wind.",
+              "A tornado is a violently rotating column of air that drops down from a thunderstorm and touches the ground, capable of flattening buildings and flipping cars in seconds. A blizzard is a different beast entirely — not just heavy snow, but snow combined with sustained winds strong enough to reduce visibility to near zero for hours at a time, making roads impassable and dangerous. For the same storm system to produce both at once, across a stretch of the country spanning multiple time zones, is a sign of just how large and energetic it was.",
+              "In Texas, storm damage from the severe weather killed at least one person, a grim reminder that these systems are not just inconvenient but genuinely dangerous. Further north, the blizzard's wind and snow knocked out power to tens of thousands of homes and businesses across the Midwest, leaving families without heat or light during some of the coldest days of the year. Power outages during a blizzard are especially serious: losing electricity means losing heating in many homes, right when the cold is at its worst.",
+              "For travelers, the storm turned routine holiday plans into logistical nightmares. Airlines canceled and delayed flights by the thousands as airports in the storm's path shut down runways or slowed operations for safety. Roads turned treacherous with ice and blowing snow, and highway patrols in several states urged people to simply stay home rather than risk driving through near-zero visibility. For millions of people whose only chance to see extended family all year falls on this one week, the disruption wasn't a minor annoyance — it meant missed flights, canceled plans, and uncertainty about whether they'd make it to a holiday dinner at all.",
+              "Severe storms around the winter holidays aren't unheard of, but the scale of this one — tornadoes and blizzard conditions occurring in the same multi-day event across such a wide stretch of the country — illustrates how winter weather patterns can swing to extremes within a single system. Meteorologists watch for the collision of warm, moist air (which fuels tornadoes) and cold Arctic air (which fuels blizzards) along a shared storm track; when both show up at once, the result is this kind of sprawling, multi-hazard event that tests emergency response in very different ways from Texas to the Dakotas."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Weather like this touches people whether or not they think of themselves as affected by \"the news\" — a canceled flight or a blacked-out house can upend a holiday no matter where you live. It's also a reminder that infrastructure like the power grid and air travel networks are built to handle normal weather, and events that stack multiple extremes at once can overwhelm them in ways that ripple out to millions of unrelated plans."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Blizzard"
+              },
+              "def": {
+                "en": "A severe snowstorm with strong, sustained winds that cause very low visibility and dangerous, often impassable road conditions."
+              }
+            },
+            {
+              "term": {
+                "en": "Storm system"
+              },
+              "def": {
+                "en": "A large, organized area of disturbed weather that can produce different hazards — like tornadoes and snow — in different parts of its path at the same time."
+              }
+            },
+            {
+              "term": {
+                "en": "Power outage"
+              },
+              "def": {
+                "en": "A loss of electricity to homes or businesses, often caused when storm winds or ice damage power lines."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should airlines be required to give full cash refunds (not just rebooking) whenever severe weather cancels a flight?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, require refunds"
+                  },
+                  "points": {
+                    "en": [
+                      "Passengers already lose their holiday plans through no fault of their own and shouldn't also be stuck with a credit they may never use.",
+                      "Guaranteed refunds would pressure airlines to build more buffer into their schedules so fewer flights get caught in storms in the first place.",
+                      "Many travelers have nowhere else to be and need the cash back to rebook with a different airline or mode of transport entirely."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, rebooking is fair enough"
+                  },
+                  "points": {
+                    "en": [
+                      "Weather is nobody's fault, and forcing airlines to absorb the full cost could raise ticket prices for everyone, including people who never fly during storms.",
+                      "Airlines already lose significant revenue from canceled flights and empty planes during storms, so mandatory refunds pile a second cost on top.",
+                      "Rebooking still gets most passengers to their destination eventually, which is often what they actually want more than their money back."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a major storm is forecast right before a holiday, should local governments shut down highways and advise against all travel, even for people desperate to reach family?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, shut the roads"
+                  },
+                  "points": {
+                    "en": [
+                      "Blizzard conditions cause real deaths every year from crashes and people stranded in the cold, and a closure prevents that outright.",
+                      "Emergency crews and plows can't reach people quickly during a blizzard, so someone stranded is often stranded for hours in dangerous cold.",
+                      "People under emotional pressure to see family tend to underestimate the actual risk, which is exactly when a hard rule protects them best."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let adults choose"
+                  },
+                  "points": {
+                    "en": [
+                      "Adults can weigh the risk themselves, and many have genuinely urgent reasons to travel — a dying relative, a once-a-year reunion — that a blanket ban doesn't account for.",
+                      "Road conditions vary widely even within a single storm, and a one-size-fits-all closure treats a lightly dusted highway the same as a truly impassable one.",
+                      "Overly broad closures erode public trust in warnings generally, so that people tune out future advisories that might actually matter more."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "science",
+      "region": "US",
+      "source": {
+        "title": "SpaceX catches the entire Starship on Flight 16, sparking a new era for spaceflight",
+        "publisher": "Scientific American",
+        "url": "https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "SpaceX achieves first double catch of Starship rocket"
+          },
+          "summary": {
+            "en": "This details the engineering steps that made the simultaneous catch possible after earlier flights only recovered the booster. It gives useful context on how the technology has progressed."
+          },
+          "publisher": "NBC News",
+          "url": "https://www.nbcnews.com/science/space/spacex-first-double-catch-starship-elon-musk-rocket-reusability-rcna616025"
+        },
+        {
+          "title": {
+            "en": "SpaceX completes Starship Super Heavy double catch"
+          },
+          "summary": {
+            "en": "This covers the specific flight-test details and SpaceX's own stated next goals for the Starship program following the catch."
+          },
+          "publisher": "Axios",
+          "url": "https://www.axios.com/2026/12/22/spacex-starship-super-heavy-catch"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "SpaceX completes historic Starship double catch"
+          },
+          "summary": {
+            "en": "This looks at the international reaction to the milestone and what it could mean for other countries' space ambitions as reusable rockets become more capable."
+          },
+          "publisher": "France 24",
+          "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
+        }
+      ],
+      "videos": [
+        {
+          "title": "SpaceX Starship 16 completes historic 'double catch'",
+          "channel": "SpaceX",
+          "url": "https://www.youtube.com/watch?v=0VgV4NJA-tE",
+          "summary": {
+            "en": "Footage of the booster and ship both being caught back at the launch tower during the test flight."
+          }
+        }
+      ],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Giant Rocket Catches Itself — Twice!"
+          },
+          "hook": {
+            "en": "On December 22, a huge rocket called Starship did something no rocket has ever done before. Both of its big parts flew back down to the launch pad instead of crashing into the ocean. People are calling it the 'double catch.'"
+          },
+          "story": {
+            "en": [
+              "Starship is the biggest rocket ever built. Stood on end, it would be taller than a 30-story building. It has two main parts: a bottom part called the booster, which gives the first big push off the ground, and a top part called the ship, which keeps flying up into space.",
+              "In the past, rockets used their parts once and then threw them away, like tossing a juice box after one drink. That is expensive, because building a new rocket part every time costs a lot of money.",
+              "This time, both parts flew back down to the very same launch tower in Texas. Giant metal arms, which engineers nicknamed 'chopsticks,' reached out and caught each piece in mid-air. Nobody had ever caught both halves on one single flight before.",
+              "NASA is watching closely, because it wants to use Starship to carry astronauts back to the Moon. That trip, called the Artemis program, is currently planned for 2027."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Imagine if every time you rode your bike, you had to throw it away afterward and build a brand new one. That is how rockets used to work. If rockets can be caught and flown again and again, trips to space could happen much more often and cost much less, which might even mean people your age get to see astronauts return to the Moon."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "booster"
+              },
+              "def": {
+                "en": "The bottom part of a rocket that gives the biggest push at liftoff, then separates and comes back down."
+              }
+            },
+            {
+              "term": {
+                "en": "reusable"
+              },
+              "def": {
+                "en": "Able to be used again instead of being thrown away after just one trip."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should astronauts go to the Moon themselves, or should robots go instead?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Send humans"
+                  },
+                  "points": {
+                    "en": [
+                      "A person can notice surprises on the spot and make quick decisions that a robot cannot.",
+                      "Watching a real person walk on the Moon inspires many other people to study science.",
+                      "Only a human can come back and tell the full story of what it actually felt like to be there."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Send robots"
+                  },
+                  "points": {
+                    "en": [
+                      "Robots do not need air, food, or water, so they can stay on the Moon far longer than a person.",
+                      "If something goes wrong on the mission, no person's life is ever in danger.",
+                      "Robot missions usually cost much less money than sending people along with all their supplies."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should a private company like SpaceX be trusted with a huge job like flying astronauts to the Moon?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, let the company do it"
+                  },
+                  "points": {
+                    "en": [
+                      "Companies that compete with each other often improve their designs faster than one single slow project.",
+                      "SpaceX has already shown it can build and test rockets quickly, including this first-ever double catch.",
+                      "If a company builds the rockets, the government gets to spend its own money on other important science instead."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep it government-run"
+                  },
+                  "points": {
+                    "en": [
+                      "A government has to answer to all its citizens, while a company mainly answers to its owner and investors.",
+                      "If the company changes its plans or raises its prices, a country could be left without a ride to space.",
+                      "Something as important as putting astronauts on the Moon maybe should not depend on one person's company."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "SpaceX Catches Both Halves of the World's Biggest Rocket — A First"
+          },
+          "hook": {
+            "en": "On Tuesday, December 22, SpaceX launched the largest rocket ever built and then caught both of its two main parts back at the launch site in Texas, without either one touching the ground. No one has ever recovered both pieces of an orbital rocket on the same flight before. SpaceX calls it the 'double catch,' and it came after years of test flights that mostly ended in explosions."
+          },
+          "story": {
+            "en": [
+              "The rocket is called Starship, and it comes in two pieces that separate mid-flight. The bottom piece, called the Super Heavy booster, is about as tall as a 20-storey building and does the heavy lifting to get off the ground. The top piece, Starship itself, is the part meant to actually carry cargo or people into space, and it keeps flying after the booster falls away. On Tuesday's flight, numbered Flight 16, both pieces came back down separately to the launch site in Boca Chica, Texas — and instead of landing on legs like older rockets, each one was caught in mid-air by giant mechanical arms built into the launch tower, nicknamed 'chopsticks.'",
+              "SpaceX has caught a booster before, and it has caught the upper Starship stage before, but never both on one flight until now. That matters because the whole point of building a rocket this way is to reuse it, the same way an airline reuses a plane instead of scrapping it after every trip. Right now, almost every rocket that reaches orbit burns up or is thrown away after one use, which is a large part of why sending anything to space is so expensive. If both halves of Starship can be caught, inspected, and flown again, the cost of putting a kilogram of cargo into orbit could fall sharply — which is the whole commercial bet SpaceX, founded and run by Elon Musk, has been making for a decade.",
+              "Getting here has not been quiet. Earlier Starship test flights ended in mid-air explosions, tumbling failures, and debris scattered over the Gulf of Mexico, which drew complaints from environmental groups and nearby communities about the impact on wildlife and air quality near the launch site. SpaceX's approach has been to treat these failures as useful data rather than disasters, test fast, blow things up, fix the problem, and fly again within months rather than years. That strategy is unusual for an industry that has historically treated every launch as something that must not fail, and it is a big reason some aerospace veterans find SpaceX's progress either thrilling or reckless, depending on who you ask.",
+              "The achievement isn't just a company milestone. NASA is relying on a version of Starship to land astronauts on the Moon as part of its Artemis program, the agency's current effort to return humans to the lunar surface for the first time since 1972. The crewed landing is currently targeted for 2027, though SpaceX and NASA have both missed earlier target dates for Starship work, so many space analysts treat that date as optimistic rather than fixed. A fully reusable Starship that can be caught, refuelled, and flown again quickly is central to that plan, because NASA's design calls for several Starship launches to refuel a single Moon-bound ship in orbit before it heads to the lunar surface.",
+              "NASA officials welcomed the double catch as proof the hardware is maturing in the right direction, and several independent space analysts described it as one of the most significant reusability milestones in the history of orbital rockets, more significant even than the booster landings that made SpaceX famous a decade ago. Whether it translates into routine, cheap, repeated flights — or remains an impressive one-off while engineers work out failure modes — is the next thing the program has to prove."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If rockets become as reusable as airplanes, the price of putting things into orbit keeps falling, which is already why satellite internet, weather tracking, and GPS have gotten cheaper and more common over the past decade. It also decides how real NASA's 2027 Moon landing plan actually is, since the whole mission depends on this rocket working reliably and often, not just once."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Super Heavy booster"
+              },
+              "def": {
+                "en": "The massive bottom section of the Starship rocket that provides the initial thrust to leave the ground before falling away and returning to the launch site."
+              }
+            },
+            {
+              "term": {
+                "en": "Reusability"
+              },
+              "def": {
+                "en": "The idea that a rocket's parts can be flown, recovered, and flown again many times, instead of being discarded after a single use, which is what makes air travel cheap compared to spaceflight."
+              }
+            },
+            {
+              "term": {
+                "en": "Artemis program"
+              },
+              "def": {
+                "en": "NASA's current project to send astronauts back to the Moon, which depends on a version of Starship to carry crew down to the lunar surface."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a private company like SpaceX be trusted to lead humanity's return to the Moon, rather than it being run directly by governments?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Private-led is better"
+                  },
+                  "points": {
+                    "en": [
+                      "Companies competing for contracts and profit tend to innovate faster and cut costs more aggressively than a single government agency with no competitor.",
+                      "SpaceX's rapid test-and-fail approach has produced working hardware in years rather than the decades some government-only programs have taken.",
+                      "Public space budgets are politically fragile and can be cut after an election; a profitable company has its own incentive to keep flying regardless of who is in office."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Government-led is better"
+                  },
+                  "points": {
+                    "en": [
+                      "A mission as significant as returning humans to the Moon affects everyone, and decisions about risk, cost, and priorities shouldn't rest mainly with one businessman's company.",
+                      "Government agencies answer to public oversight and safety review in ways a private company, accountable mainly to shareholders, does not have to.",
+                      "Relying on one company for a critical national program creates a single point of failure — if SpaceX stumbles badly, the whole Artemis timeline stumbles with it."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is SpaceX's 'blow it up and learn' testing approach the right way to develop risky new technology, or is it too reckless?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "The fast-failure approach is right"
+                  },
+                  "points": {
+                    "en": [
+                      "Treating early explosions as data rather than disasters let SpaceX go from first flight to a full double catch in a handful of years, far faster than traditional rocket programs.",
+                      "No one was ever on board these uncrewed test flights, so the real-world risk of each failure was financial and reputational, not human.",
+                      "Waiting for a design to be perfect on paper before testing it has historically produced programs that are slower and, in the end, no safer."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "The approach is too reckless"
+                  },
+                  "points": {
+                    "en": [
+                      "Repeated explosions near the Texas coast have scattered debris and drawn documented concern from environmental groups about effects on wildlife and nearby communities.",
+                      "A culture built around tolerating frequent failure can become harder to switch off once crewed flights begin, where the stakes of a failure are no longer just financial.",
+                      "Careful, incremental testing — slower by design — has historically been the approach that keeps catastrophic failures rarest once humans are actually on board."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
