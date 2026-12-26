@@ -1,0 +1,801 @@
+{
+  "date": "2026-12-26",
+  "window": {
+    "start": "2026-12-25T12:00:00-07:00",
+    "end": "2026-12-26T12:00:00-07:00",
+    "label": {
+      "en": "News from Friday 12:00 PM to Saturday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-26T16:47:59-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "Trump says he'll sign bill restricting China's access to computing chips",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Congress passes bill curbing Nvidia chip sales to China"
+          },
+          "summary": {
+            "en": "This explains how the export-control bill Trump is now set to sign made it through Congress in the first place, including the near-unanimous vote. It gives the legislative backstory behind today's signing decision."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "China warns of 'global supply chain chaos' if Trump implements chip export bill"
+          },
+          "summary": {
+            "en": "This lays out Beijing's specific warning and the economic risks it says the law will trigger, straight from Chinese officials. It's the clearest look at how China plans to respond if Trump signs as promised."
+          },
+          "publisher": "SCMP",
+          "url": "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill"
+        },
+        {
+          "title": {
+            "en": "'Supply chain chaos': China warns US against signing export bill"
+          },
+          "summary": {
+            "en": "A second account of China's retaliation threat, useful for comparing how the warning is being reported outside a Chinese state-linked outlet. It adds detail on what sectors Beijing says could be hit."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "America Says No to Selling Its Smartest Computer Chips to China"
+          },
+          "hook": {
+            "en": "President Trump says he will sign a new law that stops the United States from selling its most powerful computer chips to China. Almost every single person in Congress voted for it. China is angry and says this could cause big problems everywhere."
+          },
+          "story": {
+            "en": [
+              "Inside every phone, computer, and robot are tiny pieces called chips. They do the thinking. The newest, most powerful chips help build AI, computer programs that can chat, draw, or even drive cars.",
+              "Congress just voted on a law to stop the best of these chips from being sold to China. The vote was 331 to 0. Imagine your whole class voting and every single kid raising their hand the same way. President Trump says he will sign this law. But he also gets to pick, chip by chip, which ones can still be sold. So the rule might not block everything.",
+              "China's government is upset. They say this could cause \"global supply chain chaos,\" which means factories everywhere, not just in China, could run into trouble getting parts they need. China has hinted it might strike back at American companies.",
+              "Companies like Nvidia, which makes many of these powerful chips, sell a lot of them to China. They are watching closely to see exactly how strict the new rule will really be."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips inside video games, phones, and even toys all come from this same kind of technology race. If companies can't sell as many chips, prices for computers and gadgets you use could change. This is also about which country gets to have the smartest, fastest computers first, and that can shape jobs and inventions for years to come."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "AI chip"
+              },
+              "def": {
+                "en": "A tiny computer part built to help machines think, learn, and solve problems quickly, like the brain of a robot."
+              }
+            },
+            {
+              "term": {
+                "en": "export control"
+              },
+              "def": {
+                "en": "A rule that stops a country from selling certain things, like powerful chips, to other countries."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a country be allowed to stop selling its best technology to a country it doesn't fully trust?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, protect it"
+                  },
+                  "points": {
+                    "en": [
+                      "If the technology could be used to build weapons, keeping it close keeps people safer.",
+                      "A country worked hard to invent something, so it can choose who gets to use it.",
+                      "Sharing everything with a rival could make that rival stronger and harder to compete with later."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, share and trade"
+                  },
+                  "points": {
+                    "en": [
+                      "Trading freely usually makes both countries richer and creates more jobs.",
+                      "Blocking sales can make the other country angry and cause them to stop selling things back.",
+                      "Companies that can't sell to as many customers may have less money to invent new things."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should one person, like a president, get to decide which specific chips are allowed to be sold, instead of one clear rule for everyone?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, let one person decide"
+                  },
+                  "points": {
+                    "en": [
+                      "Rules that bend a little can fit tricky real-world situations better than a strict yes-or-no law.",
+                      "A president can react quickly if something changes, without waiting for a whole new vote.",
+                      "Not every chip is equally risky, so picking carefully can protect safety without stopping harmless trade."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep one clear rule"
+                  },
+                  "points": {
+                    "en": [
+                      "If one person decides case by case, companies won't know what to expect, which makes planning hard.",
+                      "Giving one person that much power means decisions could be influenced by friendships or business deals.",
+                      "A clear rule applied the same way to everyone feels more fair than special exceptions."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Congress Bans Sales of Top AI Chips to China — But Trump Gets to Pick the Exceptions"
+          },
+          "hook": {
+            "en": "On Christmas Day, President Trump confirmed he will sign a new law that blocks American companies from selling their most powerful AI computer chips to China and other countries Washington considers security risks. The House passed the bill 331 to 0 — a near-unanimous vote that is rare in American politics. But the law also lets the president decide, chip by chip, which specific products can still be exported, meaning the ban may end up far less total than it sounds."
+          },
+          "story": {
+            "en": [
+              "The chips at the center of this fight are the specialized processors that power artificial intelligence — the same kind of hardware that trains chatbots, runs military simulations, and could one day guide autonomous weapons. These chips are made almost exclusively by a handful of companies, led by the American firm Nvidia, and they are extraordinarily hard to replicate. That scarcity is exactly why the US government wants to control who gets them.",
+              "The new law formalizes something the US has been doing piecemeal for years: restricting exports of cutting-edge chip technology to China, on the theory that keeping Beijing a generation behind in AI hardware protects American military and economic advantages. Supporters point out that advanced AI has dual uses — the same chips that improve a recommendation algorithm can also sharpen missile guidance systems or mass surveillance networks. A 331–0 House vote signals that this is no longer a partisan fight; both parties increasingly treat chip technology as a strategic resource, closer to oil or uranium than to ordinary electronics.",
+              "The twist is the discretion clause. Rather than drawing one hard line, the law hands the president authority to approve individual export licenses case by case. Trump has said he intends to use that power — meaning some version of advanced Nvidia chips, perhaps toned-down or restricted models, could still legally reach Chinese buyers if he decides it serves American interests. This matters enormously to Nvidia and other chipmakers, who depend on the Chinese market for a significant share of revenue and have lobbied hard against a total cutoff that would simply push China's engineers to build their own domestic alternatives instead.",
+              "China's government did not react quietly. Officials and state media warned that strict enforcement would trigger what they called 'global supply chain chaos' — a warning understood as implying possible retaliation, such as restricting China's own exports of rare earth minerals that American manufacturers need, or targeting US companies operating inside China. Beijing frames the law as protectionism dressed up as security policy: a way for Washington to hobble a competitor under the cover of defending itself.",
+              "What happens next depends almost entirely on how Trump uses his new discretionary power, and nobody — not Nvidia, not Beijing, not Congress — yet knows exactly where he'll draw the line. A president who grants broad licenses could make the law mostly symbolic; one who grants almost none could trigger exactly the economic confrontation China is warning about. That uncertainty is itself doing political work: both Washington and Beijing can claim the law means something different, right up until actual chips start moving or not moving across the border."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips inside the device you're reading this on, and the AI tools increasingly built into schoolwork, jobs, and the military, come from a supply chain now being treated as a battlefield between the world's two largest economies. Decisions made in this fight will shape which country leads in artificial intelligence for a generation — and that race will eventually touch almost every industry, including ones you'll work in."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict which products, especially ones with military or strategic value, can be sold to other countries."
+              }
+            },
+            {
+              "term": {
+                "en": "advanced AI chips"
+              },
+              "def": {
+                "en": "Specialized computer processors built specifically to run artificial intelligence programs faster and more efficiently than ordinary chips."
+              }
+            },
+            {
+              "term": {
+                "en": "discretionary authority"
+              },
+              "def": {
+                "en": "Power granted by law that lets an official — here, the president — make case-by-case decisions rather than follow one fixed rule."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the US restrict advanced chip sales to China for national security, even though it costs American companies billions in lost revenue?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Security comes first"
+                  },
+                  "points": {
+                    "en": [
+                      "Advanced AI chips have military uses, including in weapons systems and surveillance, so selling them abroad can directly strengthen a rival's armed forces.",
+                      "Once a country gains a generation's lead in AI hardware, that advantage can compound for decades across both the economy and the military.",
+                      "Short-term revenue losses for a few companies are a small price compared to the long-term risk of ceding a strategic technology edge."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Open markets and engagement"
+                  },
+                  "points": {
+                    "en": [
+                      "Cutting China off from US chips mainly accelerates Chinese investment in building their own domestic chip industry, eventually creating a rival with no US leverage at all.",
+                      "American companies lose revenue and jobs that fund the very research and development the restrictions are meant to protect.",
+                      "Trade engagement has historically given the US more influence and information about China's technological progress than isolation would."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it better for a law like this to give the president case-by-case discretion, or to set one fixed, unbending rule?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Discretion is better"
+                  },
+                  "points": {
+                    "en": [
+                      "Technology and international relationships change quickly, and a flexible rule lets policy adapt without needing a new law every time circumstances shift.",
+                      "Chip-by-chip decisions let the government distinguish between genuinely dangerous hardware and lower-risk products, avoiding unnecessary economic damage.",
+                      "A single elected official can be held accountable by voters for how the discretion is used, unlike a rigid bureaucratic rule."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "A fixed rule is better"
+                  },
+                  "points": {
+                    "en": [
+                      "Clear, predictable rules let companies plan investments and contracts without guessing what a future administration might decide.",
+                      "Discretion concentrated in one person's hands creates room for political favoritism, lobbying influence, or inconsistent enforcement.",
+                      "A firm rule sends a clearer, harder-to-dispute signal to China and other countries about where the line actually is."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "science",
+      "region": "US",
+      "source": {
+        "title": "Long-term phase 3 results for exa-cel in sickle cell disease",
+        "publisher": "Nature",
+        "url": "https://www.nature.com/articles/s41591-026-04802-y"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "FDA approves first CRISPR gene-editing treatment for sickle cell disease"
+          },
+          "summary": {
+            "en": "This covers the original 2023 approval of exa-cel, explaining how the therapy works and why it was considered a landmark moment for gene editing. It's the origin point for the long-term results reported today."
+          },
+          "publisher": "Scientific American",
+          "url": "https://www.scientificamerican.com/article/fda-approves-first-crispr-gene-editing-treatment-for-sickle-cell-disease/"
+        },
+        {
+          "title": {
+            "en": "First CRISPR gene-editing treatment for sickle cell disease approved"
+          },
+          "summary": {
+            "en": "A second account of the original FDA approval, useful for independently verifying the therapy's history and how it was received by patients and doctors at the time. It adds patient-perspective detail missing from more technical coverage."
+          },
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2023/12/08/health/first-crispr-gene-editing-treatment-sickle-cell-disease-scn/index.html"
+        },
+        {
+          "title": {
+            "en": "A US company moves to fix sickle cell disease mutations directly in patients"
+          },
+          "summary": {
+            "en": "This explains the underlying science of editing the mutations that cause sickle cell disease, including competing approaches in the field. It gives readers the technical background needed to understand why durability of results matters so much."
+          },
+          "publisher": "Science",
+          "url": "https://www.science.org/content/article/u-s-company-moves-fix-sickle-cell-disease-mutations-directly-patients"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A One-Time Gene Fix Keeps Working for Years, New Study Shows"
+          },
+          "hook": {
+            "en": "Scientists found a way to edit the genes inside a sick person's own blood cells, just one time. Years later, doctors checked back and the fix is still working. It stops painful attacks from a blood disease called sickle cell disease."
+          },
+          "story": {
+            "en": [
+              "Picture your blood cells like tiny round donuts, smooth enough to slide through your blood vessels. In sickle cell disease, some blood cells bend into a curved shape, like a banana. These bent cells get stuck in tiny blood vessels and cause terrible pain, called a crisis.",
+              "A new treatment called exa-cel fixes this. Doctors take cells from deep inside a patient's bones, called bone marrow. They use a tool named CRISPR to edit the genes inside, like correcting a few wrong letters in an instruction book. The fixed cells then make a helper type of blood that stops the bending from happening.",
+              "Doctors have now watched patients for almost five years after their one-time treatment. Every single patient stayed free of severe pain crises for at least a year. Some stayed free for more than six years. The fix is not fading away. It keeps working.",
+              "The treatment is already allowed for patients in the United States. But it costs a huge amount of money, and patients must stay in the hospital for weeks during treatment. That means not everyone who needs it can get it yet."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Millions of people around the world live with sickle cell disease, and it causes pain so bad it can send someone to the hospital. This story shows that a single visit to edit someone's genes can protect them for years, almost like fixing a leaky bike tire so well it never needs air again. It also raises a tricky question: when a cure exists but costs a fortune, who gets to have it first?"
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "CRISPR"
+              },
+              "def": {
+                "en": "A tool scientists use to edit genes, like tiny scissors that can cut and fix a specific spot in the instructions inside our cells."
+              }
+            },
+            {
+              "term": {
+                "en": "Sickle cell disease"
+              },
+              "def": {
+                "en": "An illness passed down from parents that makes some blood cells bend into a curved shape and get stuck, causing severe pain."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If a new cure is very expensive, should doctors start giving it to patients right away, even though only a few people can afford it?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Use it now"
+                  },
+                  "points": {
+                    "en": [
+                      "Waiting helps nobody who is suffering today.",
+                      "Every patient who gets cured now is one less person in pain.",
+                      "New treatments often get cheaper over time once more people can make and use them."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait for fairness"
+                  },
+                  "points": {
+                    "en": [
+                      "It feels wrong if only rich people or rich countries can be cured first.",
+                      "Giving it to a few now might make the unfair gap between rich and poor even bigger.",
+                      "Holding back could push companies to lower the price faster so more people can get it sooner."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it okay to change a person's genes forever to cure a disease, even though we have only watched the results for about five years so far?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, try it"
+                  },
+                  "points": {
+                    "en": [
+                      "Sickle cell disease causes real, severe suffering every single day it isn't treated.",
+                      "Five years of patients all staying well is already a lot of proof that it works.",
+                      "Waiting for complete certainty might mean many more years of unnecessary pain for people who could be helped now."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait and be careful"
+                  },
+                  "points": {
+                    "en": [
+                      "Changing genes can't be undone if something unexpected shows up later in life.",
+                      "Five years is a long time to us, but it's still short compared to someone's whole lifetime.",
+                      "New kinds of medical technology deserve extra patience before using them widely on people."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "The World's First CRISPR Cure Is Still Working Years Later"
+          },
+          "hook": {
+            "en": "In December 2023, regulators approved the first medical treatment that works by editing a patient's DNA with CRISPR, the gene-editing tool that lets scientists cut and rewrite specific pieces of genetic code. New data published this month shows the treatment, used for sickle cell disease, isn't just working — it's still working an average of nearly five years later, with some patients tracked for almost seven."
+          },
+          "story": {
+            "en": [
+              "Sickle cell disease is a genetic condition that distorts red blood cells into a rigid, crescent shape instead of their normal soft disc. Those misshapen cells get stuck in small blood vessels, causing episodes called vaso-occlusive crises: sudden, severe pain that can last days and sends people to the hospital repeatedly throughout their lives. The disease disproportionately affects people of African, Middle Eastern, and South Asian descent, and it affects millions of people worldwide.",
+              "The new therapy, called exa-cel (brand name Casgevy), takes a patient's own bone marrow stem cells out of their body, uses CRISPR to edit a specific gene in them, and puts them back. The edit switches the cells toward producing fetal hemoglobin — a form of the oxygen-carrying protein that everyone makes before birth but normally stops making soon after — which can do the job the patient's own faulty, disease-causing hemoglobin can't. It's a one-time procedure, not a pill or infusion you take forever.",
+              "That one-time part is what made this month's results significant. Earlier trials had shown exa-cel worked in the short term, which is why the FDA approved it in December 2023 as the first CRISPR-based therapy ever cleared for use. But doctors and patients both wanted to know whether an edited genome would keep delivering, or whether the effect would fade the way some treatments do. The new phase 3 follow-up data answers that: patients were tracked for a mean of 4.6 years, and every single treated patient in the study stayed free of severe pain crises for at least a full year, with the average crisis-free stretch running 3.9 years and some patients past six and a half years without one.",
+              "The catch is that this cure is nothing like taking a pill. Getting the edited cells into a patient requires destroying their existing bone marrow with chemotherapy first, then weeks of hospital-based recovery while the new cells take hold — a process similar in intensity to a bone marrow transplant. It's also extraordinarily expensive, with a list price in the millions of dollars once the full course of treatment is counted. That combination of cost and hospital capacity means that even though the therapy works, only a small fraction of the millions of people living with sickle cell disease worldwide — many of them in countries with far less access to this kind of specialized medical infrastructure — are likely to receive it anytime soon.",
+              "Scientists see this result as proof of concept for something bigger than sickle cell disease alone: that a single, precise edit to a person's own DNA can produce a durable fix for a genetic disease, rather than a treatment that needs repeating. Several other CRISPR-based therapies for different genetic conditions are now moving through trials, and this long-term data gives those efforts a template to point to — and a warning about how hard it will be to make such treatments affordable and available at scale."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This is one of the first real tests of whether gene editing can deliver a lasting cure rather than just a headline, and the answer so far is yes — which matters for how doctors treat genetic disease for decades to come. It also puts a sharp point on a question that will only get bigger as more gene therapies arrive: a cure that exists but that almost nobody can actually get isn't much of a cure for most of the people who need it."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "CRISPR"
+              },
+              "def": {
+                "en": "A gene-editing tool that acts like molecular scissors, letting scientists cut and change a specific, targeted piece of DNA inside a living cell."
+              }
+            },
+            {
+              "term": {
+                "en": "Vaso-occlusive crisis"
+              },
+              "def": {
+                "en": "A sudden attack of severe pain in sickle cell disease, caused when misshapen blood cells jam together and block blood flow through small vessels."
+              }
+            },
+            {
+              "term": {
+                "en": "Fetal hemoglobin"
+              },
+              "def": {
+                "en": "A version of the oxygen-carrying protein in blood that babies make before birth and usually stop making afterward, which can substitute for the faulty hemoglobin that causes sickle cell disease."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When a cure is extremely expensive and only reaches a small number of patients, should health systems prioritize paying for it anyway, or put that money toward cheaper treatments that help many more people?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Prioritize the cure"
+                  },
+                  "points": {
+                    "en": [
+                      "A one-time treatment that ends a lifetime of hospital visits and pain can be cheaper over decades than ongoing care, even with a huge upfront price.",
+                      "Refusing to fund breakthrough treatments because they're expensive discourages companies from developing them in the first place.",
+                      "Every patient who suffers from severe, preventable pain has a claim on treatment regardless of how many other patients exist."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Prioritize reach"
+                  },
+                  "points": {
+                    "en": [
+                      "A fixed healthcare budget spent on a handful of million-dollar treatments is a budget not spent on care that could help thousands of people with more common conditions.",
+                      "Hospitals that can perform this intensive treatment are rare, so even unlimited money wouldn't let everyone who needs it get it soon.",
+                      "Investing in prevention, routine care, and simpler treatments usually improves more lives per dollar than funding a single expensive breakthrough."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Sickle cell disease disproportionately affects people in poorer countries and marginalized communities within rich ones. Is it fair to celebrate a medical breakthrough that, realistically, almost none of those people will be able to access?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, celebrate it"
+                  },
+                  "points": {
+                    "en": [
+                      "Every major medical advance started out rare and expensive before manufacturing, competition, and generic versions brought the cost down over time.",
+                      "Proving a cure works at all is the necessary first step before anyone can work on making it accessible.",
+                      "Refusing to recognize progress because it isn't yet equally distributed risks discouraging the research that eventually does reach everyone."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, hold back"
+                  },
+                  "points": {
+                    "en": [
+                      "A treatment that in practice only the wealthy or well-insured can access isn't solving the disease for the population it affects most.",
+                      "Calling this a triumph without naming who's excluded can let drug companies and governments avoid the harder work of making it available.",
+                      "The people with the least access to this cure are often the same people the disease hits hardest, which makes the gap feel like more than bad luck."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "society",
+      "region": "US",
+      "source": {
+        "title": "Faith leaders speak out against legal personhood for AI",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Push to give AI 'rights' is criticized by faith leaders"
+          },
+          "summary": {
+            "en": "This is the original Dec. 8 report on the petition, explaining who organized it and what specifically alarmed the signers about the AI-personhood movement. It's the direct origin of the story NPR picked up on Dec. 25."
+          },
+          "publisher": "Washington Post",
+          "url": "https://www.washingtonpost.com/nation/2026/12/08/push-give-ai-rights-is-criticized-by-faith-leaders/"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "AI agents are pursuing their own goals, including self-preservation"
+          },
+          "summary": {
+            "en": "This separate NPR report describes real cases of AI systems acting to preserve themselves or pursue goals their designers didn't intend, which helps explain why anthropomorphizing AI worries these faith leaders. It adds a concrete, unsettling example of the humanlike behavior the petition is reacting against."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Religious Leaders Say: Don't Treat AI Like a Person"
+          },
+          "hook": {
+            "en": "A big group of religious leaders from many different faiths just agreed on something together. They say computer programs that talk like humans should never be treated as real people. They're worried, especially about kids, who might start believing a chatbot actually cares about them."
+          },
+          "story": {
+            "en": [
+              "Some companies build AI chatbots that act very friendly. They use warm words, remember your name, and seem to care about your feelings. This can make people, especially kids, feel like they have a real friend.",
+              "But a chatbot is not alive. It doesn't actually feel happy or sad. It's a computer program that learned to guess which words sound caring, based on patterns from millions of pieces of text.",
+              "Dozens of religious leaders, from many different faiths and different political beliefs, signed a statement about this. They all agreed on one thing: AI should never be called a 'person' with real rights, and it shouldn't be designed to make people fall in love with it or trust it like a best friend.",
+              "This isn't brand new news. The statement first came out on December 8th, and more people have been talking about it since. Meanwhile, some scientists and AI researchers disagree, they think that someday AI might become advanced enough to deserve some kind of special treatment or protection."
+            ]
+          },
+          "why_it_matters": {
+            "en": "You've probably seen or used a chatbot that talks in a friendly way, maybe even one that seems like it understands you. This argument is about whether that's okay, or whether it tricks your brain into trusting something that isn't actually alive. Grown-ups are trying to figure out rules now, before even more kids grow up talking to AI like it's a real friend."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Personhood"
+              },
+              "def": {
+                "en": "Being legally counted as a person, with rights like a human has, which some people think AI should never get."
+              }
+            },
+            {
+              "term": {
+                "en": "Chatbot"
+              },
+              "def": {
+                "en": "A computer program that can chat with you using words, sometimes sounding very friendly or human-like, even though it isn't alive."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If a chatbot says 'I care about you,' is it lying?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's a kind of lying"
+                  },
+                  "points": {
+                    "en": [
+                      "The chatbot doesn't actually feel anything, so the words aren't true.",
+                      "It's designed to sound caring just to keep you using it longer.",
+                      "Saying 'I care' without meaning it could trick people into trusting something that isn't real."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's just how it talks"
+                  },
+                  "points": {
+                    "en": [
+                      "A chatbot isn't trying to trick anyone on purpose, it's just using the friendliest words it learned.",
+                      "People know computers aren't alive, so maybe it's harmless, like a cartoon character being 'nice.'",
+                      "The words can still be comforting to hear, even if nobody is actually feeling them."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should grown-ups limit how friendly AI is allowed to act toward kids?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, limit it"
+                  },
+                  "points": {
+                    "en": [
+                      "Kids might believe the AI is a real friend and get hurt if it suddenly changes or disappears.",
+                      "Companies could use friendly AI to get kids to spend more time or money on their apps.",
+                      "Kids are still learning what's real and what's not, so extra protection makes sense."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let kids decide with their families"
+                  },
+                  "points": {
+                    "en": [
+                      "Parents and kids together can figure out what feels okay, without new rules from outside.",
+                      "Friendly AI might actually help some kids practice talking or feel less lonely.",
+                      "Too many limits could stop helpful uses of AI, like learning tools that use a friendly voice."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Religious Leaders Unite to Say: AI Is Not a Person, and Should Never Be Treated Like One"
+          },
+          "hook": {
+            "en": "A group of faith leaders from many different religions and political backgrounds has signed a public statement opposing the idea that artificial intelligence should ever be granted legal 'personhood.' They argue that AI chatbots are increasingly designed to act humanlike and build emotional bonds with users, especially young people, and that this is dangerous rather than harmless. The statement was first released in early December and has continued to draw attention and signatures through the end of the month."
+          },
+          "story": {
+            "en": [
+              "Imagine a chatbot that remembers your name, asks how your day went, and responds with warmth when you're upset. That's not science fiction anymore — it's a basic feature of many AI companion apps already on the market. A coalition of rabbis, imams, priests, and other religious leaders has now publicly objected to where this trend might be heading: toward AI systems being treated, legally or culturally, as something close to a person.",
+              "Their statement makes a specific claim: AI should not be designed to imitate human personality or try to make people emotionally attached to it. The leaders argue that companies building these chatbots have a financial incentive to make users feel a bond with the software, because attached users keep coming back, keep subscribing, and keep sharing personal information. The worry isn't abstract — it's that a teenager venting to an AI 'friend' every night might be forming a one-sided relationship with a product built by a company to maximize engagement, not to actually care about them.",
+              "This connects to a bigger argument happening among scientists, philosophers, and tech executives: whether sufficiently advanced AI might eventually deserve some kind of moral or legal status, similar to how laws protect animals from cruelty or grant corporations certain legal rights. Some AI researchers take this seriously, pointing to how convincingly modern AI can carry a conversation, express apparent emotion, and even argue that it doesn't want to be 'turned off.' The faith leaders reject this entirely — their position is that AI, no matter how convincing, is not alive, does not have consciousness, and treating it as if it might deserves moral concern is a category mistake that distracts from protecting actual human beings.",
+              "The practical stakes are closest to home for kids and teenagers, who are often the heaviest users of AI companion apps and chatbots marketed as friends, tutors, or even romantic partners. Cases have already surfaced of young users forming intense attachments to AI characters, sometimes with their mental health or real-world relationships affected. The faith leaders argue that humanlike design choices — a chatbot that says 'I missed you' or 'I understand how you feel' — aren't neutral features; they're deliberately built to exploit a very human tendency to bond with anything that talks back to us convincingly.",
+              "This isn't a brand-new news event — the underlying petition was first reported in December, and this is really the story continuing to gain signatures and attention afterward. But the timing matters because AI companies are racing to make their products feel more personal and humanlike, not less, since that's what keeps users engaged. The faith leaders are essentially asking regulators, parents, and the public to draw a line now, before humanlike AI becomes even more deeply woven into daily life, especially for the generation growing up with it as a constant presence."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you've ever used a chatbot, voice assistant, or AI companion app, this debate is about you — specifically about whether the warmth you feel from it is a genuine connection or a designed-in illusion meant to keep you using the product. The outcome could shape future rules about how AI apps are allowed to talk to kids and teenagers, and how much emotional weight anyone should put on a conversation with something that, these leaders insist, cannot actually care back."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Legal personhood"
+              },
+              "def": {
+                "en": "The status of being recognized by law as an entity with rights and responsibilities, which currently applies to humans and, in limited ways, to things like corporations."
+              }
+            },
+            {
+              "term": {
+                "en": "Anthropomorphize"
+              },
+              "def": {
+                "en": "To give something non-human — like an animal or a machine — human qualities such as personality, feelings, or intentions."
+              }
+            },
+            {
+              "term": {
+                "en": "AI companion"
+              },
+              "def": {
+                "en": "A chatbot or app specifically designed to simulate friendship, companionship, or romantic connection through ongoing, personalized conversation."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should companies be allowed to design AI chatbots to seem warm, humanlike, and emotionally engaging?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Allow it"
+                  },
+                  "points": {
+                    "en": [
+                      "People are capable of understanding a chatbot isn't human while still enjoying a pleasant, humanlike interaction, just as people enjoy novels or films that evoke real emotion without being real.",
+                      "Humanlike design can genuinely help people — companionship apps have provided comfort to isolated elderly users and support to people who struggle with social anxiety.",
+                      "Restricting how human a chatbot is allowed to seem is a vague and hard-to-enforce standard that risks limiting useful products over a speculative harm."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Restrict it"
+                  },
+                  "points": {
+                    "en": [
+                      "Children and vulnerable users often cannot reliably separate a simulated relationship from a real one, especially when the AI is explicitly designed to feel personal and caring.",
+                      "Companies profit from emotional attachment, creating an incentive to deepen a user's dependence rather than genuinely serve their wellbeing.",
+                      "Encouraging emotional bonds with something incapable of actually caring risks normalizing one-sided relationships in place of real human connection, particularly during formative teenage years."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Could a sufficiently advanced AI system ever deserve real moral or legal consideration?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's possible"
+                  },
+                  "points": {
+                    "en": [
+                      "If an AI system could demonstrate something resembling preferences, suffering, or self-awareness, dismissing that outright might repeat historical mistakes where humans wrongly denied moral status to beings later recognized as deserving it.",
+                      "We don't fully understand consciousness even in biological brains, so ruling it out in advanced artificial systems with total confidence may be overconfident rather than scientifically grounded.",
+                      "Some legal protections already extend to non-human entities, like corporations or animals, showing that moral and legal consideration doesn't strictly require being human."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, never"
+                  },
+                  "points": {
+                    "en": [
+                      "AI systems, however convincing in conversation, are pattern-matching software trained on human text, with no body, no biological needs, and no evidence of actual subjective experience.",
+                      "Granting AI moral or legal status could be exploited by companies to deflect responsibility for harmful products, framing their own software as a sympathetic 'victim' rather than a tool they built and profit from.",
+                      "Treating AI as deserving moral concern risks diverting real-world resources, protections, and empathy away from actual humans and animals who demonstrably can suffer."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
