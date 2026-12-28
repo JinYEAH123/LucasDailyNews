@@ -1,0 +1,790 @@
+{
+  "date": "2026-12-28",
+  "window": {
+    "start": "2026-12-27T12:00:00-07:00",
+    "end": "2026-12-28T12:00:00-07:00",
+    "label": {
+      "en": "News from Sunday 12:00 PM to Monday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-28T12:08:51-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "GLOBAL",
+      "source": {
+        "title": "Trump says U.S. launched 'precision strike' against Cuba",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "U.S. military launches strikes against Cuba"
+          },
+          "summary": {
+            "en": "CBS News lays out what SOUTHCOM says it hit and why, including the shipyard and drone-program targets in Havana. Useful for the operational details behind Trump's short statement."
+          },
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
+        },
+        {
+          "title": {
+            "en": "Trump defends U.S. strikes on Cuba as UN condemns attack"
+          },
+          "summary": {
+            "en": "A live-updated account from CBC tracking Trump's public defense of the strike alongside the UN's statement that it broke international law. Good for following how the international reaction unfolded hour by hour."
+          },
+          "publisher": "CBC",
+          "url": "https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Republicans divided over Trump's Cuba strikes and war powers"
+          },
+          "summary": {
+            "en": "Axios details the split inside Trump's own party over whether he had authority to strike without Congress, a dispute likely to shape what happens next. It names specific lawmakers pushing back."
+          },
+          "publisher": "Axios",
+          "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
+        },
+        {
+          "title": {
+            "en": "World reacts to US military attack on Cuba"
+          },
+          "summary": {
+            "en": "Al Jazeera, which is funded by the Qatari government, rounds up condemnation from governments around the world; useful for the breadth of international reaction but best read alongside non-state-funded sources."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "U.S. Planes Bombed a Base in Cuba — and Even Trump's Own Side Wants Answers"
+          },
+          "hook": {
+            "en": "Early Monday morning, the United States military fired weapons at two spots in Cuba, an island country close to the United States. President Trump ordered the strike himself and said the mission was finished. But the United Nations says it broke international law, and even some of Trump's own political allies are asking why he didn't check with Congress first."
+          },
+          "story": {
+            "en": [
+              "Cuba is an island country just across the water from Florida — close enough that a very strong swimmer could cross the gap in a few days. Before sunrise on Monday, American warplanes hit a Cuban military base and a shipyard near the capital city, Havana.",
+              "President Trump said the U.S. military was targeting Cuba's drones and missiles — flying robots and rockets that can carry weapons. Afterward he said simply, 'our military objective has been accomplished,' meaning he believes the mission worked the way he wanted.",
+              "Not everyone agrees it should have happened at all. The United Nations, a group where almost every country in the world meets to talk through disagreements, said the strike broke international law. Britain and Canada, two close U.S. allies, asked both sides to calm things down instead of fighting more.",
+              "Back in Washington, something unusual happened: Democrats and Republicans, who almost never agree, both asked the same question. Did the President have the right to order this strike on his own, without permission from Congress? Nobody yet knows exactly how many people were hurt or how much was damaged in Havana — those details are still coming in."
+            ]
+          },
+          "why_it_matters": {
+            "en": "In the United States, there are rules about who gets to decide to attack another country — it isn't supposed to be just one person's choice. This argument will decide whether those rules were followed this time, and that will shape what future presidents are allowed to do on their own."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "precision strike"
+              },
+              "def": {
+                "en": "A precision strike is an attack aimed very carefully at one specific target, like a single building, instead of a wide area."
+              }
+            },
+            {
+              "term": {
+                "en": "war powers"
+              },
+              "def": {
+                "en": "War powers are the rules that decide when a U.S. president needs Congress's permission before using the military to attack another country."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should President Trump have asked Congress before ordering the strike?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "He should have asked"
+                  },
+                  "points": {
+                    "en": [
+                      "The rules say Congress, not just the president alone, gets to decide on starting a fight with another country.",
+                      "A decision this big affects huge numbers of people, so more than one person should have to agree to it first.",
+                      "If one president can strike alone without asking, the next one could do something even bigger with no one checking first."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "He was right to act alone"
+                  },
+                  "points": {
+                    "en": [
+                      "Sometimes a threat needs to be stopped fast, and waiting for a vote could mean missing the chance to act at all.",
+                      "The president commands the military, and commanders sometimes have to make quick decisions in a crisis.",
+                      "Congress can still investigate and ask hard questions afterward, so this isn't the only check that exists."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should other countries speak out against the U.S., even if they can't make it stop?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, they should speak out"
+                  },
+                  "points": {
+                    "en": [
+                      "Saying clearly 'this was wrong' can make countries think twice before doing something similar later.",
+                      "If nobody objects, it can start to look like what happened was fine, even when it wasn't.",
+                      "Allies speaking up together carries more weight than each one staying quiet and hoping it works out."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it won't change anything"
+                  },
+                  "points": {
+                    "en": [
+                      "If words can't actually stop the U.S. military, speaking out might just be noise with no real effect.",
+                      "Every country has its own problems, and getting pulled into someone else's conflict costs time and attention.",
+                      "Loud public criticism could anger the U.S. further instead of helping things calm down."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "U.S. Strike on Cuba Reopens an Old Fight Over Who Gets to Start a War"
+          },
+          "hook": {
+            "en": "Before dawn on Monday, December 28, President Trump ordered the U.S. military to bomb a military base and a naval shipyard in Havana, Cuba, saying it was aimed at Cuba's drone and missile program. He announced afterward that the mission was accomplished. The United Nations says the strike broke international law, and allies including the UK and Canada are calling for both sides to back down rather than escalate further."
+          },
+          "story": {
+            "en": [
+              "In the early hours of Monday morning, American aircraft under U.S. Southern Command — the branch of the military responsible for operations in Latin America and the Caribbean — struck two sites in and around Havana: a military facility and a naval shipyard, where ships are built and repaired. The Trump administration described it as a 'precision strike,' meaning it was aimed at specific targets rather than a broad bombing campaign, and said the goal was to damage Cuba's ability to build and launch drones and missiles. President Trump said afterward, 'our military objective has been accomplished,' but gave few details about what that objective actually was or how it was measured.",
+              "What exactly happened on the ground is still unclear and contested. Reports on how many people were killed or injured, and how much damage was done beyond the two named sites, differ depending on the source, and Cuba's own government response — what it's saying happened, and what it plans to do about it — is still developing. That kind of fog is normal in the first days after a strike like this, but it also means a lot of the strongest claims circulating right now, from either side, should be treated as provisional rather than settled fact.",
+              "The reaction abroad was swift and largely critical. The United Nations said the strike violated international law — the set of rules, agreed to by most countries, that are supposed to govern when and how states can use force against each other. Britain and Canada, both close U.S. allies, called for de-escalation, meaning they want both countries to pull back from actions that could make the conflict worse rather than trade further strikes or threats. Notably, none of America's major allies have come out in support of the strike itself, even if some have been careful not to condemn it outright either.",
+              "Inside the United States, the political reaction cuts across party lines in an unusual way. Lawmakers from both parties — Democrats and Republicans — are demanding to know why Trump ordered a strike on another country without first getting a vote or formal approval from Congress. This taps into a decades-old argument about war powers: the Constitution gives Congress the power to declare war, but presidents have repeatedly ordered military strikes on their own authority, especially when they're described as limited or defensive rather than a full war. A law called the War Powers Resolution was passed in 1973 specifically to limit this, but presidents of both parties have routinely argued it doesn't fully apply to quick strikes like this one, and Congress has rarely forced the issue to a real confrontation.",
+              "So this story is really two stories tangled together: whether the strike itself was the right call against a program the administration says threatened U.S. security, and whether any president should be able to make that call alone, without lawmakers voting on it first. Both arguments were already running in Washington before this strike happened — this is simply the moment that brought them back to the surface with real consequences attached."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When a country strikes another nation's military sites, it's not an abstract headline — it can mean civilian lives lost, new fear in a region close to home (Cuba is about 90 miles from Florida), and a precedent for how much power one person gets to use without anyone else signing off. If you ever vote, serve in the military, or just want to understand why your country does what it does abroad, this is exactly the kind of decision — made fast, with limited public explanation — that question is built around."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "SOUTHCOM (U.S. Southern Command)"
+              },
+              "def": {
+                "en": "The branch of the U.S. military responsible for operations across Latin America and the Caribbean, including this strike on Cuba."
+              }
+            },
+            {
+              "term": {
+                "en": "War Powers Resolution"
+              },
+              "def": {
+                "en": "A 1973 U.S. law meant to limit a president's ability to send the military into combat without approval from Congress, though presidents have often argued it doesn't apply to quick strikes."
+              }
+            },
+            {
+              "term": {
+                "en": "De-escalation"
+              },
+              "def": {
+                "en": "Taking steps to calm a conflict down rather than letting it grow, such as pausing strikes, opening talks, or withdrawing threats."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a U.S. president be allowed to order a strike like this without Congress voting on it first?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, speed and secrecy matter"
+                  },
+                  "points": {
+                    "en": [
+                      "Military threats can develop or move quickly, and waiting for a congressional vote could let a real danger grow or let targets disappear.",
+                      "The president is commander-in-chief specifically so that military decisions have one clear, accountable decision-maker rather than being negotiated in public first.",
+                      "Sharing detailed military plans with hundreds of lawmakers before acting risks leaks that could cost American or allied lives."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, Congress should authorize it first"
+                  },
+                  "points": {
+                    "en": [
+                      "The Constitution deliberately gives the power to declare war to Congress, not the president, precisely so one person can't drag the country into conflict alone.",
+                      "Strikes framed as 'limited' or 'precision' have a long history of growing into longer conflicts, which is exactly the kind of decision that deserves debate first.",
+                      "Without a vote, there's no clear public record of why this was necessary, making it harder for citizens to judge whether it was the right call."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Was striking Cuba's drone and missile sites the right call, given what's known so far?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it addressed a real security risk"
+                  },
+                  "points": {
+                    "en": [
+                      "A drone and missile program close to U.S. shores is a reasonable thing for American leaders to want neutralized before it becomes a bigger threat.",
+                      "A targeted strike on specific military and shipyard sites is narrower than a broader war, and the administration says it achieved its stated goal.",
+                      "Waiting for a program like this to fully mature before acting could leave far fewer good options later."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it was not justified or proportionate"
+                  },
+                  "points": {
+                    "en": [
+                      "The United Nations has already said the strike violated international law, and no major U.S. ally has stepped forward to publicly back the action.",
+                      "The real scale of casualties, damage, and how serious the actual threat from Cuba's program was remain unclear, making it hard to judge the strike as a reasonable response rather than an overreaction.",
+                      "Striking a much smaller neighboring country risks regional instability and retaliation that could cost far more than it prevents."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+        "publisher": "Yahoo Finance (Reuters)",
+        "url": "https://finance.yahoo.com/markets/article/trump-wont-sign-chip-export-control-bill-saying-it-does-serious-damage-to-us-china-relations-221512574.html"
+      },
+      "background": [],
+      "further": [
+        {
+          "title": {
+            "en": "Stocks fall after U.S. strikes Cuba; semiconductor names extend losses"
+          },
+          "summary": {
+            "en": "CNBC's live markets coverage shows how chip stocks, including Nvidia, moved as investors absorbed both the export-bill reversal and the Cuba strikes on the same trading day. Useful for seeing the bill's market impact in context."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Congress Says Yes to a Chip Law — Even Though the President Says No"
+          },
+          "hook": {
+            "en": "On Sunday, December 27, President Trump said he would not sign a new law about selling powerful computer chips to China. Here's the twist: so many people in Congress voted for the law that it becomes real anyway, whether he signs it or not. The law makes it harder for American companies to sell their best AI chips to China, and the stock price of a big chip company, Nvidia, dropped right after the news."
+          },
+          "story": {
+            "en": [
+              "Imagine a video game console so powerful it can think and learn almost like a brain. That's kind of what an AI chip is — a tiny computer part that helps machines learn and make decisions fast. American companies like Nvidia build some of the best ones in the world.",
+              "Congress, the big group of lawmakers who help make America's laws, voted to limit how many of these advanced chips American companies can sell to China. So many lawmakers agreed that even if the President refuses to sign the bill, it becomes law anyway. That's called a veto-proof vote.",
+              "President Trump said he won't sign it. He thinks the law will hurt the relationship between the United States and China, two of the biggest countries in the world, who buy and sell a lot of things from each other. But since Congress already has enough votes, his choice doesn't actually stop the law.",
+              "Right after this news came out, Nvidia's stock price fell almost 3 percent. That means if you owned a tiny piece of the company, it would have been worth a little less money that day. Investors were nervous about what the new rules might mean for how much Nvidia can sell."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips inside phones, game consoles, and even some toys are built using technology like this. When countries argue about who gets to buy the newest, fastest chips, it can change what gadgets cost and how quickly new tech reaches stores everywhere, including the ones your family might buy someday."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "export control"
+              },
+              "def": {
+                "en": "A rule that limits what a country is allowed to sell to another country."
+              }
+            },
+            {
+              "term": {
+                "en": "veto-proof"
+              },
+              "def": {
+                "en": "When so many lawmakers agree on a law that the President cannot stop it, even by refusing to sign it."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the United States limit selling its best computer chips to China, even if it means American companies make less money?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, limit the chips"
+                  },
+                  "points": {
+                    "en": [
+                      "Powerful AI chips could be used to build weapons or spy tools, so keeping the best ones at home is safer.",
+                      "If another country gets too far ahead in AI, it could become more powerful than the United States in ways that are hard to undo.",
+                      "Some things are worth more than money, and safety might be one of them."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, don't limit them"
+                  },
+                  "points": {
+                    "en": [
+                      "Selling chips brings in money that helps companies invent even better technology.",
+                      "If the United States won't sell chips, China might just learn to build its own, so the rule may not even work.",
+                      "Working together and trading usually helps two countries get along better, not worse."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair that a law can become real even when the President says he doesn't want it?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, that's fair"
+                  },
+                  "points": {
+                    "en": [
+                      "If almost everyone in Congress agrees, that's a lot of people's voices, and they should count for something.",
+                      "No single person, not even a President, should be able to block what almost everyone else wants.",
+                      "It shows that many different people working together can be stronger than one person's opinion."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "The President was chosen by a huge number of people too, so his opinion should matter a lot.",
+                      "If the President sees a problem other people missed, ignoring his view could be risky.",
+                      "It might feel strange to have a law happen that the country's own leader publicly disagreed with."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Trump Refuses to Sign a Chip Law That Becomes Law Anyway"
+          },
+          "hook": {
+            "en": "On Sunday, December 27, President Trump announced he would not sign a new bill tightening restrictions on selling advanced AI computer chips to China, even though it passed Congress with huge bipartisan support. His refusal won't actually stop the bill from becoming law, but it is a sharp public break from what he'd previously said he would do. The news rattled chip company stocks, with Nvidia shares dropping nearly 3%."
+          },
+          "story": {
+            "en": [
+              "Here's the strange part first: a bill that the president refuses to sign can still become a law. That's exactly what happened here. Congress passed a bill tightening export controls on advanced AI chips — strict rules on which computer chips American companies are allowed to sell abroad — with such overwhelming support in both the House and Senate that it cleared a threshold called a veto-proof majority. That means even if the president vetoes it (formally refuses to sign and sends it back), Congress has enough votes to override him and pass it anyway. Trump didn't even bother with a formal veto; he simply announced he wouldn't sign it, which has the same practical effect: the bill becomes law without his signature.",
+              "The chips at the center of this are the specialized processors that power artificial intelligence — the kind of hardware behind chatbots, image generators, and military AI systems. For years, the US government has worried that if China gets its hands on the most advanced versions of these chips, it could leapfrog in AI development with applications ranging from economic competitiveness to weapons systems. The new law tightens the rules on exporting these top-tier chips to China, closing loopholes that companies had been using to still sell there despite earlier restrictions.",
+              "Trump's objection is about the bigger picture of US-China relations. He said the bill 'does serious damage' to that relationship, suggesting that squeezing China's access to American chip technology could provoke retaliation or derail other diplomatic and trade goals he's pursuing with Beijing. That's a notable reversal — Trump had previously indicated he intended to sign the bill, so his sudden public opposition signals either a change of mind or a deliberate show of displeasure, even knowing it won't change the outcome.",
+              "Markets reacted immediately. Nvidia, the company that makes the most sought-after AI chips in the world and sells many of them internationally, saw its stock fall nearly 3% on the news. Other chipmakers dropped too. Investors were also digesting a separate story that day — US military strikes in Cuba — but the chip export law was clearly weighing on sentiment, because tighter restrictions mean smaller markets for the chips these companies sell at enormous scale.",
+              "The disagreement underneath all of this is genuinely contested among serious people. One camp argues that advanced AI chips are now as strategically sensitive as weapons technology, and that China is a determined rival racing to close the gap — so controlling exports is simple self-defense. Another camp argues that these restrictions mostly punish American companies, since China will either develop its own chip industry faster out of necessity or buy similar chips from other countries, meaning the US loses billions in sales while barely slowing China down."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you've used an AI chatbot, watched a video a computer helped generate, or seen headlines about self-driving cars, you've touched the technology this law is trying to control — and the chip industry's health affects jobs, stock markets, and retirement funds well beyond Silicon Valley. It's also a clear example of how a law can pass despite a president's objection, which is a basic but important lesson in how power is actually divided in the US government."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Veto-proof majority"
+              },
+              "def": {
+                "en": "When enough lawmakers in Congress support a bill that they could override a presidential veto, meaning the president's objection can't stop it from becoming law."
+              }
+            },
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that restrict or ban selling certain goods, like advanced technology, to other countries."
+              }
+            },
+            {
+              "term": {
+                "en": "Advanced AI chips"
+              },
+              "def": {
+                "en": "Specialized computer processors built to run artificial intelligence programs much faster than ordinary chips, making them valuable and strategically sensitive."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the US restrict advanced AI chip sales to China even though it costs American companies billions of dollars?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Restrict them"
+                  },
+                  "points": {
+                    "en": [
+                      "AI chips have military and strategic value, so limiting China's access is basic national security, not just trade policy.",
+                      "Once China has the most advanced chips, there's no taking that capability back — the risk only runs one direction.",
+                      "Allowing short-term profit to override long-term security risks is exactly the kind of tradeoff governments exist to prevent."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Don't restrict them"
+                  },
+                  "points": {
+                    "en": [
+                      "China is already investing heavily in building its own chip industry, so restrictions may only speed up that independence rather than stop it.",
+                      "American companies lose enormous revenue that could instead be reinvested in staying ahead through innovation rather than restriction.",
+                      "Damaging the broader US-China relationship over chips could backfire in other areas like trade, diplomacy, or climate cooperation."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Does it matter that Trump refused to sign a law that was going to pass regardless of his signature?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it matters"
+                  },
+                  "points": {
+                    "en": [
+                      "It publicly signals the administration's actual stance, which could shape how strictly the law gets enforced going forward.",
+                      "It shows a real shift from his earlier stated intention to sign, which is newsworthy in itself as a change of position.",
+                      "Presidents' public statements on laws, even symbolic ones, shape future negotiations with other countries like China."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's just theater"
+                  },
+                  "points": {
+                    "en": [
+                      "The law takes effect exactly the same whether he signs it or not, so the practical outcome is unchanged.",
+                      "Refusing to sign a bill you can't stop can be read as a political gesture aimed at an audience rather than a real policy action.",
+                      "Focusing on the signature distracts from the actual substance of the export rules themselves."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "society",
+      "region": "GLOBAL",
+      "source": {
+        "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+        "publisher": "NPR",
+        "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+      },
+      "background": [],
+      "further": [
+        {
+          "title": {
+            "en": "Ebola cases soar to 14,000 in DR Congo"
+          },
+          "summary": {
+            "en": "Al Jazeera's independently reported account of the same milestone adds detail on which provinces are hardest hit. Good for a non-U.S. wire perspective on the outbreak's spread."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo"
+        },
+        {
+          "title": {
+            "en": "Ebola cases surpass 14,000 in the DRC as death toll tops 7,000"
+          },
+          "summary": {
+            "en": "UPI's separately sourced report confirms the death toll figure and gives additional context on the outbreak's timeline since May. Useful as a second, non-wire-duplicate account."
+          },
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/27/drc-ebola-cases-surpass-14000/2291798425007"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "A Serious Sickness Has Now Reached Over 14,000 People in One Country"
+          },
+          "hook": {
+            "en": "Since May, doctors in a country called the Democratic Republic of Congo have been fighting a dangerous disease called Ebola. This week, health officials said more than 14,000 people have caught it, and more than 7,000 of them have died."
+          },
+          "story": {
+            "en": [
+              "Ebola is a virus that makes people very sick with high fevers and serious bleeding inside their bodies. It spreads when someone touches the blood or body fluids of a person who is already sick, which makes it especially dangerous for family members and doctors caring for patients.",
+              "The numbers are now very large. Picture a big sports stadium packed with 14,000 people cheering at a game — that is roughly how many people have caught this disease since May. Sadly, about half of them, over 7,000 people, have died from it.",
+              "The Democratic Republic of Congo is a huge country split into 26 regions, a bit like puzzle pieces on a map. So far, the disease has spread into 8 of those pieces, meaning it has not reached the whole country, but it has touched a large part of it.",
+              "Doctors and health workers are still working hard to stop the spread. They track down people who may have been near someone sick, and they use special vaccines that can help protect people before they catch the virus."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This story matters because it shows how one disease can spread fast and affect thousands of families, schools, and towns over many months. It also shows how doctors, nurses, and scientists from many places work together to stop something dangerous before it spreads even further, which is the same kind of teamwork that helped stop other diseases you may have heard about."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Ebola"
+              },
+              "def": {
+                "en": "Ebola is a virus that spreads through contact with a sick person's blood or body fluids and can cause very serious illness."
+              }
+            },
+            {
+              "term": {
+                "en": "outbreak"
+              },
+              "def": {
+                "en": "An outbreak is when a disease suddenly starts spreading to many more people than usual in one area."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should countries far away send money and doctors to help fight a disease that isn't in their own country?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, help should be sent"
+                  },
+                  "points": {
+                    "en": [
+                      "Diseases can spread across borders, so stopping them early can protect people everywhere, including far-away countries.",
+                      "Richer countries sometimes have more doctors, medicine, and equipment that can save lives quickly.",
+                      "Helping people in need shows kindness and can build trust between countries for the future."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, countries should focus on their own needs first"
+                  },
+                  "points": {
+                    "en": [
+                      "Every country has its own sick people and tight budgets, so leaders may feel they must help their own citizens first.",
+                      "Sending help across the world can be expensive and hard to organize safely without local knowledge.",
+                      "Local health workers often understand their own communities and local customs better than outsiders do."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should schools close when a dangerous disease is spreading nearby, even though children miss out on learning and seeing friends?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, schools should close"
+                  },
+                  "points": {
+                    "en": [
+                      "Keeping many children together in one place makes it easier for a disease to spread quickly.",
+                      "Missing some weeks of school is less serious than children catching a disease that could make them very sick.",
+                      "Closing schools also protects teachers and the families children go home to every day."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, schools should stay open"
+                  },
+                  "points": {
+                    "en": [
+                      "Learning every day helps children grow and keeps life feeling normal during a scary time.",
+                      "Schools often give children safe meals, friendships, and adults who look out for them.",
+                      "If only a few people nearby are actually sick, closing every school might not be necessary and could cause other problems."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Ebola Outbreak in Congo Passes 14,000 Cases — Among the Deadliest in Years"
+          },
+          "hook": {
+            "en": "Congo's Health Ministry announced on Sunday that the Ebola outbreak first declared in May has now infected more than 14,000 people, killing over 7,000 of them. The outbreak has spread across eight of the country's 26 provinces, making it one of the largest Ebola outbreaks ever recorded by case count."
+          },
+          "story": {
+            "en": [
+              "Ebola is a virus that causes severe internal bleeding, organ failure, and — in roughly half of recorded cases historically — death. It spreads through direct contact with the bodily fluids of someone who is sick or has died from it, which means burial customs, hospital care, and even caring for a sick family member can all become routes of transmission if proper precautions aren't taken. The Democratic Republic of Congo's Health Ministry says that since this outbreak was declared in May, 14,001 people have caught the virus and 7,066 have died — a case fatality rate close to 50%, consistent with some of the deadliest strains of Ebola on record.",
+              "Congo has dealt with Ebola before. Between 2018 and 2020, an outbreak in the country's eastern provinces killed over 2,200 people and became the second-largest Ebola outbreak in history, behind only the West African epidemic of 2014–2016. What made that outbreak so hard to contain wasn't just the virus — it was that it struck a region with active armed conflict, where militias control territory, healthcare workers have been attacked, and many residents distrust government and foreign aid workers after decades of violence and broken promises. This new outbreak is unfolding against a similar backdrop, which helps explain why it has spread to eight provinces rather than being contained quickly.",
+              "Medical teams do have tools they didn't have a decade ago. Two Ebola vaccines have been approved since the West African epidemic, and experimental treatments have improved survival rates when patients reach care early. Health workers set up treatment centers, trace everyone a sick patient may have had contact with, and vaccinate those contacts to build a protective ring around new cases. But all of this depends on access — on patients trusting health workers enough to come forward, and on health workers being able to safely reach villages that may be controlled by armed groups or simply hard to get to.",
+              "The exact numbers are harder to pin down than the headline figure suggests. Different outlets reporting this story — NPR and the Associated Press, UPI, Al Jazeera — are largely running the same wire report sourced from Congo's own Health Ministry, which means the figures haven't been independently cross-checked by multiple separate newsrooms on the ground. Counting cases and deaths in a conflict zone is genuinely difficult: some deaths happen in communities that never reach a treatment center at all, which can mean the real toll is higher, while other reported cases may later be reclassified if testing turns up a different cause. None of this means the numbers are wrong — it means they come from one primary source, and readers should treat round milestones like \"14,000\" as a snapshot from an evolving, imperfect count rather than a precise final tally.",
+              "What is not in dispute is the scale. Passing 14,000 cases puts this outbreak in the same range as the worst Ebola epidemics of the last decade, and the death toll alone — over 7,000 people — is larger than the population of many small towns. The outbreak is also a reminder that stopping a disease outbreak is rarely just a medical problem. It's a logistics problem, a trust problem, and in places like eastern Congo, a security problem too."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Outbreaks like this test an idea that became very real during COVID: a disease anywhere can become everyone's problem if it isn't contained early, because people and goods cross borders constantly. It also shows how hard it is to fight a disease in a place where war, poverty, and mistrust of authorities make even basic healthcare dangerous to deliver — a problem no vaccine alone can solve."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Case fatality rate"
+              },
+              "def": {
+                "en": "The percentage of people diagnosed with a disease who end up dying from it — here, roughly half of everyone who caught Ebola in this outbreak."
+              }
+            },
+            {
+              "term": {
+                "en": "Contact tracing"
+              },
+              "def": {
+                "en": "The process of identifying everyone a sick person may have been in contact with, so they can be watched, tested, or vaccinated before they spread the disease further."
+              }
+            },
+            {
+              "term": {
+                "en": "Wire report"
+              },
+              "def": {
+                "en": "A news story produced by one agency, like the Associated Press, that many different outlets then publish — meaning several headlines can trace back to a single original source rather than independent reporting."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When an outbreak hits a region with active armed conflict, should aid organizations use armed escorts or military protection to reach patients safely?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, protect the aid workers"
+                  },
+                  "points": {
+                    "en": [
+                      "Without security, health workers simply cannot reach entire villages, and the disease spreads unchecked in exactly the places it's hardest to treat.",
+                      "Aid workers have been attacked and killed in past Congo outbreaks, and no one can be expected to risk their life delivering care with zero protection.",
+                      "Containing a deadly outbreak is urgent enough that practical safety sometimes has to come before ideological purity about neutrality."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep aid separate from armed force"
+                  },
+                  "points": {
+                    "en": [
+                      "Armed escorts make communities see aid workers as allied with one side of a conflict, deepening the exact distrust that causes people to hide the sick instead of seeking help.",
+                      "Humanitarian neutrality is a decades-old principle precisely because it protects aid workers in the long run by keeping them seen as impartial.",
+                      "Once armed protection becomes normal, it can escalate tensions and turn health missions into targets for the other side of the conflict instead of reducing risk."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should wealthy countries treat a distant outbreak like this as an urgent funding priority, even when it isn't spreading within their own borders?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, act early and globally"
+                  },
+                  "points": {
+                    "en": [
+                      "Diseases don't respect borders, and past outbreaks have shown that containing them early, far away, is far cheaper than treating them once they spread globally.",
+                      "Letting an outbreak burn unchecked for years, as has happened in Congo before, causes immense suffering that wealthier nations have the resources to help prevent.",
+                      "Investing in local health systems now builds the infrastructure that catches the next outbreak before it becomes a crisis anywhere."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, prioritize domestic needs first"
+                  },
+                  "points": {
+                    "en": [
+                      "Taxpayers in any country can reasonably expect their government to address healthcare, housing, and other needs at home before funding efforts abroad.",
+                      "Modern travel screening and surveillance make it unlikely this specific outbreak reaches wealthy, distant countries in serious numbers.",
+                      "Government budgets are limited, and every dollar sent abroad is a dollar not spent on a country's own hospitals, research, or public health programs."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
