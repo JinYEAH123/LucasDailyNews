@@ -1,0 +1,789 @@
+{
+  "date": "2026-12-29",
+  "window": {
+    "start": "2026-12-28T12:00:00-07:00",
+    "end": "2026-12-29T12:00:00-07:00",
+    "label": {
+      "en": "News from Monday 12:00 PM to Tuesday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-29T12:11:02-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "U.S. strikes on Cuba draw international condemnation as Trump threatens further action",
+        "publisher": "CBC",
+        "url": "https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Five key takeaways from Donald Trump's speech about the US strikes in Cuba"
+          },
+          "summary": {
+            "en": "Breaks down exactly what Trump said about the Monroe Doctrine and future action, in his own words. Useful for understanding the administration's stated justification."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba"
+        },
+        {
+          "title": {
+            "en": "World leaders react to U.S. attack on Cuba, predominantly with condemnation"
+          },
+          "summary": {
+            "en": "Rounds up reactions from China, Russia, Iran, the UN and allied governments in one place. Shows how isolated the U.S. position is internationally."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+        },
+        {
+          "title": {
+            "en": "Democrats, poised to control Congress, pledge to check Trump on Cuba"
+          },
+          "summary": {
+            "en": "Explains the domestic political fallout and how an incoming Democratic Congress plans to limit further strikes. Adds the angle of what happens next in Washington."
+          },
+          "publisher": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/27/democrats-poised-control-congress-pledge-check-trump-cuba/"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The United States Strikes Targets in Cuba Overnight"
+          },
+          "hook": {
+            "en": "Early in the morning on December 28, the U.S. military hit several spots in Cuba, an island country near Florida. President Trump said the attacks were just the start, and countries around the world reacted fast — some furious, one neighbor cheering."
+          },
+          "story": {
+            "en": [
+              "Around 2 a.m. on December 28, the U.S. military struck places in Cuba. The U.S. government said these spots stored drones — flying robot machines — and other weapons.",
+              "President Trump called the strikes a 'renewed and strengthened Monroe Doctrine.' That's a very old American idea, almost 200 years old, saying the U.S. gets a say in what happens in nearby countries. Trump said, 'We're not finished,' meaning more strikes might be coming.",
+              "Many countries spoke out against what happened. China, Russia, Iran, and the leader of the United Nations all called it wrong. Even France, a close friend of the U.S., said it broke international law — the shared rules countries agree to follow with each other. But Colombia's president backed the U.S. action, even while people in Colombia and Mexico marched in protest against it.",
+              "Inside the U.S., leaders disagree too. Democrats, one of the two big political parties, said that once they gain more power in Congress — the part of government that makes laws — they will try to stop the president from striking Cuba again without permission."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Cuba sits only about 90 miles from Florida — closer than many car trips you've taken with your family. What happens there, and whether countries trust each other after this, can shape how safe and connected neighboring places feel for years. Big decisions like this one also show how leaders sometimes disagree sharply about what's fair, even when they're trying to protect people."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Monroe Doctrine"
+              },
+              "def": {
+                "en": "A nearly 200-year-old American idea saying the U.S. gets to have a strong say in what happens in nearby countries in the Americas."
+              }
+            },
+            {
+              "term": {
+                "en": "International law"
+              },
+              "def": {
+                "en": "Shared rules that countries agree to follow when dealing with each other, like a rulebook for how nations are supposed to act."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair for a powerful country to attack another country first, before being attacked, because it worries about future danger?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, acting first can be right"
+                  },
+                  "points": {
+                    "en": [
+                      "If real danger is coming, waiting too long could mean it's too late to stop it.",
+                      "A country has a duty to protect its own people, even if that means moving before something bad actually happens.",
+                      "Sometimes just talking or warning isn't enough — actions show others you're serious."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "Attacking first breaks trust, because the other country never got a chance to respond or explain.",
+                      "If every country attacked whenever it felt worried, the whole world would feel far less safe.",
+                      "It's hard to be completely certain someone is truly dangerous, so striking first can hurt people who didn't deserve it."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When almost the whole world criticizes what a country did, should that country stop, or is it okay to keep going if its leaders still believe they're right?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Keep going if you believe you're right"
+                  },
+                  "points": {
+                    "en": [
+                      "If a leader changed plans every single time someone disagreed, hard decisions would never get made.",
+                      "Not every critic knows the full story or has all the same information.",
+                      "Backing down just because of outside pressure can look weak and invite more problems later."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Listen and stop"
+                  },
+                  "points": {
+                    "en": [
+                      "When many different countries agree something is wrong, that's a strong sign it probably is.",
+                      "Working together with other countries usually solves problems better than going it alone.",
+                      "Ignoring the whole world's criticism can leave a country with fewer friends when it needs help later."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "U.S. Strikes Cuba Overnight, Invoking a 200-Year-Old Doctrine"
+          },
+          "hook": {
+            "en": "In the early hours of December 28, the United States bombed what it called military and drone-storage sites in Cuba. President Trump said the strikes were part of a 'renewed and strengthened Monroe Doctrine' and warned 'we're not finished.' The move triggered condemnation from several major powers and a political fight at home over who gets to decide when America goes to war."
+          },
+          "story": {
+            "en": [
+              "Just after 2 a.m. on December 28, U.S. forces struck targets in Cuba that officials described as military installations and drone warehouses. President Trump framed the action in sweeping historical terms, calling it part of a 'renewed and strengthened Monroe Doctrine,' and said more action could follow: 'we're not finished.' Defense Secretary Pete Hegseth went further, describing it as a 'Trump corollary to the Monroe Doctrine' — language that deliberately echoes a famous moment in American history.",
+              "The Monroe Doctrine dates back to 1823, when President James Monroe declared that the Western Hemisphere was off-limits to European colonization or interference, and that the U.S. would treat any such attempt as a threat to its own security. It became the foundation for a long pattern of American involvement in Latin America. A 'corollary' is an addition that extends an original idea — in 1904, President Theodore Roosevelt added his own corollary, claiming the U.S. had the right to intervene directly in Latin American countries' affairs to keep European powers out. By invoking a 'Trump corollary,' the administration is signaling it sees these strikes not as a one-off, but as the start of a broader, lasting policy toward Cuba and the region.",
+              "The reaction abroad was swift and sharply divided. China, Russia, and Iran condemned the strikes, as did United Nations Secretary-General António Guterres. More strikingly, France — a close U.S. ally — criticized the action as a violation of international law, the body of rules countries generally agree to follow about when military force is and isn't justified. Latin America itself split: Colombia's president publicly backed the U.S. strikes, while protests against them broke out in the streets of both Colombia and Mexico, suggesting that governments and citizens in the region don't agree with each other, let alone with Washington.",
+              "At home, the strikes immediately became a fight about process, not just policy. Democrats who expect to take control of Congress after upcoming elections say they will try to limit Trump's ability to order further action against Cuba without their approval. This touches a long-running tension in American government: the Constitution gives Congress the power to declare war, but presidents have increasingly used their role as commander-in-chief to order military strikes on their own, leaving Congress to react after the fact rather than vote beforehand.",
+              "None of this is settled. Whether the U.S. carries out further strikes, and whether Congress successfully asserts more control over the decision, are both open questions as this edition goes to print. It's worth noting that China's condemnation was reported by its state-owned outlet Global Times, which speaks for the Chinese government's position — but that account is being used here alongside independent reporting confirming the same reaction, not as a stand-alone source."
+            ]
+          },
+          "why_it_matters": {
+            "en": "How this plays out will help decide whether a U.S. president can order strikes on another country largely on his own, or whether Congress reasserts a real check on that power — a question that shapes how the next war, wherever it happens, actually begins. It also reveals how unevenly the world — and even Latin America itself — judges the same use of force depending on whose side they're already on."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Monroe Doctrine"
+              },
+              "def": {
+                "en": "A U.S. policy announced in 1823 declaring that outside powers should not interfere in the Western Hemisphere, later used to justify American involvement across Latin America."
+              }
+            },
+            {
+              "term": {
+                "en": "Corollary"
+              },
+              "def": {
+                "en": "An idea added onto an original principle to extend what it covers, like Theodore Roosevelt's 1904 addition claiming the U.S. had the right to intervene directly in Latin American affairs."
+              }
+            },
+            {
+              "term": {
+                "en": "International law"
+              },
+              "def": {
+                "en": "The shared rules countries generally agree to follow about when military force against another nation is and isn't justified."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a president be able to order military strikes on another country based on a claimed security threat, without Congress voting first?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, speed matters"
+                  },
+                  "points": {
+                    "en": [
+                      "Military threats like drone warehouses can require fast action that a lengthy congressional debate would delay.",
+                      "The president is commander-in-chief and was elected to make exactly these kinds of judgment calls.",
+                      "Requiring a vote before every strike could telegraph U.S. intentions to adversaries and weaken deterrence."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, Congress must approve"
+                  },
+                  "points": {
+                    "en": [
+                      "The Constitution explicitly gives Congress, not the president alone, the power to declare war.",
+                      "Letting one person commit the country to military action unchecked removes a basic safeguard against mistakes or abuse.",
+                      "Strikes with lasting consequences deserve public debate through elected representatives, not a single overnight decision."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Does a country have the right to strike facilities on foreign soil if it says they threaten its security, even without that country's permission?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, self-defense justifies it"
+                  },
+                  "points": {
+                    "en": [
+                      "A nation has a right to act against threats before they're used against its own people, not only after.",
+                      "Waiting for another country's permission can mean waiting until it's too late.",
+                      "If the target government can't or won't stop the threat itself, outside action may be the only realistic option."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it violates sovereignty"
+                  },
+                  "points": {
+                    "en": [
+                      "Letting any powerful country strike another nation whenever it claims a threat sets a precedent other states could use against weaker ones.",
+                      "It bypasses international law and the systems designed to settle such disputes without unilateral force.",
+                      "History shows claimed 'threats' used to justify intervention are not always accurate or honestly presented."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "Stock market news for Dec. 28, 2026",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Stock market today: Dow, S&P 500, Nasdaq slip, pressured by chip curb concerns and US attack on Cuba"
+          },
+          "summary": {
+            "en": "Walks through how the new chip law and the Cuba strikes combined to pressure markets on the same trading day. Useful for seeing the numbers behind the headline drop."
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "America Says No More Super Chips for China — and Stock Markets Wobble"
+          },
+          "hook": {
+            "en": "Over the weekend, a new U.S. law took effect that makes it much harder for American companies to sell their most powerful computer chips to China. President Trump did not sign the bill himself, but he also did not stop it, so it became law anyway. The same day, the price of tech company shares dropped, including a nearly 3% fall for Nvidia, the company that makes many of these advanced chips."
+          },
+          "story": {
+            "en": [
+              "Computer chips are tiny pieces of hardware, smaller than a postage stamp, that power everything from phones to the fastest supercomputers in the world. The most advanced chips are used to build artificial intelligence, or AI — computer programs that can learn, talk, and solve problems almost like a person.",
+              "The United States and China are the world's two biggest economies, and they are in a race to build the best AI. For years, the U.S. government has worried that if American companies sell their best chips to China, China could use them to build powerful weapons or spy technology. This new law makes those sales much harder.",
+              "Normally, a president can stop a bill from becoming law by refusing to sign it — that's called a veto. This time, Trump did not use his veto, but he also didn't sign his name to it. Different news reports describe this differently: some say he quietly let it happen as a kind of protest, others say he simply approved it. Exactly what happened is still being sorted out.",
+              "On the very same day, stock markets dropped — Nvidia's share price fell almost 3%, and two major U.S. stock indexes slipped too. Experts say the chip law was part of the reason, but so was separate news that the U.S. military had carried out strikes on Cuba that same day."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The phone or tablet you might use one day could run on chips affected by rules like this one. When two huge countries compete over powerful technology instead of sharing it, it can change what gadgets get built, how much they cost, and who gets to use the best ones first."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "export controls"
+              },
+              "def": {
+                "en": "Rules a government makes about which products companies are allowed to sell to other countries."
+              }
+            },
+            {
+              "term": {
+                "en": "veto"
+              },
+              "def": {
+                "en": "A power a president has to stop a bill from becoming a law by refusing to sign it."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the United States be allowed to stop its companies from selling the best computer chips to China?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, stop the sales"
+                  },
+                  "points": {
+                    "en": [
+                      "If the chips could be used to build weapons or spy tools, keeping them back could protect people's safety.",
+                      "A country gets to decide what its own companies are allowed to sell, just like a shop can choose not to sell certain things.",
+                      "Keeping the best technology at home might help American workers and companies stay ahead."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep selling"
+                  },
+                  "points": {
+                    "en": [
+                      "When countries share technology and trade freely, new inventions often happen faster for everyone.",
+                      "Stopping the sales hurts the chip companies and their workers, who lose customers and money.",
+                      "If the U.S. won't sell the chips, China might just buy similar ones from another country anyway."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair for a leader to let a law happen without putting their name on it, just to show they disagree?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, that's fair"
+                  },
+                  "points": {
+                    "en": [
+                      "It lets the law still go into effect, which respects what the lawmakers decided.",
+                      "It's a way of saying 'I don't fully agree' without blocking something others worked hard on.",
+                      "Sometimes a leader might agree the law is needed but still want to be careful about using their full power."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, that's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "If a leader disagrees, people might expect them to say so clearly instead of staying quiet.",
+                      "Not signing but also not stopping it can confuse people about what the leader really believes.",
+                      "Leaders are given the power to decide for a reason, and not using it clearly can feel like avoiding responsibility."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "New Law Tightens Chip Sales to China — And Wall Street Feels It"
+          },
+          "hook": {
+            "en": "Over the weekend, a new U.S. law took effect that makes it much harder for American companies to sell their most advanced computer chips — the kind used to build artificial intelligence — to buyers in China. President Trump didn't sign it in the usual ceremonial way; he let it become law without his signature, a choice some reports describe as a form of protest. The next day, Nvidia's stock fell nearly 3%, and major U.S. stock indexes dropped too, though U.S. military strikes on Cuba hit the news the same day, making it hard to say how much of the drop was really about chips."
+          },
+          "story": {
+            "en": [
+              "A new law that makes it considerably harder for American companies to sell their most advanced computer chips to customers in China took effect this past weekend. The chips in question aren't the ones inside a typical laptop — they're the specialized processors that train and run artificial intelligence systems, the kind that power chatbots, image generators, and military targeting software alike. The law tightens what are called export controls: rules a government sets on which goods companies are allowed to sell to which countries.",
+              "How exactly the bill became law is being reported in two different ways, and it's worth sitting with that uncertainty rather than pretending it's settled. Some outlets describe President Trump as having signed it. Others say he let it become law without his signature — something the U.S. Constitution allows: if a president takes no action on a bill for ten days while Congress is in session, it becomes law anyway, as though it had been signed. Choosing that route, rather than signing with fanfare or vetoing it outright, is sometimes read as a quiet form of protest — letting a law take effect while publicly distancing yourself from it.",
+              "Markets noticed immediately. Nvidia, the company that makes the most sought-after AI chips in the world, saw its stock price fall almost 3% the same day. The S&P 500 and the Nasdaq, two of the main indexes investors use to track the overall health of U.S. stocks, slipped too. China has been one of Nvidia's largest markets, so tighter rules on what it's allowed to sell there directly threatens a slice of its revenue — money that funds everything from new chip research to employee salaries.",
+              "But untangling cause from coincidence here is tricky. The same day the law took effect, news broke of U.S. military strikes on Cuba, an unrelated and far more dramatic story that also unsettles investors, who tend to sell stocks when geopolitical risk rises anywhere in the world. Analysts quoted in coverage of the market drop suggested the two events together, not the chip law alone, likely explain the scale of the fall — though exactly how much belongs to each story is still being debated.",
+              "The bigger picture is a years-long contest between the US and China over who controls the technology underpinning artificial intelligence. Advanced chips are the closest thing this race has to a scarce natural resource — without enough of them, training a cutting-edge AI model becomes painfully slow or simply impossible. Restricting their sale is meant to slow China's progress in both AI research and military applications. Critics counter that it also hands China a stronger incentive to build its own chip industry from scratch, which could erase the US advantage over time rather than protect it."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The chips named in this law are quietly inside almost every AI tool you've used — the voice assistant on a phone, a homework-help chatbot, the algorithm picking your next video. How this trade dispute plays out will shape which companies build those tools and how fast they improve, and it can shake family savings too, since many retirement funds hold shares in companies like Nvidia through index funds that wobble whenever headlines like this one break."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Rules a government sets that limit or ban selling certain goods, like advanced computer chips, to buyers in other countries."
+              }
+            },
+            {
+              "term": {
+                "en": "Advanced AI chips"
+              },
+              "def": {
+                "en": "Specialized computer processors built to train and run artificial intelligence systems, far more powerful than the chips in an ordinary laptop or phone."
+              }
+            },
+            {
+              "term": {
+                "en": "Becoming law without a signature"
+              },
+              "def": {
+                "en": "A path allowed by the U.S. Constitution where a bill automatically becomes law if the president takes no action on it within a set number of days, rather than signing or vetoing it."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the United States keep tightening restrictions on selling advanced AI chips to China, even though it costs American companies billions in sales?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Restrict chip sales"
+                  },
+                  "points": {
+                    "en": [
+                      "Advanced AI chips can be used to build powerful military and surveillance systems, so limiting their export slows a rival's ability to catch up in defense technology.",
+                      "Falling behind technologically weakens US leverage in future negotiations and conflicts, a cost that outlasts any single quarter's lost sales.",
+                      "Even if American companies lose short-term revenue, the long-term national security benefit of staying ahead can outweigh that financial hit."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Keep trade open"
+                  },
+                  "points": {
+                    "en": [
+                      "Cutting off a huge market like China limits the research and development funding that also drives US civilian technology forward.",
+                      "Restrictions give China a stronger incentive to build its own competitive chip industry, which could erase the current US advantage within years.",
+                      "Economic interdependence between two superpowers can act as a brake on conflict, so severing those ties may make the relationship more unstable, not less."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a president lets a bill become law without actively signing it, rather than vetoing it, is that a meaningful form of protest or just an empty gesture?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Meaningful protest"
+                  },
+                  "points": {
+                    "en": [
+                      "It publicly signals disagreement with a law's substance without obstructing Congress's will, respecting the legislative process while registering objection.",
+                      "It creates a clear record that voters and historians can point to later when judging the president's true position on the issue.",
+                      "It avoids a pointless political fight the president would likely lose anyway, since Congress could simply override a veto."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Empty gesture"
+                  },
+                  "points": {
+                    "en": [
+                      "The law takes effect exactly as if the president had signed it, so objecting without actually resisting changes nothing in practice.",
+                      "It lets the president claim distance from a law's consequences while still benefiting from its effects, without taking real responsibility either way.",
+                      "Voters and markets still treat it as the president's policy regardless of the symbolism, so the gesture doesn't actually shift accountability."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "tech",
+      "region": "CN",
+      "source": {
+        "title": "Singapore formally charges Megaspeed with conspiring to illegally transfer Nvidia chips",
+        "publisher": "NBC News",
+        "url": "https://www.nbcnews.com/world/asia/singapore-formally-charges-megaspeed-conspiring-transfer-nvidia-chips-rcna616693"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Singapore charges Megaspeed with illegally transferring Nvidia chips"
+          },
+          "summary": {
+            "en": "An independent account of the charges with additional detail on the legal process in Singapore. Good for cross-checking the facts against the NBC account."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips"
+        },
+        {
+          "title": {
+            "en": "Singapore brings criminal charges against Megaspeed for alleged illegal transfer of Nvidia chips"
+          },
+          "summary": {
+            "en": "Covers the same charges with emphasis on what Singaporean law allows and what penalties Megaspeed could face. Useful for the legal stakes involved."
+          },
+          "publisher": "CBC",
+          "url": "https://www.cbc.ca/news/business/singapore-megaspeed-charged-nvidia-chips-9.7475583"
+        },
+        {
+          "title": {
+            "en": "Megaspeed now faces criminal charges in Singapore"
+          },
+          "summary": {
+            "en": "A tech-industry-focused account that includes the specific server count and dollar figure tied to the transfer. Helps explain why this case matters to the chip industry specifically."
+          },
+          "publisher": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Singapore Charges a Company Over Secret Shipments of Powerful Computer Chips"
+          },
+          "hook": {
+            "en": "Singapore is a small country in Southeast Asia known for being a big trading port. On Monday, its police charged a company called Megaspeed with a crime: sneaking powerful computer equipment toward China without permission. This is the first time anywhere in the world that criminal charges have been filed in this kind of case."
+          },
+          "story": {
+            "en": [
+              "The computers at the center of this story are called servers. They are packed with special chips made by a company named Nvidia. These chips are extremely good at running artificial intelligence, or AI — the kind of technology that powers chatbots, self-driving cars, and much more.",
+              "Some countries, including the United States, have rules that stop certain powerful AI chips from being sold to China without special permission. The idea is that these chips are so strong they could be used to build weapons or spy tools, not just phones and games.",
+              "Singapore's police say Megaspeed tried to move 576 of these servers toward China by pretending they were going somewhere else. Five hundred and seventy-six servers is a lot — imagine every computer in ten whole schools, all moving in secret. Together, they were worth about $162 million, more money than most people will earn in their entire lives.",
+              "Other reports mention a much bigger number — $2.5 billion — when describing the full investigation into Megaspeed. It is not yet clear if that huge number is about this same shipment or many other deals being looked at too, so the two numbers should not be mixed up."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This case is a test of whether the rules about powerful computer chips actually get enforced, or whether companies can quietly ignore them. It matters because the chips inside your family's phone, car, or future robot helpers all depend on rules like these being followed fairly around the world."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Rules a government makes about which products can or cannot be sold to another country."
+              }
+            },
+            {
+              "term": {
+                "en": "AI chip"
+              },
+              "def": {
+                "en": "A special, very powerful computer part designed to run artificial intelligence programs much faster than a normal computer chip."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should countries be allowed to stop powerful computer chips from being sold to other countries?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, allow the limits"
+                  },
+                  "points": {
+                    "en": [
+                      "Very powerful technology could be used to build dangerous weapons, so some caution makes sense.",
+                      "A country should get to decide what crosses its own borders, just like a family decides who can borrow their things.",
+                      "If no one is allowed to set rules, the strongest or richest side could end up with an unfair advantage."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, let trade be free"
+                  },
+                  "points": {
+                    "en": [
+                      "Chips and technology can also be used to build good things, like hospitals' computers or school tools, so blocking them blocks good uses too.",
+                      "Rules like these can hurt ordinary businesses and workers who had nothing to do with any wrongdoing.",
+                      "When one country blocks trade, people just find another way around it anyway, so the rule may not even work."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it fair that only one company has been charged so far, even though other companies might be doing something similar?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's fair"
+                  },
+                  "points": {
+                    "en": [
+                      "Investigators have to start somewhere, and this is the company where they found solid evidence.",
+                      "Charging one company clearly sends a warning to everyone else that the rules are real.",
+                      "You can only charge someone once you actually catch them — waiting for every company to be caught at once isn't realistic."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "If many companies are doing the same thing, picking just one feels like bad luck rather than real justice.",
+                      "The company charged first could become an example used to scare others, even if it isn't the worst offender.",
+                      "Until everyone is checked equally, some companies get away with the exact same thing others are punished for."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Singapore Files First Criminal Charges in Global Nvidia Chip-Smuggling Case"
+          },
+          "hook": {
+            "en": "On Monday, Singapore's authorities charged a company called Megaspeed International with illegally sending hundreds of powerful computer servers built with Nvidia chips toward China. It's the first time anywhere in the world that criminal charges have been filed over the smuggling of these advanced AI chips, which the United States restricts from sale to China. The case centers on 576 servers worth about $162 million, though a separate, larger investigation into the company has been described as covering $2.5 billion — and it isn't yet clear whether that figure overlaps with this shipment or describes a wider pattern."
+          },
+          "story": {
+            "en": [
+              "Nvidia makes the most advanced chips in the world for training artificial intelligence, the kind of hardware behind chatbots, image generators, and military simulations. Because these chips could help any country build more powerful AI systems — including for defence — the United States restricts their sale to China, worried about handing a strategic advantage to a rival power. But a restriction only works if it can be enforced, and chips are small, valuable, and easy to move through countries that aren't the final destination.",
+              "That's where the gray market comes in: a network of resellers and shell companies that route restricted goods through places like Singapore or Malaysia, often using paperwork that claims the buyer is based somewhere the chips are legally allowed to go, before quietly redirecting them to China. Singapore's prosecutors allege Megaspeed International did exactly this, arranging to transfer 576 Nvidia-chip-loaded servers — equipment worth roughly $162 million — toward China in violation of export controls, the rules that make certain technology illegal to send to certain countries without government approval.",
+              "What makes this moment significant isn't the size of one shipment. It's that criminal charges have been filed at all. Multiple governments, including the United States, have spent the past year investigating suspected smuggling networks moving Nvidia hardware into China, but investigations and criminal charges are very different things — one is suspicion, the other is a government formally committing to prove wrongdoing in court. Until Monday, no country had taken that step in this entire scandal.",
+              "Separate reporting describes a much larger, ongoing investigation into Megaspeed's business, sometimes put at $2.5 billion in scope. It is not confirmed whether that number refers to the same 576-server transfer scaled up with estimates, or to a broader pattern of alleged diversions across many shipments over time. Conflating the two figures would be a mistake — one is a specific criminal allegation with a dollar figure attached to named servers, the other appears to be a rough estimate of the company's wider suspected activity, still under investigation rather than formally charged.",
+              "For governments trying to restrict chip exports, this case is a real-world test. Export controls on paper mean little if companies can simply route shipments through a third country and falsify where the goods are really headed. If Singapore's charges lead to a conviction, it signals that at least one government is willing to treat this kind of smuggling as a serious crime rather than a paperwork violation — which could make every other reseller in the chain think twice. If the case stalls or fails, it suggests the current rules are easier to write than to enforce."
+            ]
+          },
+          "why_it_matters": {
+            "en": "The AI tools you use every day — from chatbots to video generators — run on chips like Nvidia's, so the fight over who gets access to them is really a fight over who leads in artificial intelligence for the next decade. This case also shows how global rules meant to slow one country down can create entire underground industries built around dodging them, which is a pattern that shows up again and again whenever powerful countries try to control valuable technology."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Export controls"
+              },
+              "def": {
+                "en": "Government rules that make it illegal to sell certain technology — like advanced computer chips — to certain countries without special permission, usually for national security reasons."
+              }
+            },
+            {
+              "term": {
+                "en": "Gray market"
+              },
+              "def": {
+                "en": "A network of resellers who move restricted goods through countries where the sale looks legal, before quietly sending them on to a destination where it isn't."
+              }
+            },
+            {
+              "term": {
+                "en": "End-user"
+              },
+              "def": {
+                "en": "The person or organisation that a product's seller claims will actually use it, which governments check to make sure restricted goods aren't secretly headed somewhere else."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Do strict export controls on advanced chips actually slow down a rival country's progress, or do they mostly just create smuggling networks like this one?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Controls are working, even if imperfect"
+                  },
+                  "points": {
+                    "en": [
+                      "Even partial restriction forces a rival country to spend enormous time and money smuggling or building its own supply chain instead of simply buying what it needs.",
+                      "Criminal cases like this one show enforcement has teeth, which deters many companies that would otherwise take the risk.",
+                      "Slowing a rival's access to the newest AI hardware by even a year or two can matter enormously in a fast-moving technological race."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Controls mostly backfire"
+                  },
+                  "points": {
+                    "en": [
+                      "If a $162 million shipment got this far before being caught, it shows determined smugglers can often get around the rules anyway.",
+                      "Export bans give China a powerful incentive to build its own domestic chip industry, which could eliminate American leverage entirely once it succeeds.",
+                      "Restrictions mainly punish companies trying to follow the rules, while creating a lucrative black market for those willing to break them."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a company's products get smuggled by a buyer or reseller down the chain, should the original company share the blame, even if it was deceived about where the goods were really going?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, responsibility should extend further"
+                  },
+                  "points": {
+                    "en": [
+                      "Companies profit enormously from these sales and have the resources to investigate suspicious buyers more carefully than any government can from outside.",
+                      "If responsibility stops at the first deceptive reseller, companies have little incentive to scrutinise buyers closely, since they can simply claim they didn't know.",
+                      "Holding sellers accountable for weak due diligence pushes the whole industry toward better screening, which is the only realistic way to catch fraud early."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, blame belongs with whoever broke the law"
+                  },
+                  "points": {
+                    "en": [
+                      "If a company was given forged documents and lied to about the real destination, it was itself a victim of fraud, not a willing participant.",
+                      "Punishing companies for deception they had no way of detecting could make legitimate businesses afraid to sell internationally at all.",
+                      "The people who forged paperwork and arranged the illegal transfer are the ones who committed the actual crime, and enforcement should target them specifically."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
