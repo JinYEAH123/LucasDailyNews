@@ -1,0 +1,802 @@
+{
+  "date": "2026-12-31",
+  "window": {
+    "start": "2026-12-30T12:00:00-07:00",
+    "end": "2026-12-31T12:00:00-07:00",
+    "label": {
+      "en": "News from Wednesday 12:00 PM to Thursday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2026-12-31T18:31:13-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "Trump notifies Congress of Cuba strikes, says attack was limited and planned",
+        "publisher": "Washington Post",
+        "url": "https://www.washingtonpost.com/politics/2026/12/31/trump-notifies-congress-cuba-strikes-says-attack-was-limited-planned/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes"
+          },
+          "summary": {
+            "en": "This piece lays out the international backlash, including the UN chief's condemnation, that set the stage for Cuba's current hardened stance. It helps explain why Havana says there is no active negotiation despite Trump's claims."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Cuban diplomat says there is 'no negotiation' with the US after Havana strikes"
+          },
+          "summary": {
+            "en": "Direct reporting on Cuba's deputy foreign minister's denial of ongoing talks, the core disputed claim in this story., "
+          },
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+        },
+        {
+          "title": {
+            "en": "Cuban military increases Havana presence days after Trump ordered strikes"
+          },
+          "summary": {
+            "en": "Reports on tanks and soldiers now visible in central Havana, showing how the standoff is escalating on the ground days after the initial strikes."
+          },
+          "publisher": "The Hill (AP)",
+          "url": "https://thehill.com/homenews/ap/ap-international/ap-cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "The US Says It Hit a Cuban Naval Base — But Nobody Agrees What Happens Next"
+          },
+          "hook": {
+            "en": "President Trump told the US Congress that American forces struck a naval shipyard near Havana, the capital of Cuba, a small island country about 90 miles from Florida. He says it was a careful attack on drone weapons, with no American soldiers landing on the ground. Now the US and Cuba are telling two very different stories about whether they are even talking to each other."
+          },
+          "story": {
+            "en": [
+              "On December 28 and 29, the US military attacked a naval shipyard — a place where ships are built and repaired — near Havana. President Trump said the strikes only hit drone weapon systems and were planned carefully to avoid hurting regular people. No US soldiers set foot in Cuba.",
+              "This was the biggest US military action against Cuba in more than 60 years. The last time was in 1961, when the US tried to invade Cuba and failed badly, in an event called the Bay of Pigs. The leader of the United Nations, a man named António Guterres, says this new attack broke international law — the shared rules countries agree to follow when dealing with each other.",
+              "Trump says the US sent Cuba a list of demands through his top diplomat, Secretary of State Marco Rubio. But Cuba's government says there are no real talks happening at all. That's a direct disagreement about the facts.",
+              "Since the strikes, Cuban soldiers and tanks have shown up on the streets of Havana, near a famous public square. One person has been hurt in the unrest there."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Cuba is very close to the United States — closer than some US cities are to each other — and lots of Cuban American families live in Florida with relatives on the island. When powerful countries disagree about basic facts, like whether they're talking or fighting, it becomes harder for anyone, including kids watching the news, to know what's actually true and what happens next."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "shipyard"
+              },
+              "def": {
+                "en": "A shipyard is a place by the water where ships and boats are built, fixed, or stored."
+              }
+            },
+            {
+              "term": {
+                "en": "international law"
+              },
+              "def": {
+                "en": "International law is a set of rules that countries agree to follow when dealing with each other, like not attacking another country without a very good reason."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Was it right for the US to attack Cuba's shipyard without sending any soldiers onto Cuban land?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it was justified"
+                  },
+                  "points": {
+                    "en": [
+                      "It only targeted weapons, not people, showing an effort to be careful.",
+                      "Sometimes a country believes it must act first to stop a future danger.",
+                      "Keeping soldiers out of Cuba limited the risk of the fighting spreading."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it was wrong"
+                  },
+                  "points": {
+                    "en": [
+                      "Attacking another country's land without its agreement breaks rules nations have promised to follow.",
+                      "It can make the attacked country feel threatened and more likely to react badly, even without ground troops.",
+                      "Even a careful strike can still hurt nearby buildings or people by accident."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When the US and Cuba tell completely different stories about whether they're negotiating, whose account should people believe?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Trust the US account"
+                  },
+                  "points": {
+                    "en": [
+                      "The US gave a specific detail — that Secretary Rubio personally delivered terms — which sounds like real communication happened.",
+                      "Diplomats often quietly discuss things before anything is announced publicly.",
+                      "A country might announce progress to push the other side to respond or to look like the reasonable one."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Trust Cuba's account"
+                  },
+                  "points": {
+                    "en": [
+                      "Cuba is the smaller country here, and has less obvious reason to pretend nothing is happening.",
+                      "If real terms had truly been delivered, there would likely be some matching proof, not a flat denial.",
+                      "A stronger country might claim talks are underway to make an aggressive action seem calmer and more reasonable than it is."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "US Says It Struck Cuba to Destroy Drone Weapons — and the World Is Arguing About Whether That Was Legal"
+          },
+          "hook": {
+            "en": "Over two days in late December, the United States carried out air strikes on a naval shipyard near Havana, Cuba's capital, the most serious US military action against the island since 1961. President Trump told Congress afterward that the strikes targeted drone weapons systems and were designed to avoid civilian deaths, but the United Nations has already called the attack a violation of international law. Cuba says no negotiations are happening; Trump says his Secretary of State has already delivered US terms to Cuban officials. Soldiers and tanks are now visible on the streets of Havana."
+          },
+          "story": {
+            "en": [
+              "For most of US history, a president who wants to send American forces into combat is supposed to tell Congress quickly and explain why — that's a requirement written into law after the Vietnam War, when presidents kept expanding military action without lawmakers' knowledge or consent. That's what happened here: Trump sent a letter to Senator Chuck Grassley, who chairs the Senate Judiciary Committee, describing strikes the US had already carried out on December 28 and 29 against a shipyard near Havana. He called the operation 'limited, measured, planned, and executed in a manner designed to minimize civilian casualties,' said it targeted Cuban drone weapons systems, and stressed that no US ground troops were involved.",
+              "The scale of this matters. The US hasn't taken military action against Cuba this significant since 1961, when it backed a failed invasion by Cuban exiles at the Bay of Pigs, an attempt to overthrow Fidel Castro's government that collapsed within days and became a lasting symbol of US failure in Cuba. Everything since — decades of economic embargo, diplomatic freezes, brief thaws — happened without direct military strikes. This breaks that pattern, and it came after months of the US publicly threatening Cuba over issues including its government's alleged military cooperation with countries like Russia and Venezuela.",
+              "The United Nations has already weighed in, and not favorably. Secretary-General António Guterres, the UN's top official, condemned the strikes as a violation of international law — specifically the principle that countries cannot simply bomb each other without legal justification like self-defense or UN authorization. The US hasn't offered a detailed legal justification beyond saying the strikes were 'limited' and aimed at weapons systems, which raises a live question journalists and legal experts are asking: limited in scope doesn't necessarily mean legal.",
+              "Here's where the story gets murkier. Trump claims that Secretary of State Marco Rubio has already delivered US 'terms' to Cuban officials — implying some kind of negotiation or ultimatum is underway. But Cuba's Deputy Foreign Minister, Carlos Fernández de Cossío, flatly denies this, saying Havana and Washington are not currently negotiating anything. Two governments are describing the same moment in completely contradictory ways, and outside observers can't easily verify which account is accurate, or whether both sides are shading the truth for their own domestic audiences.",
+              "Meanwhile, the visible reality on Cuban streets has changed. Soldiers are patrolling Havana, tanks are stationed at Revolution Square — a central plaza used for major political rallies and government events — and at least one person has been injured amid the unrest. Whether this show of military force is meant to reassure Cubans that their government can defend them, or whether it signals Havana fears further strikes, is itself disputed."
+            ]
+          },
+          "why_it_matters": {
+            "en": "This is a rare case of direct US military action against a country right in its own hemisphere, and it raises a question that outlasts Cuba itself: how much can a president do militarily before Congress, the public, or the rest of the world get a real say? Whatever happens next between Washington and Havana will become a reference point the next time a president claims a strike was 'limited' enough not to need full debate."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "War Powers notification"
+              },
+              "def": {
+                "en": "A legal requirement that the US president tell Congress within a set time after ordering military action and explain the reasons for it."
+              }
+            },
+            {
+              "term": {
+                "en": "Bay of Pigs invasion"
+              },
+              "def": {
+                "en": "A 1961 US-backed attempt by Cuban exiles to overthrow Fidel Castro's government, which failed within days and became a lasting embarrassment for US policy toward Cuba."
+              }
+            },
+            {
+              "term": {
+                "en": "Violation of international law"
+              },
+              "def": {
+                "en": "A term for actions, like unauthorized strikes on another country, that break rules most nations have agreed to follow, such as not using force without self-defense or UN approval."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should a president be allowed to order strikes like this and only explain them to Congress afterward, rather than getting approval first?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Act first, explain after"
+                  },
+                  "points": {
+                    "en": [
+                      "Fast-moving threats, like weapons systems being built or moved, may not wait for lengthy congressional debate.",
+                      "The president is given command of the military partly because war-making sometimes requires secrecy that large legislative bodies can't guarantee.",
+                      "Requiring advance approval for every strike could hand adversaries a preview of US plans, reducing the strikes' effectiveness entirely."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Congress first, always"
+                  },
+                  "points": {
+                    "en": [
+                      "War and its consequences are paid for by the public, through lives and money, and representatives elected by that public should weigh in before, not after.",
+                      "History offers examples where presidents called actions 'limited' at the start and they grew into far longer conflicts Congress never approved.",
+                      "Notifying Congress after the fact turns oversight into a formality rather than a genuine check on executive power."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If a strike genuinely avoids civilian casualties and targets only weapons systems, does that make it acceptable even if international bodies call it illegal?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Precision can justify it"
+                  },
+                  "points": {
+                    "en": [
+                      "A strike that avoids civilian harm and narrowly targets military capability is meaningfully different from indiscriminate warfare, and treating them identically ignores that difference.",
+                      "Legal frameworks written decades ago may not anticipate today's threats, like drone weapons systems, which some countries argue justifies updated interpretations of self-defense.",
+                      "Waiting for unanimous international approval can let dangerous capabilities keep developing while diplomatic bodies debate."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Legality isn't optional"
+                  },
+                  "points": {
+                    "en": [
+                      "International law exists precisely so that powerful countries can't decide unilaterally when force is acceptable against weaker ones.",
+                      "Calling a strike 'limited' is the country's own description, not a neutral legal finding, and self-assessment is an obvious conflict of interest.",
+                      "If precision excuses illegality, virtually any strike could be justified by insisting afterward that it was careful and narrow."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "tech",
+      "region": "US",
+      "source": {
+        "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+        "publisher": "NBC News (Reuters)",
+        "url": "https://www.nbcnews.com/politics/national-security/weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-rcna617096"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "AI advances could weaken internet encryption, US agencies warn"
+          },
+          "summary": {
+            "en": "Explains the broader US government concern, beyond just the NSA, about AI's potential to break widely used encryption, giving context for why this warning matters."
+          },
+          "publisher": "CNN",
+          "url": "https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "The NSA's latest warning suggests some encryption attacks may be within reach"
+          },
+          "summary": {
+            "en": "Analyzes how close AI-assisted attacks on these specific algorithms might actually be, pushing past the announcement into what it means for real-world security."
+          },
+          "publisher": "Axios",
+          "url": "https://www.axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats"
+        },
+        {
+          "title": {
+            "en": "NSA identifies cryptographic algorithms vulnerable to AI"
+          },
+          "summary": {
+            "en": "A policy-focused account of the warning that covers the agency's recommended next steps for affected organizations."
+          },
+          "publisher": "The Hill",
+          "url": "https://thehill.com/policy/technology/6309727-nsa-warns-ai-encryption-risks/"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Secret Codes Get an Upgrade: The US Names the Locks That AI Might Crack"
+          },
+          "hook": {
+            "en": "On December 30, a US spy agency called the NSA published a list of digital locks — called encryption — that it thinks smart computers called AI could soon pick open. These locks are used to keep messages, bank accounts, and computer systems safe all over the world. The NSA is telling everyone to switch to stronger locks quickly, before anyone tries to break in."
+          },
+          "story": {
+            "en": [
+              "Imagine every message you send online is locked in a box. The key that locks and unlocks that box is called encryption. For years, some of these locks were thought to be unbreakable, even by powerful computers.",
+              "The NSA is a US government agency whose job is to protect secrets and watch for danger. On December 30, it named four specific types of locks it now thinks are weak. It says AI — computer programs that can learn and solve problems fast — might be able to pick these locks.",
+              "This isn't the first warning. Four weeks earlier, on December 2, the NSA said something scary was happening to encryption, but didn't say which locks were in danger. That vague warning worried computer security experts everywhere, because nobody knew what to fix.",
+              "Now the NSA has finally named the weak locks. But experts don't agree on how fast everyone needs to change them. Some think AI could break these locks very soon. Others think it will take much longer, and there's time to switch carefully."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Every time you play an online game, send a message, or your parents check the bank account online, these locks are working in the background to keep things private. If the locks those systems use turn out to be weak, it could eventually affect apps and websites people use every day, not just spies and governments."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Encryption"
+              },
+              "def": {
+                "en": "A way of scrambling information into a secret code so only someone with the right key can read it."
+              }
+            },
+            {
+              "term": {
+                "en": "NSA"
+              },
+              "def": {
+                "en": "A US government agency that protects secrets and watches for digital dangers."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Was it right for the NSA to publicly name the weak locks, even though it might help hackers find them faster?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, tell everyone"
+                  },
+                  "points": {
+                    "en": [
+                      "If people don't know which locks are weak, they can't fix them in time.",
+                      "Companies and governments everywhere use these locks, so everyone deserves a fair warning.",
+                      "Secrets like this tend to leak out eventually anyway, so being honest first is safer."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, keep it quiet"
+                  },
+                  "points": {
+                    "en": [
+                      "Announcing the weak locks also tells bad actors exactly where to attack first.",
+                      "Some organizations can't switch to new locks fast enough, leaving them exposed right when attackers know where to look.",
+                      "A quieter warning might have given more time to fix things before criminals noticed."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "If AI might be smart enough to break secret codes, should people trust computers less with their biggest secrets?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, be more careful"
+                  },
+                  "points": {
+                    "en": [
+                      "If AI can break codes, maybe it shouldn't be the only thing guarding them either.",
+                      "Relying completely on machines means one clever program could unlock many secrets at once.",
+                      "People might feel safer knowing a human also checks on the most important secrets."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, trust can continue"
+                  },
+                  "points": {
+                    "en": [
+                      "The locks are being upgraded specifically to stay ahead of AI, so it's the old locks that are the problem, not computers themselves.",
+                      "Computers have always helped keep secrets safe, and this is simply an upgrade, not a reason to stop trusting them.",
+                      "Avoiding computers completely would make everyday things like banking and messaging much harder and slower for everyone."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "America's Top Code-Breaking Agency Says AI Has Made Some Locks Pickable"
+          },
+          "hook": {
+            "en": "On December 30, the US National Security Agency (NSA) published a specific list of encryption methods it now considers breakable with the help of artificial intelligence. It's an unusual move: spy agencies rarely tell the world exactly which digital locks have gone weak, because that information is useful to everyone, including attackers. The announcement followed a vaguer warning four weeks earlier that had already rattled security experts without telling them what to actually worry about."
+          },
+          "story": {
+            "en": [
+              "Encryption is the math that keeps your messages, bank details, and passwords unreadable to anyone except the intended recipient. It works by turning information into scrambled nonsense using a mathematical problem that's easy to solve one way and brutally hard to solve the other way — like it being trivial to mix paint colors together but nearly impossible to separate them back out. For decades, certain math problems have been considered hard enough that breaking them would take ordinary computers longer than the age of the universe. The NSA's announcement says that assumption no longer holds for a specific set of older systems.",
+              "The agency named four targets: the Digital Signature Algorithm (DSA), which is used to prove a digital message genuinely came from whoever claims to have sent it; older versions of Diffie-Hellman key exchange, a method two people use to agree on a shared secret code over a public, watched connection; and two forms of elliptic curve cryptography, a newer style of encryption based on the geometry of curves rather than simple multiplication, which has mostly been considered very secure until now. Notably, several of these had already been marked as outdated for unrelated reasons, but the NSA is saying AI adds a new and more urgent reason to drop them.",
+              "This detailed list matters partly because of what came before it. On December 2, the NSA had said only that AI companies had found a 'significant threat' to encryption, without saying which encryption or how serious the threat really was. That vagueness spread anxiety through security teams worldwide, who had no way to know whether their own systems were affected. The December 30 announcement was, in effect, the agency finally showing its work — though it still hasn't published the technical details of how AI is supposedly breaking these systems, which some researchers say makes the warning hard to independently verify.",
+              "What isn't in dispute is that this is the first time a major government agency has publicly tied specific, named cryptographic standards to a new AI-based weakness. What is in dispute is how worried to be right now. Some cryptographers argue that if the NSA is naming names, the threat is probably already further along than the public announcement suggests, and organizations using these systems should migrate immediately. Others point out that proving a mathematical weakness exists in theory is very different from building a practical attack that works in reasonable time with real-world computers, and that AI tools announced with fanfare have sometimes underdelivered once other researchers tried to reproduce the results.",
+              "Because these encryption methods aren't just used inside the United States — they sit underneath banking systems, messaging apps, websites, and government networks across the world — a change in how trustworthy they're considered has consequences well beyond American borders. Companies and governments everywhere now have to decide how quickly, and at what cost, to switch their systems to newer alternatives, long before most of them had planned to."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Almost everything you do online — messaging friends, paying for something, logging into an app — depends on encryption working the way everyone assumes it does. If the codes protecting that traffic turn out to be crackable, it's not abstract: it's your accounts, your money, and your private conversations that become exposed, which is why governments and companies are racing to respond even before all the details are public."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Encryption"
+              },
+              "def": {
+                "en": "A way of scrambling information using math so that only someone with the right key can turn it back into something readable."
+              }
+            },
+            {
+              "term": {
+                "en": "Diffie-Hellman key exchange"
+              },
+              "def": {
+                "en": "A method that lets two people agree on a shared secret code over a connection that others might be watching, without ever sending the secret itself."
+              }
+            },
+            {
+              "term": {
+                "en": "Elliptic curve cryptography"
+              },
+              "def": {
+                "en": "A modern style of encryption based on the geometry of mathematical curves, generally considered strong until this announcement raised doubts about some versions of it."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the NSA have published the exact list of broken encryption methods immediately, or waited until safer replacements were ready everywhere?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Publish now"
+                  },
+                  "points": {
+                    "en": [
+                      "Organizations can't fix a problem they don't know they have, so withholding specifics just leaves everyone exposed longer.",
+                      "Attackers sophisticated enough to exploit this weakness likely already know or will soon figure it out anyway, so secrecy mainly disadvantages defenders.",
+                      "Public pressure is often the only thing that makes large companies move quickly on expensive security upgrades."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Warn quietly first"
+                  },
+                  "points": {
+                    "en": [
+                      "Announcing a specific weakness before fixes are widely deployed hands attackers a precise roadmap while most victims are still unprotected.",
+                      "A staged, private rollout to critical infrastructure and governments first would reduce the window where bad actors have an advantage.",
+                      "Public panic can cause rushed, poorly tested migrations that create new vulnerabilities of their own."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the public trust a spy agency's warnings about encryption weaknesses, given that the same agency's job includes breaking other countries' encryption?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Trust the warning"
+                  },
+                  "points": {
+                    "en": [
+                      "The NSA has unmatched expertise and resources for detecting cryptographic weaknesses, so it's often first to spot real problems.",
+                      "If the agency wanted to exploit a weakness secretly, announcing it publicly would work against its own interests, which suggests the warning is genuine.",
+                      "Ignoring a credible technical warning out of general suspicion leaves real vulnerabilities unaddressed."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Be skeptical"
+                  },
+                  "points": {
+                    "en": [
+                      "The NSA has a documented history of weakening encryption standards to make its own surveillance easier, which makes its motives for any announcement worth questioning.",
+                      "An agency that benefits from broken encryption elsewhere has an incentive to encourage migrations that happen to suit its own codebreaking tools.",
+                      "Without published technical proof of the AI attack method, outside experts have no way to confirm the threat is as described."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+        "publisher": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Fed minutes detail debate over size and pace of future rate increases"
+          },
+          "summary": {
+            "en": "A Reuters account of the internal disagreement among Fed officials about whether to move in quarter-point or half-point steps, adding detail on the debate behind the headline numbers."
+          },
+          "publisher": "Yahoo Finance (Reuters)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/fed-minutes-detail-debate-over-110136021.html"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Stock market today: Dow, S&P 500, Nasdaq fall as Fed minutes bolster chances of multiple 2027 rate hikes"
+          },
+          "summary": {
+            "en": "Tracks how markets actually reacted on the day the minutes came out, showing the real-world financial consequence of the Fed's hawkish signal."
+          },
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "America's Money Bosses Say Borrowing Will Cost More Next Year"
+          },
+          "hook": {
+            "en": "A group called the Federal Reserve runs the United States' money system. This week, they shared notes from a recent meeting. The notes show they are worried about prices staying too high, and that they plan to make borrowing money more expensive again soon. When people heard this, the stock market dropped that same day."
+          },
+          "story": {
+            "en": [
+              "Imagine if a big machine controlled how expensive it was for everyone in America to borrow money — money for houses, cars, or credit cards. That machine is basically the Federal Reserve, sometimes just called 'the Fed.'",
+              "Right now, prices for things like food and gas have been going up faster than the Fed wants. To slow that down, the Fed makes borrowing money cost more. They just did this again, raising what's called the 'interest rate' by a small step.",
+              "Some of the people at the Fed wanted to take a bigger step instead of a small one. They didn't get their way this time, but the notes show almost everyone agrees more increases are coming, maybe stretching all the way into 2027.",
+              "When investors heard this news, many got nervous that borrowing will stay expensive for a long time. That's part of why stock prices — little pieces of ownership in companies — dropped on the same day the notes came out."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If your family ever borrows money — like for a house or a car — this decision affects how much extra they'll have to pay back. It also affects businesses, which might grow slower or hire fewer people when borrowing is expensive, something that can touch jobs and prices you notice at the store."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Federal Reserve"
+              },
+              "def": {
+                "en": "The Federal Reserve is the organization in charge of America's money system, deciding how expensive it is to borrow money across the whole country."
+              }
+            },
+            {
+              "term": {
+                "en": "Interest rate"
+              },
+              "def": {
+                "en": "An interest rate is the extra money you have to pay back when you borrow money, almost like a rental fee for using someone else's cash."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it fair that a small group of people can decide something that affects how much everyone in the country pays to borrow money?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it's fair"
+                  },
+                  "points": {
+                    "en": [
+                      "Someone needs to make these big decisions, and experts who study money all day are better at it than everyone guessing on their own.",
+                      "If every person tried to decide this for themselves, the money system would be confusing and unfair in different ways.",
+                      "The group includes many different people working together, not just one person deciding alone."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, it's not fair"
+                  },
+                  "points": {
+                    "en": [
+                      "The choices this small group makes affect millions of people who never got to vote on who joined that group.",
+                      "Regular families feel the effects directly, like higher payments, while the people deciding may not feel the same pinch.",
+                      "Big decisions that touch everyone's life might work better if more voices were part of making them."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When fixing a problem like rising prices, is it better to take small slow steps or bigger faster ones?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Small and slow is better"
+                  },
+                  "points": {
+                    "en": [
+                      "Slow steps let you watch what happens and change your plan if something unexpected occurs.",
+                      "Big sudden changes can shock people and businesses, making things harder all at once.",
+                      "It's easier to fix a small mistake than a big one."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Big and fast is better"
+                  },
+                  "points": {
+                    "en": [
+                      "If the problem is serious, small steps might not work quickly enough to truly fix it.",
+                      "Waiting too long with tiny steps could let the problem get even bigger and harder to solve.",
+                      "Sometimes being bold early saves more trouble than being cautious for a long time."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Fed Officials Can't Agree How Hard to Hit the Brakes on Inflation — Markets Don't Like the Uncertainty"
+          },
+          "hook": {
+            "en": "On Wednesday, the Federal Reserve — the US central bank — released notes from its latest meeting showing officials are still worried about inflation and think more interest-rate hikes are coming. Some wanted a bigger hike than the group ultimately chose, and stock markets fell the same day as investors absorbed the news."
+          },
+          "story": {
+            "en": [
+              "Every six weeks or so, a group of senior officials at the Federal Reserve meets behind closed doors to decide what to do about interest rates — essentially, how expensive it should be to borrow money in the United States. Three weeks after each meeting, they publish detailed minutes: a record of what was argued, who disagreed with whom, and why. Wednesday's release covered the meeting where they raised their key rate by a quarter of a percentage point, known in finance as 25 \"basis points\" (100 basis points make up one percentage point, so this is a small, standard-sized move).",
+              "The minutes revealed something more interesting than the decision itself: a couple of officials actually wanted to go bigger, pushing for a half-point hike instead. They were outvoted, but the committee's language afterward was unmistakably hawkish — a term traders use for officials leaning toward tighter money and higher rates, as opposed to \"dovish\" officials who favor looser policy. Almost everyone on the committee agreed that, based on how the economy looks right now, more rate increases will probably be necessary before inflation is under control.",
+              "This matters well beyond Wall Street trading floors. The rate the Fed sets — called the federal funds rate — ripples out into mortgage rates, car loans, credit card interest, and the cost of loans businesses take out to expand or hire. When the Fed signals more hikes are coming, banks and lenders adjust their own rates in anticipation, often before the Fed has even acted. A family shopping for a house, or a small business owner financing new equipment, feels this almost immediately.",
+              "Stock markets reacted badly within hours of the minutes going public. The Dow Jones Industrial Average, the S&P 500, and the Nasdaq — the three most-watched measures of US stock performance — all dropped as investors recalculated how many more hikes might be coming, some pricing in increases stretching out through 2027. Higher rates make borrowing more expensive for companies too, which squeezes profits, and they make safer investments like government bonds more attractive compared to stocks, pulling money out of the market.",
+              "What isn't settled, even among the Fed's own officials, is the pace and size of what comes next. Most members favor a slow, measured approach — small hikes, spaced out, watching how the economy responds each time. A smaller group thinks that's too cautious and wants faster, bigger moves now, arguing that half-measures just prolong the pain of high inflation. Both camps agree on the destination; they disagree sharply on how fast to get there and how much collateral damage is acceptable along the way."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you've noticed grocery prices climbing or heard parents mention mortgage payments going up, this is the machinery behind it — a handful of officials deciding, meeting by meeting, how expensive it is for everyone to borrow money. The choices made now will still be shaping loan rates, job markets, and prices years from now, right around when today's teenagers start taking out their first loans or credit cards."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Federal Reserve"
+              },
+              "def": {
+                "en": "The central bank of the United States, responsible for setting interest rates and managing the money supply to keep prices stable and employment healthy."
+              }
+            },
+            {
+              "term": {
+                "en": "Basis point"
+              },
+              "def": {
+                "en": "A unit equal to one-hundredth of a percentage point, used to describe small changes in interest rates with precision."
+              }
+            },
+            {
+              "term": {
+                "en": "Hawkish"
+              },
+              "def": {
+                "en": "Describes an economic policymaker who favors higher interest rates to fight inflation, even at the risk of slowing the economy."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When inflation is a problem, should a central bank raise rates fast and hard, or slowly and cautiously?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Move fast"
+                  },
+                  "points": {
+                    "en": [
+                      "Acting decisively early can stop inflation from becoming embedded in people's expectations, which makes it much harder to remove later.",
+                      "Half-measures that drag out the process mean households suffer high prices for longer, which is its own kind of damage.",
+                      "A credible, aggressive response can actually restore confidence faster, since markets trust a bank that looks serious."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Move gradually"
+                  },
+                  "points": {
+                    "en": [
+                      "Interest rate changes take months to fully affect the economy, so moving too fast risks overshooting and causing an unnecessary recession.",
+                      "A slower pace lets officials watch incoming data and adjust, rather than committing to a path that might prove wrong.",
+                      "Sudden large hikes can shock markets and borrowers, causing job losses and business failures that a gradual approach would avoid."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Is it a problem that unelected officials, rather than voters or elected politicians, make decisions that affect almost everyone's mortgage and loan payments?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Independence is necessary"
+                  },
+                  "points": {
+                    "en": [
+                      "Politicians face pressure to keep rates low before elections even when the economy needs tightening, which can make inflation worse over time.",
+                      "Technical decisions about interest rates require economic expertise that takes years to develop, not a popularity contest every few years.",
+                      "Central bank independence has historically correlated with lower and more stable inflation across many countries."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Accountability matters more"
+                  },
+                  "points": {
+                    "en": [
+                      "These decisions directly shape whether ordinary families can afford homes, cars, and debt, which is exactly the kind of consequence democracies are supposed to let people vote on.",
+                      "A small, unelected committee operating behind closed doors has enormous power with very little direct public input or recourse.",
+                      "When hikes cause job losses or business failures, the people who bear the cost had no say in the decision that caused it."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
