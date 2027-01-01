@@ -1,0 +1,799 @@
+{
+  "date": "2027-01-01",
+  "window": {
+    "start": "2026-12-31T12:00:00-07:00",
+    "end": "2027-01-01T12:00:00-07:00",
+    "label": {
+      "en": "News from Thursday 12:00 PM to Friday 12:00 PM MST"
+    }
+  },
+  "generated_at": "2027-01-01T12:09:20-07:00",
+  "generator": "claude-sonnet-5 (research + skeleton + 2 bands x 3 stories)",
+  "settings": {
+    "stories_per_day": 3,
+    "categories": [
+      "politics",
+      "society",
+      "business",
+      "tech",
+      "science"
+    ],
+    "regions": [
+      "US",
+      "CN",
+      "GLOBAL"
+    ],
+    "bands": [
+      "primary",
+      "secondary"
+    ],
+    "languages": [
+      "en"
+    ],
+    "timezone": "America/Vancouver",
+    "hour": 12
+  },
+  "stories": [
+    {
+      "rank": 1,
+      "category": "politics",
+      "region": "US",
+      "source": {
+        "title": "How the new GOP minority leaders plan to navigate the Democratic majority",
+        "publisher": "Washington Post",
+        "url": "https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Democrats nominate Hakeem Jeffries to become House speaker, a historic first"
+          },
+          "summary": {
+            "en": "Explains how Jeffries secured his party's nomination and what it would mean for him to become the first Black Speaker of the House. Useful context on the person who would hold the chamber's top job."
+          },
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/democrats-nominate-hakeem-jeffries-to-become-house-speaker-a-historic-first"
+        },
+        {
+          "title": {
+            "en": "What to expect from the 120th Congress starting in January, led by Democrats"
+          },
+          "summary": {
+            "en": "Lays out the legislative priorities and likely fights facing the new Democratic majority. Good grounding for what comes after the swearing-in."
+          },
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/what-to-expect-from-the-120th-congress-starting-in-january-led-by-democrats"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics"
+          },
+          "summary": {
+            "en": "Looks ahead at how a Democratic House might clash with or constrain the Trump White House through 2027. Frames the bigger political stakes of the power shift."
+          },
+          "publisher": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "America Gets a New Team to Run Half of Congress"
+          },
+          "hook": {
+            "en": "On January 3rd, a brand new group of lawmakers takes charge of the U.S. House of Representatives. The House just flipped from one political party to another, and it's one of the biggest swings in decades. A congressman named Hakeem Jeffries is about to become Speaker of the House — the first Black person ever to hold that job."
+          },
+          "story": {
+            "en": [
+              "The U.S. Congress is split into two parts: the House and the Senate. Imagine a classroom with 435 chairs. That's how many seats are in the House. Every two years, people across the country vote to fill those chairs.",
+              "This time, the Democratic Party won far more chairs than the Republican Party did. That's a big change from before, when Republicans were in charge. Winning so many extra seats is rare — it hasn't happened this much in a long time.",
+              "Because Democrats now have the most seats, they get to pick the Speaker of the House, the person who runs the whole House and decides what gets voted on. That person will be Hakeem Jeffries, and he'll be the first Black Speaker in American history.",
+              "Republicans didn't disappear, though. They still control the Senate, led by John Thune, and Jim Jordan will lead House Republicans from the smaller side. For the next two years, these two teams will argue, negotiate, and sometimes clash with President Trump over what new laws get made."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Congress decides things that touch your everyday life, like how much money schools get or what rules companies have to follow. When control switches like this, the kinds of laws being proposed can change a lot, even if nothing happens overnight. It also matters because a huge number of people voted to make this change happen, showing how much power regular voters have."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Congress"
+              },
+              "def": {
+                "en": "The part of the U.S. government that makes laws, made up of two groups called the House and the Senate."
+              }
+            },
+            {
+              "term": {
+                "en": "Speaker of the House"
+              },
+              "def": {
+                "en": "The leader of the House of Representatives, chosen by whichever party has the most seats there."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Is it better when power switches between parties often, or when one side stays in charge for a long time?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Switching is better"
+                  },
+                  "points": {
+                    "en": [
+                      "New leaders bring fresh ideas and notice problems the old leaders missed.",
+                      "If one side never loses, they might stop listening to what people actually want.",
+                      "Voters get a real say, and that keeps leaders working hard to earn trust."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Staying the same is better"
+                  },
+                  "points": {
+                    "en": [
+                      "Big projects, like building roads or fixing schools, take years to finish properly.",
+                      "Constant changes can be confusing and slow everything down.",
+                      "A team that's been in charge a while already knows how things work."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Does it matter that someone is the very first person like them to get an important job?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, it matters"
+                  },
+                  "points": {
+                    "en": [
+                      "It shows kids that a door some thought was closed to them is actually open.",
+                      "It proves that old unfair barriers can change over time.",
+                      "People remember these moments as turning points in history."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "It shouldn't matter"
+                  },
+                  "points": {
+                    "en": [
+                      "What really counts is whether the person does the job well, not who they are.",
+                      "Focusing too much on 'firsts' can feel like it's more about image than results.",
+                      "Every leader should be judged the same way, no matter what group they belong to."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "Hakeem Jeffries Set to Become First Black Speaker as Democrats Retake the House"
+          },
+          "hook": {
+            "en": "In January, a new Congress takes over in Washington, and for the first time since 2023, Democrats will control the House of Representatives. Rep. Hakeem Jeffries of New York is on track to be elected Speaker of the House, the chamber's top job and the highest-ranking elected Black official in American history. Republicans, who lost the House but kept the Senate, are now figuring out how to operate as the opposition in one chamber while still running the other."
+          },
+          "story": {
+            "en": [
+              "On January 3, 2027, the 120th Congress will be sworn in, and the first order of business in the House of Representatives will be electing a Speaker. Because Democrats won what's being described as one of their largest House majorities in decades, that vote is essentially a formality: Hakeem Jeffries, the current Democratic leader, is positioned to win it and become the first Black Speaker in the chamber's 230-plus-year history.",
+              "The Speaker isn't just a ceremonial title. Whoever holds it decides which bills come up for a vote, controls the flow of debate, and is second in the presidential line of succession after the vice president. For the next two years, Jeffries will effectively set the House's agenda, which matters enormously for how much of President Trump's legislative program can pass and how aggressively the chamber investigates his administration.",
+              "That second part is the real story here. The House alone can open investigations, issue subpoenas demanding documents or testimony, and hold officials in contempt if they refuse to cooperate — tools a Republican-controlled House has had no interest in using against a Republican president. A Democratic majority changes that calculation entirely, giving the opposition party real leverage to scrutinize the executive branch even without controlling the Senate or the presidency.",
+              "But leverage isn't the same as power to pass laws. The Senate remains under Republican control, led by Majority Leader John Thune, and any bill Jeffries' House passes still has to clear that chamber and then survive a possible presidential veto. On the House Republican side, Jim Jordan is expected to lead his party as it adjusts to being in the minority — a role reversal after years of Republicans holding the gavel. This split arrangement, where one party controls one chamber and the opposing party controls the other, is called divided government, and it historically produces gridlock on big legislation while shifting the real action toward oversight and investigations.",
+              "Analysts are genuinely split on what this will mean in practice. Some argue that a historically large majority gives Jeffries real room to maneuver, pass targeted bills that force Senate Republicans into uncomfortable votes, and use investigative powers to shape the political narrative heading into the next election. Others point out that narrow margins in recent Congresses have repeatedly produced chaos and stalemate regardless of party, and that a Republican Senate and White House mean most Democratic priorities will die long before they become law, leaving investigations as the main visible output of the next two years."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Whoever controls the House decides which stories get investigated, which laws even get a vote, and how much scrutiny a president faces — all of which shapes news you'll be reading about for the next two years. It's also a reminder that American government is built to make sharing power between rival parties normal, even awkward, rather than something to be avoided."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Speaker of the House"
+              },
+              "def": {
+                "en": "The elected leader of the House of Representatives, who controls which bills get voted on and is second in line to become president if something happens to the president and vice president."
+              }
+            },
+            {
+              "term": {
+                "en": "Divided government"
+              },
+              "def": {
+                "en": "A situation where one political party controls one part of government (like the House) while a rival party controls another part (like the Senate or presidency), often making it harder to pass new laws."
+              }
+            },
+            {
+              "term": {
+                "en": "Subpoena"
+              },
+              "def": {
+                "en": "A legal order from Congress demanding that someone hand over documents or testify, which is one of the main tools lawmakers use to investigate the executive branch."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the new Democratic House prioritize investigating the Trump administration, or focus its energy on trying to pass legislation despite a Republican Senate?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Investigate aggressively"
+                  },
+                  "points": {
+                    "en": [
+                      "Oversight is one of the only real powers the House has when the Senate and presidency belong to the other party, so using it fully makes practical sense.",
+                      "Holding an administration accountable through hearings and subpoenas is a core constitutional function of Congress, not a political stunt.",
+                      "Voters gave Democrats a large majority partly as a check on the president, and not using that mandate would waste the reason they were elected."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Focus on legislating"
+                  },
+                  "points": {
+                    "en": [
+                      "Investigations that go nowhere because the Senate won't act can look like political theater and erode public trust in Congress generally.",
+                      "Passing even narrow, practical bills shows voters the majority can govern, which matters more for reelection than headline-grabbing hearings.",
+                      "Heavy investigation can consume staff time and political capital that might otherwise go toward solving problems that actually affect people's lives."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Does it matter that Hakeem Jeffries would be the first Black Speaker, or should who fills the role matter less than what the House actually does with its power?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "The history matters"
+                  },
+                  "points": {
+                    "en": [
+                      "Representation in the highest offices signals to millions of people that those positions are genuinely open to them, which has real effects on participation and ambition.",
+                      "Firsts like this mark a measurable, concrete change in who holds power in a country with a long history of excluding Black Americans from it.",
+                      "Symbolic milestones and substantive governing aren't in competition — a Speaker can make history and still be judged on performance."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Focus on outcomes, not identity"
+                  },
+                  "points": {
+                    "en": [
+                      "Two years from now, voters will judge the House on what laws passed, what got investigated, and what changed — not on the Speaker's biography.",
+                      "Over-emphasizing identity can distract from holding leaders accountable for their actual decisions and effectiveness in the job.",
+                      "Framing politics around firsts risks reducing a complex legislative record to a single headline that doesn't capture whether the majority actually delivered."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 2,
+      "category": "society",
+      "region": "US",
+      "source": {
+        "title": "Floods, mudslides and a tornado: New Year's storms cause chaos across California",
+        "publisher": "France 24",
+        "url": "https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Major winter storm brings a wet and snowy New Year to California"
+          },
+          "summary": {
+            "en": "Describes the buildup of the storm system before New Year's Eve, including snow in higher elevations alongside the rain and flooding. Helps explain why the storm was so unusually powerful."
+          },
+          "publisher": "NPR",
+          "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
+        },
+        {
+          "title": {
+            "en": "Body recovered in California storms; alerts blanket most of state"
+          },
+          "summary": {
+            "en": "Reports the recovery of a body during the storms and details the extent of weather alerts covering nearly the entire state. Adds the human-cost angle missing from broader storm overviews."
+          },
+          "publisher": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/31/california-storms-body-recovered/6241798745038"
+        }
+      ],
+      "further": [],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Giant Storm Floods California Right As The New Year Begins"
+          },
+          "hook": {
+            "en": "A huge storm slammed into California over New Year's and did not stop for days. It flooded streets, sent mud sliding down hillsides, and even spun up a tornado. One person died, and many families had to leave their homes."
+          },
+          "story": {
+            "en": [
+              "Picture the biggest rainstorm you have ever seen, then make it last for days without stopping. That is what hit California, a state on the west coast of the United States, right as people were ringing in the new year.",
+              "Rivers rose so high and hillsides got so wet and loose that officials told whole neighborhoods to pack up and leave before it got dangerous. That is called an evacuation. Mud slid down hills onto roads and houses. In at least one place, a tornado even touched down, which is rare for California.",
+              "The storm was so wild it even messed with New Year's Day celebrations in Los Angeles, including parts of the famous Rose Parade, where giant flower-covered floats usually roll down the street in sunshine.",
+              "Sadly, one person did not survive the storms. Millions of people across the state were under weather warnings, and officials were still checking how much damage was done as the flooding continued into the new year."
+            ]
+          },
+          "why_it_matters": {
+            "en": "When a storm this big hits, it is not just rain, it is roads you cannot drive on, schools that might close, and families who have to grab their important things and go stay somewhere safer for a while. Storms like this remind us that weather can change ordinary days very fast, and that having a plan for where to go matters."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Evacuation"
+              },
+              "def": {
+                "en": "When people are told to leave their homes right away because it is too dangerous to stay, usually because of flooding, fire, or another emergency."
+              }
+            },
+            {
+              "term": {
+                "en": "El Niño"
+              },
+              "def": {
+                "en": "A natural change in ocean temperatures in the Pacific Ocean that can make storms in places like California stronger and wetter than usual."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "If a storm is coming but you are not sure how bad it will really be, should your family leave home just in case, or wait and see?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Leave early, just in case"
+                  },
+                  "points": {
+                    "en": [
+                      "If you wait too long, roads might flood and you cannot leave safely at all.",
+                      "Leaving early means you are not rushing or scared in the dark.",
+                      "It is easier to come back home later than to get stuck somewhere dangerous."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait and see first"
+                  },
+                  "points": {
+                    "en": [
+                      "Storms do not always turn out as bad as predicted, so leaving might be for nothing.",
+                      "Leaving home means missing school, work, or pets you cannot easily bring along.",
+                      "Staying lets you protect your house by moving things or blocking water."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a big storm ruins a celebration people worked on for months, like a parade, should it be canceled completely, or changed a little so it still happens?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Cancel it for safety"
+                  },
+                  "points": {
+                    "en": [
+                      "Walking or standing outside in a dangerous storm could hurt people watching or performing.",
+                      "Flooded streets and mud make it hard for floats and marching bands to move safely.",
+                      "Safety matters more than tradition, even for a parade people love."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Change it but keep it going"
+                  },
+                  "points": {
+                    "en": [
+                      "People have worked for months building floats and practicing, and that effort matters too.",
+                      "A shortened or indoor version still lets people celebrate together.",
+                      "Many visitors traveled a long way just to see it, so canceling disappoints a lot of people."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "A Storm Supercharged by El Niño Flooded California Over New Year's — and Shut Down the Rose Parade"
+          },
+          "hook": {
+            "en": "A powerful storm system pounded California from New Year's Eve into New Year's Day 2027, dumping enough rain to trigger flash floods, mudslides and even a tornado. Whole communities were ordered to evacuate as rivers rose and hillsides gave way, at least one person died, and Los Angeles's famous New Year celebrations — including events tied to the Rose Parade — were thrown into disarray. Weather warnings covered nearly the entire state, and officials said the danger wasn't over as the new year began."
+          },
+          "story": {
+            "en": [
+              "Storms hit California every winter, but this one was different in scale and timing. It arrived over multiple consecutive days rather than blowing through in an afternoon, which matters because ground that's already saturated from the first day of rain can't absorb much more — so the second and third days of a storm often do more damage than the first, even if the rainfall itself isn't heavier. Scientists linked the storm's intensity partly to El Niño, a shift in ocean temperatures across the Pacific that happens every few years and tends to reroute storm tracks, often steering wetter, more energetic weather toward California.",
+              "The damage wasn't limited to rain. A tornado touched down during the storm — rare but not unheard of in California, which usually associates tornadoes with the Midwest rather than the West Coast. Flash floods turned normally dry streets and creek beds into fast-moving water within minutes, which is why they're especially dangerous: unlike a slow-rising river flood, there's often no warning window to react. Mudslides followed on hillsides stripped of vegetation by past wildfires, since burned slopes lose the root systems that normally hold soil in place during heavy rain.",
+              "Local officials issued evacuation orders for several communities as rivers climbed and hillsides began to fail, meaning residents were told to leave before conditions became unsurvivable rather than after. At least one body was recovered during the storms, and authorities cautioned that the final death toll and the full scale of property damage wouldn't be known until flood waters receded and crews could reach areas cut off by washed-out roads.",
+              "The storm's timing gave it an unusually public stage. Los Angeles traditionally hosts major New Year's Eve and New Year's Day events, including festivities connected to the Rose Parade, a televised procession watched by a national audience. Organizers had to contend with the weather disrupting plans that had been set months in advance, a reminder that even heavily planned, well-funded public events answer to conditions nobody can fully control.",
+              "With weather alerts covering most of the state and officials still warning of flood and landslide risk as the new year began, millions of Californians went into January dealing with road closures, power outages and the slower work of assessing what the storm had actually cost — in lives, homes and the roads and infrastructure used daily by people far beyond the flooded neighborhoods themselves."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Storms like this aren't a one-off spectacle — California rebuilds in flood plains and on hillsides again and again, and every major storm reopens the question of what's worth rebuilding and where. If you've ever watched a parade, a game, or a concert get cancelled by weather, this is the same tension playing out at a much larger scale: plans made far in advance running straight into a physical world that doesn't negotiate."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "El Niño"
+              },
+              "def": {
+                "en": "A periodic warming of Pacific Ocean waters that shifts global storm patterns and often brings wetter, more intense storms to California."
+              }
+            },
+            {
+              "term": {
+                "en": "Flash flood"
+              },
+              "def": {
+                "en": "A sudden, fast-rising flood that can turn a dry street or creek bed into dangerous moving water within minutes, leaving little time to react."
+              }
+            },
+            {
+              "term": {
+                "en": "Mudslide"
+              },
+              "def": {
+                "en": "A fast-moving flow of mud and debris down a slope, often triggered when heavy rain hits ground — especially hillsides burned by earlier wildfires — that can no longer hold itself together."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When officials issue an evacuation order, should people who refuse to leave face legal penalties, or should leaving remain entirely a personal choice?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Make evacuation mandatory"
+                  },
+                  "points": {
+                    "en": [
+                      "Rescuers are put at serious risk when they have to pull people out of floods or mudslides after the fact, sometimes in conditions too dangerous to attempt safely.",
+                      "One person's decision to stay can tie up emergency resources that are then unavailable for others who need help through no choice of their own.",
+                      "Clear, enforced rules remove the ambiguity that can make people underestimate real danger until it's too late to leave safely."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Leave it to personal choice"
+                  },
+                  "points": {
+                    "en": [
+                      "People have the right to make decisions about their own lives and property, including the decision to accept personal risk.",
+                      "Evacuation orders are sometimes wrong or overcautious, and mandatory enforcement punishes people for judgment calls that turn out reasonable in hindsight.",
+                      "Enforcing evacuation against people's will requires using police or emergency resources for compliance rather than rescue, which can make a crisis worse, not better."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a place floods or slides almost every few years, should communities keep rebuilding there, or should governments push people to relocate permanently?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Keep rebuilding"
+                  },
+                  "points": {
+                    "en": [
+                      "People have deep roots, homes, and livelihoods tied to specific places, and forcing relocation erases communities that have existed for generations.",
+                      "Not every flood or slide is equally severe, and treating every at-risk area as permanently uninhabitable ignores real differences in risk.",
+                      "Relocation is enormously expensive and disruptive, and many families simply can't absorb the cost of starting over somewhere else."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Push for relocation"
+                  },
+                  "points": {
+                    "en": [
+                      "Rebuilding repeatedly in the same high-risk areas means repeatedly spending public money on disaster relief instead of preventing the disaster.",
+                      "Climate patterns like El Niño are making some of these storms more frequent or intense, so past risk levels may understate future risk.",
+                      "Continuing to permit construction in known danger zones puts new residents in harm's way who may not fully grasp the history of the land they're moving onto."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "rank": 3,
+      "category": "business",
+      "region": "US",
+      "source": {
+        "title": "US unemployment claims rise slightly as states recover from system breaches",
+        "publisher": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches"
+      },
+      "background": [
+        {
+          "title": {
+            "en": "Unemployment sites in multiple states blocked by major cyberattacks"
+          },
+          "summary": {
+            "en": "Covers the initial December 9 wave of cyberattacks that took down unemployment-filing systems across more than a dozen states. Establishes the origin of the disruption now affecting claims data."
+          },
+          "publisher": "Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/12/09/unemployment-sites-multiple-states-blocked-by-major-cyberattacks/"
+        },
+        {
+          "title": {
+            "en": "Cyberattacks disrupt unemployment claims and payments. Here's where workers face delays"
+          },
+          "summary": {
+            "en": "Breaks down which states were hit hardest and how long residents have had to wait for benefit payments. Useful for understanding the uneven, state-by-state nature of the recovery."
+          },
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html"
+        }
+      ],
+      "further": [
+        {
+          "title": {
+            "en": "Maryland's unemployment system remains down 4 weeks after cyberattack"
+          },
+          "summary": {
+            "en": "Follows one state's prolonged outage in detail, showing how a single breach can leave a system offline for a month or more. Illustrates the real-world stakes for workers still waiting on benefits."
+          },
+          "publisher": "CBS Baltimore",
+          "url": "https://www.cbsnews.com/baltimore/news/maryland-unemployment-system-still-down-cyberattack/"
+        }
+      ],
+      "videos": [],
+      "versions": {
+        "primary": {
+          "headline": {
+            "en": "Hackers Broke the Computers People Use to Ask for Unemployment Help"
+          },
+          "hook": {
+            "en": "When people lose their jobs in the United States, they can ask the government for some money to help pay bills. In early December, hackers broke into the computer systems that handle these requests in at least 17 states. Some states fixed the problem fast. Others are still stuck, weeks later."
+          },
+          "story": {
+            "en": [
+              "In the first days of December, hackers attacked the computer systems that states use to handle unemployment requests. Think of these systems like a mailbox where people send in a form after losing a job, asking the government for money until they find new work.",
+              "In Mississippi, the system was so broken that not one single person could send in a new form for an entire week. In Maryland, the system was still not fixed four weeks after the attack started.",
+              "Around the same time, new numbers came out showing that 188,000 people across the country filed new unemployment forms in just one week. That's enough people to fill two big football stadiums. About 1.6 million people were still waiting for older requests to be answered - roughly as many people as live in the whole city of Philadelphia.",
+              "Nobody knows exactly who the hackers were or why they chose these systems. What is clear is that when a basic government service breaks, real people waiting for real money feel it for weeks."
+            ]
+          },
+          "why_it_matters": {
+            "en": "Imagine if your school's computer system went down for a month and you couldn't turn in any homework or get your grades, through no fault of your own. That's a bit like what happened to people who lost their jobs and needed money to pay rent or buy food, but couldn't even ask for help because the computers were broken. It shows how much we depend on computer systems working properly, and what happens to real people when they don't."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "jobless claim"
+              },
+              "def": {
+                "en": "A form someone sends to the government asking for money to help pay bills after they lose their job."
+              }
+            },
+            {
+              "term": {
+                "en": "cyberattack"
+              },
+              "def": {
+                "en": "When someone uses a computer to break into or damage another computer system without permission."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "When a government computer system breaks down, should people be allowed to use paper forms instead until it gets fixed?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, offer paper forms"
+                  },
+                  "points": {
+                    "en": [
+                      "People waiting for money to pay rent or buy food shouldn't have to wait weeks through no fault of their own.",
+                      "Paper forms have worked for a long time before computers existed, so they're a proven backup.",
+                      "It isn't fair to punish people for a problem caused by hackers, not by them."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, paper isn't the answer"
+                  },
+                  "points": {
+                    "en": [
+                      "Paper forms can get lost or damaged, and someone still has to type all that information in by hand later.",
+                      "If hackers caused the computer problem, a rushed paper system might have its own safety risks nobody has checked.",
+                      "Training workers and keeping paper systems ready for rare emergencies costs money that could be spent helping people directly instead."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "Should the government always tell people exactly what caused a problem like this right away, even before they know the full story?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Yes, share information immediately"
+                  },
+                  "points": {
+                    "en": [
+                      "People deserve to understand why they suddenly can't get help they're counting on.",
+                      "Telling other states quickly might help them protect their own computer systems in time.",
+                      "Being honest, even with an incomplete answer, helps people trust their government."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "No, wait until it's clearer"
+                  },
+                  "points": {
+                    "en": [
+                      "Early guesses about what happened can turn out to be wrong and cause needless worry.",
+                      "Catching the hackers responsible might require keeping some details secret for a while.",
+                      "If officials share incomplete information too soon, people trying to cause more trouble could use it against them."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "secondary": {
+          "headline": {
+            "en": "A Cyberattack Shut Down Unemployment Systems in 17 States — One Still Hasn't Recovered Four Weeks Later"
+          },
+          "hook": {
+            "en": "Just before the new year, the US government released its weekly count of new unemployment claims, and it ticked up to 188,000 — about 6,000 more than the week before. The number went up because a wave of cyberattacks beginning December 9 knocked out the computer systems that people use to apply for unemployment benefits in at least 17 states. In Mississippi, the system was so broken that the state recorded zero new claims that week — not because no one lost a job, but because no one could file. In Maryland, the system was reportedly still down four weeks after the attack started."
+          },
+          "story": {
+            "en": [
+              "Every Thursday, the US Department of Labor publishes a number that economists watch closely: how many people filed new claims for unemployment benefits in the previous week. It's a quick pulse check on the job market, because a sudden jump usually means layoffs are rising somewhere. The latest reading, 188,000, is still a historically low number — nothing close to a recession signal on its own — but the 6,000 increase, combined with continuing claims (people who are still receiving benefits week after week, which sat near 1.6 million) hints that it's taking slightly longer for laid-off workers to find new jobs.",
+              "But this particular week's numbers came with an asterisk. Starting December 9, a wave of cyberattacks hit the computer systems that state governments use to let people file unemployment claims — the websites and phone systems where someone who just lost a job logs in, enters their information, and starts the process of getting a weekly check. At least 17 states were affected. When a state's filing system goes down, people don't stop losing their jobs; they just can't tell anyone about it yet.",
+              "Mississippi is the starkest example: the state recorded zero new unemployment claims that week, not because its job market was suddenly perfect, but because its system was completely offline and nobody could file anything. Maryland's case shows the other half of the problem — how long this can drag on. Reports say its system was still down four weeks after the initial breach, meaning people who lost jobs in early December may have gone roughly a month without being able to apply for the benefit that exists specifically to get them through a gap like this.",
+              "Part of why this could hit so many states at once is how the unemployment insurance system is built in the US. It isn't one national program with one computer system; it's a patchwork of 50 separate state systems, each funded, maintained, and secured differently, many running on software that's decades old. That design has upsides — states can tailor rules to their own labor markets — but it also means there are 50 separate targets, some far better defended than others, and a single vulnerability in outdated software can be exploited across many of them in the same window.",
+              "It's worth being honest about how this story was first reported. The initial account of the December 9–10 breach traced substantially back to a single wire report from the Associated Press, which many outlets then republished or summarized — so that early version of events should be treated as coming from one source, even though it was widely repeated. The state-by-state fallout that followed — Mississippi's zero filings, Maryland's prolonged outage — was confirmed independently by multiple news organizations looking at state data directly, which is a sturdier basis for those specific claims than the original breach report alone."
+            ]
+          },
+          "why_it_matters": {
+            "en": "If you or someone in your family ever lost a job, the unemployment system is supposed to be the safety net that catches you within days, not weeks. This story is a reminder that basic government services often run on old, unevenly protected computer systems, and when those systems break, the people who suffer aren't abstract — they're families waiting on a check to cover rent or groceries."
+          },
+          "word_bank": [
+            {
+              "term": {
+                "en": "Jobless claims"
+              },
+              "def": {
+                "en": "The weekly count of people filing paperwork to start receiving unemployment benefits after losing a job, used by economists as an early signal of how the job market is doing."
+              }
+            },
+            {
+              "term": {
+                "en": "Continuing claims"
+              },
+              "def": {
+                "en": "The number of people who are still receiving unemployment benefits week after week, rather than newly applying, which shows how long it's taking laid-off workers to find new jobs."
+              }
+            },
+            {
+              "term": {
+                "en": "Unemployment insurance system"
+              },
+              "def": {
+                "en": "A government program, run separately by each US state rather than by one national agency, that pays money to people who have recently lost their jobs while they look for new work."
+              }
+            }
+          ],
+          "talk_about_it": [
+            {
+              "question": {
+                "en": "Should the US replace its 50 separate state unemployment systems with one national system?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Build one national system"
+                  },
+                  "points": {
+                    "en": [
+                      "A single, well-funded national system could invest consistently in strong cybersecurity, instead of 50 states with wildly different budgets and old software.",
+                      "When something breaks, one team fixes it once, instead of 50 separate state IT departments scrambling independently with different tools and knowledge.",
+                      "A single system would treat workers the same way no matter which state they live in, rather than creating a patchwork of different rules and reliability."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Keep it state-by-state"
+                  },
+                  "points": {
+                    "en": [
+                      "One national system is a single point of failure — a successful attack could take down unemployment payments for the entire country at once, not just 17 states.",
+                      "States understand their own local labor markets and can tailor rules and services to fit them in ways a single federal system couldn't.",
+                      "Variety among 50 different systems means an attacker has to break each one separately, which is slower and more expensive than cracking one uniform target."
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "question": {
+                "en": "When a cyberattack disrupts a service people depend on, should officials announce what happened right away, or wait until the problem is fixed?"
+              },
+              "sides": [
+                {
+                  "label": {
+                    "en": "Disclose quickly"
+                  },
+                  "points": {
+                    "en": [
+                      "People who suddenly can't file for unemployment deserve to know it's a system failure, not their own mistake, so they aren't left confused or panicking.",
+                      "Quick disclosure creates public pressure to fix the problem fast and to hold whoever maintains the system accountable.",
+                      "Staying quiet and having the truth come out later looks like a cover-up, even if officials meant well, and that damages trust for a long time."
+                    ]
+                  }
+                },
+                {
+                  "label": {
+                    "en": "Wait until it's secured"
+                  },
+                  "points": {
+                    "en": [
+                      "Revealing details about how the attack worked before it's patched can hand attackers a roadmap to hit the same weakness in other states."
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
